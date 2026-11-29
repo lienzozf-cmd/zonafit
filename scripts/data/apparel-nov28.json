@@ -1,0 +1,771 @@
+{
+  "definitions": [
+    {
+      "id": 9134,
+      "name": "Pumper Pants",
+      "brand": "Gymshark",
+      "price": 601,
+      "subcategory": "pantalon",
+      "entries": [
+        {
+          "color": "Black",
+          "hex": "#111111",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/Pumper Pants BLACK.webp"
+          ],
+          "quantities": {
+            "M": 1,
+            "S": 2
+          }
+        },
+        {
+          "color": "Onyx Grey",
+          "hex": "#646469",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/Pumper Pants onyx grey.webp"
+          ],
+          "quantities": {
+            "S": 1
+          }
+        }
+      ],
+      "description": "Pantalón deportivo Gymshark Pumper para hombre. Disponible en Black y Onyx Grey."
+    },
+    {
+      "id": 3005,
+      "existing": true,
+      "name": "Silicone Lifting Straps (Black/Carmine Red)",
+      "price": 331,
+      "plain": true,
+      "option": "Black/Carmine Red",
+      "quantity": 1,
+      "incomingSize": "OS"
+    },
+    {
+      "id": 3008,
+      "existing": true,
+      "name": "Wrist Straps",
+      "price": 380,
+      "plain": true,
+      "option": "Black",
+      "quantity": 2,
+      "incomingSize": "OS"
+    },
+    {
+      "id": 9135,
+      "name": "Legacy Drop Arm Tank",
+      "brand": "Gymshark",
+      "price": 410,
+      "subcategory": "tank",
+      "entries": [
+        {
+          "color": "Black",
+          "hex": "#111111",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/Legacy Drop Arm Tank black.webp"
+          ],
+          "quantities": {
+            "M": 1,
+            "S": 1,
+            "XS": 1
+          }
+        }
+      ],
+      "description": "Tank sin mangas Gymshark Legacy Drop Arm para hombre, en color Black.",
+      "feature1": "Diseño sin mangas",
+      "feature2": "Sisas amplias"
+    },
+    {
+      "id": 9136,
+      "name": "Shadow Seamless T Shirt",
+      "brand": "Gymshark",
+      "price": 556,
+      "subcategory": "camiseta",
+      "entries": [
+        {
+          "color": "Red",
+          "hex": "#7b252a",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt red.webp",
+            "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt red2.webp"
+          ],
+          "quantities": {
+            "S": 1
+          }
+        },
+        {
+          "color": "Black",
+          "hex": "#151515",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt black.webp"
+          ],
+          "quantities": {
+            "S": 1
+          }
+        }
+      ],
+      "description": "Camiseta Gymshark Shadow Seamless de manga corta para hombre, con ajuste muscle fit.",
+      "feature1": "Ajuste muscle fit",
+      "feature2": "Diseño seamless"
+    },
+    {
+      "id": 9137,
+      "name": "Power T-Shirt",
+      "brand": "Gymshark",
+      "price": 500,
+      "subcategory": "playera",
+      "entries": [
+        {
+          "color": "Black/Conditioning Red",
+          "hex": "#b82936",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/power t shirt Black:Conditioning Red.webp"
+          ],
+          "quantities": {
+            "M": 1
+          }
+        },
+        {
+          "color": "Black/Asphalt Grey",
+          "hex": "#656565",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/Power T Shirt Black Asphalt Grey.webp"
+          ],
+          "quantities": {
+            "M": 1,
+            "S": 1
+          }
+        }
+      ],
+      "description": "Playera Gymshark Power de corte oversized para hombre, con gráfico en la espalda.",
+      "feature1": "Corte oversized",
+      "feature2": "Gráfico Gymshark en la espalda"
+    },
+    {
+      "id": 9112,
+      "existing": true,
+      "name": "Devant Seamless T shirt",
+      "price": 513,
+      "entries": [
+        {
+          "color": "Amethyst",
+          "hex": "#9088d1",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/devantamatist1.webp",
+            "/assets/images/marcas/gymshark/hombre/devantamatist2.webp"
+          ],
+          "quantities": {
+            "M": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": 9113,
+      "existing": true,
+      "name": "Devant Seamless T shirt Longsleeves",
+      "price": 542,
+      "entries": [
+        {
+          "color": "Amethyst",
+          "hex": "#9088d1",
+          "images": [
+            "/assets/images/marcas/gymshark/hombre/devantlongamatist1.webp",
+            "/assets/images/marcas/gymshark/hombre/devantlongamatist2.webp"
+          ],
+          "quantities": {
+            "S": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": 2720,
+      "existing": true,
+      "name": "8004 - Batman Compression Longsleeves",
+      "price": 616,
+      "entries": [
+        {
+          "color": "All Black",
+          "hex": "#111111",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/8004  Batman Compression Longsleeves allblack.webp"
+          ],
+          "quantities": {
+            "M": 4
+          }
+        },
+        {
+          "color": "Off White",
+          "hex": "#f5f5ef",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/8004 - Batman Compression Longsleeves off white.webp"
+          ],
+          "quantities": {
+            "M": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 3052,
+      "existing": true,
+      "name": "4259 - Batman Compression Tees",
+      "price": 587,
+      "entries": [
+        {
+          "color": "All Black",
+          "hex": "#111111",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees allblack.webp"
+          ],
+          "quantities": {
+            "M": 3,
+            "S": 1,
+            "L": 1
+          }
+        },
+        {
+          "color": "Navy",
+          "hex": "#16243c",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees navy.webp"
+          ],
+          "quantities": {
+            "S": 2,
+            "M": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": 9101,
+      "existing": true,
+      "name": "5209 - Batman Armored Zip-Ups",
+      "price": 793,
+      "entries": [
+        {
+          "color": "Black Wash",
+          "hex": "#292929",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/5209 - Batman Armored Zip-Ups black.webp"
+          ],
+          "quantities": {
+            "M": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 2643,
+      "existing": true,
+      "name": "4117 - Superman Compression Tees",
+      "price": 572,
+      "entries": [
+        {
+          "color": "Roja",
+          "hex": "#ce2734",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4117 - SUPERMAN COMPRESSION TEES.webp"
+          ],
+          "quantities": {
+            "S": 1,
+            "M": 1
+          }
+        },
+        {
+          "color": "Black",
+          "hex": "#111111",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4117 - Superman Compression Tees black.webp"
+          ],
+          "quantities": {
+            "M": 2
+          }
+        },
+        {
+          "color": "Black Red",
+          "hex": "#8b0000",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4117 - Superman Compression Tees black red.webp"
+          ],
+          "quantities": {
+            "M": 4,
+            "L": 1,
+            "S": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": 9138,
+      "name": "4339 - Forme Compression Tees",
+      "brand": "YoungLA",
+      "price": 552,
+      "subcategory": "playera",
+      "is_compression": true,
+      "entries": [
+        {
+          "color": "Grey",
+          "hex": "#747474",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4339 - Forme Compression Tees grey.webp"
+          ],
+          "quantities": {
+            "M": 3,
+            "S": 1
+          }
+        },
+        {
+          "color": "Navy",
+          "hex": "#16243c",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees navy.webp"
+          ],
+          "quantities": {
+            "S": 1
+          }
+        },
+        {
+          "color": "Black",
+          "hex": "#111111",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees black.webp"
+          ],
+          "quantities": {
+            "S": 1,
+            "M": 3
+          }
+        }
+      ],
+      "description": "Playera de compresión YoungLA Forme para hombre, de manga corta.",
+      "feature1": "Diseño de compresión",
+      "feature2": "Manga corta"
+    },
+    {
+      "id": 9139,
+      "name": "4185 - Chaos Tees",
+      "brand": "YoungLA",
+      "price": 535,
+      "subcategory": "playera",
+      "entries": [
+        {
+          "color": "Black Wash",
+          "hex": "#303030",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4185  Chaos Tees black wash.webp"
+          ],
+          "quantities": {
+            "L": 1,
+            "M": 2
+          }
+        }
+      ],
+      "description": "Playera YoungLA Chaos de corte oversized para hombre, en Black Wash.",
+      "feature1": "Corte oversized",
+      "feature2": "Diseño gráfico Chaos"
+    },
+    {
+      "id": 2674,
+      "existing": true,
+      "name": "2079-Dark Wave Joggers",
+      "price": 700,
+      "entries": [
+        {
+          "color": "Black Wash",
+          "hex": "#303030",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/2079 - Dark Wave Joggers black wash.webp"
+          ],
+          "quantities": {
+            "S": 2
+          }
+        }
+      ],
+      "replaceImages": [
+        {
+          "from": "/assets/images/marcas/youngla/hombre/pantsdark.webp",
+          "to": "/assets/images/marcas/youngla/hombre/2079 - Dark Wave Joggers black wash.webp"
+        }
+      ]
+    },
+    {
+      "id": 9140,
+      "name": "2004 - Yu-Gi-Oh!® Sweats",
+      "brand": "YoungLA",
+      "price": 766,
+      "subcategory": "pantalon",
+      "entries": [
+        {
+          "color": "Winged Blue Eyes",
+          "hex": "#16243c",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/2004  Yu-Gi-Oh Sweats winged blue eyes .webp"
+          ],
+          "quantities": {
+            "S": 1
+          }
+        }
+      ],
+      "description": "Pantalón YoungLA de la colección Yu-Gi-Oh!, con diseño Winged Blue Eyes.",
+      "feature1": "Diseño Winged Blue Eyes",
+      "feature2": "Colección Yu-Gi-Oh!"
+    },
+    {
+      "id": 9141,
+      "name": "4187 - Varsity Football Cropped Jersey",
+      "brand": "YoungLA",
+      "price": 500,
+      "subcategory": "camiseta",
+      "entries": [
+        {
+          "color": "Burgundy",
+          "hex": "#6f2736",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey burgundy.webp"
+          ],
+          "quantities": {
+            "M": 1
+          }
+        },
+        {
+          "color": "Black",
+          "hex": "#111111",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey black.webp"
+          ],
+          "quantities": {
+            "L": 1
+          }
+        }
+      ],
+      "description": "Jersey YoungLA Varsity Football para hombre, con corte cropped y ajuste relajado.",
+      "feature1": "Ajuste relajado",
+      "feature2": "Corte cropped",
+      "fabric_type": "100% Poliéster"
+    },
+    {
+      "id": 9142,
+      "name": "5086 - Naruto Zip-Up Hoodies",
+      "brand": "YoungLA",
+      "price": 712,
+      "subcategory": "sudadera",
+      "entries": [
+        {
+          "color": "Itachi & Kisame",
+          "hex": "#303030",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies itachikisame.webp",
+            "/assets/images/marcas/youngla/hombre/5086 Naruto Zip-Up Hoodies itachikisame 2.webp"
+          ],
+          "quantities": {
+            "M": 2
+          }
+        },
+        {
+          "color": "Battle",
+          "hex": "#303030",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies battle.webp"
+          ],
+          "quantities": {
+            "M": 1
+          }
+        }
+      ],
+      "description": "Sudadera YoungLA con capucha y cierre de la colección Naruto. Diseños Itachi & Kisame y Battle.",
+      "feature1": "Sudadera con capucha",
+      "feature2": "Cierre frontal"
+    },
+    {
+      "id": 9143,
+      "name": "4319 - Naruto Artwork Tees",
+      "brand": "YoungLA",
+      "price": 568,
+      "subcategory": "camiseta",
+      "entries": [
+        {
+          "color": "Battle",
+          "hex": "#303030",
+          "images": [
+            "/assets/images/marcas/youngla/hombre/4319  Naruto Artwork Tees battle.webp"
+          ],
+          "quantities": {
+            "M": 1
+          }
+        }
+      ],
+      "description": "Playera YoungLA Naruto Artwork para hombre, de ajuste holgado y diseño Battle.",
+      "feature1": "Ajuste holgado",
+      "feature2": "Diseño gráfico Naruto",
+      "fabric_type": "100% Algodón"
+    }
+  ],
+  "increments": [
+    {
+      "product_id": 9134,
+      "color_name": "Black",
+      "option_value": "M",
+      "quantity": 1
+    },
+    {
+      "product_id": 9134,
+      "color_name": "Black",
+      "option_value": "S",
+      "quantity": 2
+    },
+    {
+      "product_id": 9134,
+      "color_name": "Onyx Grey",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 3005,
+      "color_name": null,
+      "option_value": "Black/Carmine Red",
+      "quantity": 1
+    },
+    {
+      "product_id": 3008,
+      "color_name": null,
+      "option_value": "Black",
+      "quantity": 2
+    },
+    {
+      "product_id": 9135,
+      "color_name": "Black",
+      "option_value": "M",
+      "quantity": 1
+    },
+    {
+      "product_id": 9135,
+      "color_name": "Black",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9135,
+      "color_name": "Black",
+      "option_value": "XS",
+      "quantity": 1
+    },
+    {
+      "product_id": 9136,
+      "color_name": "Red",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9136,
+      "color_name": "Black",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9137,
+      "color_name": "Black/Conditioning Red",
+      "option_value": "M",
+      "quantity": 1
+    },
+    {
+      "product_id": 9137,
+      "color_name": "Black/Asphalt Grey",
+      "option_value": "M",
+      "quantity": 1
+    },
+    {
+      "product_id": 9137,
+      "color_name": "Black/Asphalt Grey",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9112,
+      "color_name": "Amethyst",
+      "option_value": "M",
+      "quantity": 1
+    },
+    {
+      "product_id": 9113,
+      "color_name": "Amethyst",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 2720,
+      "color_name": "All Black",
+      "option_value": "M",
+      "quantity": 4
+    },
+    {
+      "product_id": 2720,
+      "color_name": "Off White",
+      "option_value": "M",
+      "quantity": 2
+    },
+    {
+      "product_id": 3052,
+      "color_name": "All Black",
+      "option_value": "M",
+      "quantity": 3
+    },
+    {
+      "product_id": 3052,
+      "color_name": "All Black",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 3052,
+      "color_name": "All Black",
+      "option_value": "L",
+      "quantity": 1
+    },
+    {
+      "product_id": 3052,
+      "color_name": "Navy",
+      "option_value": "S",
+      "quantity": 2
+    },
+    {
+      "product_id": 3052,
+      "color_name": "Navy",
+      "option_value": "M",
+      "quantity": 4
+    },
+    {
+      "product_id": 9101,
+      "color_name": "Black Wash",
+      "option_value": "M",
+      "quantity": 2
+    },
+    {
+      "product_id": 2643,
+      "color_name": "Roja",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 2643,
+      "color_name": "Roja",
+      "option_value": "M",
+      "quantity": 1
+    },
+    {
+      "product_id": 2643,
+      "color_name": "Black",
+      "option_value": "M",
+      "quantity": 2
+    },
+    {
+      "product_id": 2643,
+      "color_name": "Black Red",
+      "option_value": "M",
+      "quantity": 4
+    },
+    {
+      "product_id": 2643,
+      "color_name": "Black Red",
+      "option_value": "L",
+      "quantity": 1
+    },
+    {
+      "product_id": 2643,
+      "color_name": "Black Red",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9138,
+      "color_name": "Grey",
+      "option_value": "M",
+      "quantity": 3
+    },
+    {
+      "product_id": 9138,
+      "color_name": "Grey",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9138,
+      "color_name": "Navy",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9138,
+      "color_name": "Black",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9138,
+      "color_name": "Black",
+      "option_value": "M",
+      "quantity": 3
+    },
+    {
+      "product_id": 9139,
+      "color_name": "Black Wash",
+      "option_value": "L",
+      "quantity": 1
+    },
+    {
+      "product_id": 9139,
+      "color_name": "Black Wash",
+      "option_value": "M",
+      "quantity": 2
+    },
+    {
+      "product_id": 2674,
+      "color_name": "Black Wash",
+      "option_value": "S",
+      "quantity": 2
+    },
+    {
+      "product_id": 9140,
+      "color_name": "Winged Blue Eyes",
+      "option_value": "S",
+      "quantity": 1
+    },
+    {
+      "product_id": 9141,
+      "color_name": "Burgundy",
+      "option_value": "M",
+      "quantity": 1
+    },
+    {
+      "product_id": 9141,
+      "color_name": "Black",
+      "option_value": "L",
+      "quantity": 1
+    },
+    {
+      "product_id": 9142,
+      "color_name": "Itachi & Kisame",
+      "option_value": "M",
+      "quantity": 2
+    },
+    {
+      "product_id": 9142,
+      "color_name": "Battle",
+      "option_value": "M",
+      "quantity": 1
+    },
+    {
+      "product_id": 9143,
+      "color_name": "Battle",
+      "option_value": "M",
+      "quantity": 1
+    }
+  ],
+  "sources": {
+    "power": "https://www.gymshark.com/products/gymshark-power-t-shirt-ss-tops-black-aw25-4",
+    "shadow": "https://www.gymshark.com/products/gymshark-shadow-seamless-t-shirt-black-aw24",
+    "chaos": "https://www.youngla.com/products/4185",
+    "jersey": "https://www.youngla.com/products/4187",
+    "naruto": "https://www.youngla.com/products/4319"
+  }
+}

@@ -1,7 +1,7 @@
 import type { Product } from './data';
 
 const animeKeywords = [
-  'inosuke', 'tanjiro', 'nezuko', 'zenitsu', 'uzui', 
+  'naruto', 'inosuke', 'tanjiro', 'nezuko', 'zenitsu', 'uzui',
   'yu-gi-oh', 'itachi', 'gojo', 'sukuna', 'anime',
   'jujutsu kaisen', 'demon slayer', 'mago oscuro',
   'dark magician', 'blue eyes', 'gogeta', 'broly',

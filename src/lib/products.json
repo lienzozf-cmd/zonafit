@@ -1,5 +1,625 @@
 [
   {
+    "id": 9134,
+    "name": "Pumper Pants",
+    "brand": "Gymshark",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "pantalon",
+    "description": "Pantalón deportivo Gymshark Pumper para hombre. Disponible en Black y Onyx Grey.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Pumper Pants BLACK.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            },
+            {
+              "value": "S",
+              "stock": 2
+            }
+          ]
+        }
+      },
+      {
+        "name": "Onyx Grey",
+        "hex": "#646469",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Pumper Pants onyx grey.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/Pumper Pants BLACK.webp",
+        "alt": "Pumper Pants - Black",
+        "color": "Black",
+        "dataAiHint": "Gymshark pantalon Black"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/Pumper Pants onyx grey.webp",
+        "alt": "Pumper Pants - Onyx Grey",
+        "color": "Onyx Grey",
+        "dataAiHint": "Gymshark pantalon Onyx Grey"
+      }
+    ],
+    "price": "Q.601.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9135,
+    "name": "Legacy Drop Arm Tank",
+    "brand": "Gymshark",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "tank",
+    "description": "Tank sin mangas Gymshark Legacy Drop Arm para hombre, en color Black.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Legacy Drop Arm Tank black.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            },
+            {
+              "value": "S",
+              "stock": 1
+            },
+            {
+              "value": "XS",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/Legacy Drop Arm Tank black.webp",
+        "alt": "Legacy Drop Arm Tank - Black",
+        "color": "Black",
+        "dataAiHint": "Gymshark tank Black"
+      }
+    ],
+    "feature1": "Diseño sin mangas",
+    "feature2": "Sisas amplias",
+    "price": "Q.410.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9136,
+    "name": "Shadow Seamless T Shirt",
+    "brand": "Gymshark",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "camiseta",
+    "description": "Camiseta Gymshark Shadow Seamless de manga corta para hombre, con ajuste muscle fit.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#7b252a",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt red.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Black",
+        "hex": "#151515",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt black.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt red.webp",
+        "alt": "Shadow Seamless T Shirt - Red",
+        "color": "Red",
+        "dataAiHint": "Gymshark camiseta Red"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt red2.webp",
+        "alt": "Shadow Seamless T Shirt - Red - Vista adicional",
+        "color": "Red",
+        "dataAiHint": "Gymshark camiseta Red"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt black.webp",
+        "alt": "Shadow Seamless T Shirt - Black",
+        "color": "Black",
+        "dataAiHint": "Gymshark camiseta Black"
+      }
+    ],
+    "feature1": "Ajuste muscle fit",
+    "feature2": "Diseño seamless",
+    "price": "Q.556.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9137,
+    "name": "Power T-Shirt",
+    "brand": "Gymshark",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "playera",
+    "description": "Playera Gymshark Power de corte oversized para hombre, con gráfico en la espalda.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Black/Conditioning Red",
+        "hex": "#b82936",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/power t shirt Black:Conditioning Red.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Black/Asphalt Grey",
+        "hex": "#656565",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Power T Shirt Black Asphalt Grey.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            },
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/power t shirt Black:Conditioning Red.webp",
+        "alt": "Power T-Shirt - Black/Conditioning Red",
+        "color": "Black/Conditioning Red",
+        "dataAiHint": "Gymshark playera Black/Conditioning Red"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/Power T Shirt Black Asphalt Grey.webp",
+        "alt": "Power T-Shirt - Black/Asphalt Grey",
+        "color": "Black/Asphalt Grey",
+        "dataAiHint": "Gymshark playera Black/Asphalt Grey"
+      }
+    ],
+    "feature1": "Corte oversized",
+    "feature2": "Gráfico Gymshark en la espalda",
+    "price": "Q.500.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9138,
+    "name": "4339 - Forme Compression Tees",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "playera",
+    "description": "Playera de compresión YoungLA Forme para hombre, de manga corta.",
+    "is_compression": true,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#747474",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 - Forme Compression Tees grey.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 3
+            },
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Navy",
+        "hex": "#16243c",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees navy.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Black",
+        "hex": "#111111",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees black.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 1
+            },
+            {
+              "value": "M",
+              "stock": 3
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4339 - Forme Compression Tees grey.webp",
+        "alt": "4339 - Forme Compression Tees - Grey",
+        "color": "Grey",
+        "dataAiHint": "YoungLA playera Grey"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees navy.webp",
+        "alt": "4339 - Forme Compression Tees - Navy",
+        "color": "Navy",
+        "dataAiHint": "YoungLA playera Navy"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees black.webp",
+        "alt": "4339 - Forme Compression Tees - Black",
+        "color": "Black",
+        "dataAiHint": "YoungLA playera Black"
+      }
+    ],
+    "feature1": "Diseño de compresión",
+    "feature2": "Manga corta",
+    "price": "Q.552.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9139,
+    "name": "4185 - Chaos Tees",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "playera",
+    "description": "Playera YoungLA Chaos de corte oversized para hombre, en Black Wash.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Black Wash",
+        "hex": "#303030",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4185  Chaos Tees black wash.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "L",
+              "stock": 1
+            },
+            {
+              "value": "M",
+              "stock": 2
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4185  Chaos Tees black wash.webp",
+        "alt": "4185 - Chaos Tees - Black Wash",
+        "color": "Black Wash",
+        "dataAiHint": "YoungLA playera Black Wash"
+      }
+    ],
+    "feature1": "Corte oversized",
+    "feature2": "Diseño gráfico Chaos",
+    "price": "Q.535.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9140,
+    "name": "2004 - Yu-Gi-Oh!® Sweats",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "pantalon",
+    "description": "Pantalón YoungLA de la colección Yu-Gi-Oh!, con diseño Winged Blue Eyes.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Winged Blue Eyes",
+        "hex": "#16243c",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/2004  Yu-Gi-Oh Sweats winged blue eyes .webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/2004  Yu-Gi-Oh Sweats winged blue eyes .webp",
+        "alt": "2004 - Yu-Gi-Oh!® Sweats - Winged Blue Eyes",
+        "color": "Winged Blue Eyes",
+        "dataAiHint": "YoungLA pantalon Winged Blue Eyes"
+      }
+    ],
+    "feature1": "Diseño Winged Blue Eyes",
+    "feature2": "Colección Yu-Gi-Oh!",
+    "price": "Q.766.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9141,
+    "name": "4187 - Varsity Football Cropped Jersey",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "camiseta",
+    "description": "Jersey YoungLA Varsity Football para hombre, con corte cropped y ajuste relajado.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Burgundy",
+        "hex": "#6f2736",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey burgundy.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Black",
+        "hex": "#111111",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey black.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "L",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey burgundy.webp",
+        "alt": "4187 - Varsity Football Cropped Jersey - Burgundy",
+        "color": "Burgundy",
+        "dataAiHint": "YoungLA camiseta Burgundy"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey black.webp",
+        "alt": "4187 - Varsity Football Cropped Jersey - Black",
+        "color": "Black",
+        "dataAiHint": "YoungLA camiseta Black"
+      }
+    ],
+    "feature1": "Ajuste relajado",
+    "feature2": "Corte cropped",
+    "fabric_type": "100% Poliéster",
+    "price": "Q.500.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9142,
+    "name": "5086 - Naruto Zip-Up Hoodies",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "sudadera",
+    "description": "Sudadera YoungLA con capucha y cierre de la colección Naruto. Diseños Itachi & Kisame y Battle.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Itachi & Kisame",
+        "hex": "#303030",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies itachikisame.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 2
+            }
+          ]
+        }
+      },
+      {
+        "name": "Battle",
+        "hex": "#303030",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies battle.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies itachikisame.webp",
+        "alt": "5086 - Naruto Zip-Up Hoodies - Itachi & Kisame",
+        "color": "Itachi & Kisame",
+        "dataAiHint": "YoungLA sudadera Itachi & Kisame"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/5086 Naruto Zip-Up Hoodies itachikisame 2.webp",
+        "alt": "5086 - Naruto Zip-Up Hoodies - Itachi & Kisame - Vista adicional",
+        "color": "Itachi & Kisame",
+        "dataAiHint": "YoungLA sudadera Itachi & Kisame"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies battle.webp",
+        "alt": "5086 - Naruto Zip-Up Hoodies - Battle",
+        "color": "Battle",
+        "dataAiHint": "YoungLA sudadera Battle"
+      }
+    ],
+    "feature1": "Sudadera con capucha",
+    "feature2": "Cierre frontal",
+    "price": "Q.712.00",
+    "availability": "Disponible"
+  },
+  {
+    "id": 9143,
+    "name": "4319 - Naruto Artwork Tees",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "camiseta",
+    "description": "Playera YoungLA Naruto Artwork para hombre, de ajuste holgado y diseño Battle.",
+    "is_compression": false,
+    "is_new": true,
+    "visible": true,
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Battle",
+        "hex": "#303030",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4319  Naruto Artwork Tees battle.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4319  Naruto Artwork Tees battle.webp",
+        "alt": "4319 - Naruto Artwork Tees - Battle",
+        "color": "Battle",
+        "dataAiHint": "YoungLA camiseta Battle"
+      }
+    ],
+    "feature1": "Ajuste holgado",
+    "feature2": "Diseño gráfico Naruto",
+    "fabric_type": "100% Algodón",
+    "price": "Q.568.00",
+    "availability": "Disponible"
+  },
+  {
     "id": 9120,
     "name": "Nutrex Creatine Monohydrate - 300g Unflavored",
     "brand": "Nutrex",
@@ -878,7 +1498,7 @@
   {
     "id": 9112,
     "name": "Devant Seamless T shirt",
-    "price": "Q.520.00",
+    "price": "Q.513.00",
     "availability": "Disponible",
     "description": "Camiseta técnica Gymshark Devant Seamless para hombre. Construcción de ingeniería sin costuras que se adapta al cuerpo para proporcionar máxima transpirabilidad, ajuste atlético y confort de nivel élite.",
     "gender": "hombre",
@@ -890,16 +1510,28 @@
     "is_new": true,
     "images": [
       {
-        "src": "/assets/images/marcas/gymshark/hombre/devantblack.jpg",
         "alt": "Devant Seamless T shirt - Negro",
+        "src": "/assets/images/marcas/gymshark/hombre/devantblack.webp",
         "color": "Negro",
         "dataAiHint": "men seamless tee black"
       },
       {
-        "src": "/assets/images/marcas/gymshark/hombre/devantblue.webp",
         "alt": "Devant Seamless T shirt - Azul",
+        "src": "/assets/images/marcas/gymshark/hombre/devantblue.webp",
         "color": "Azul",
         "dataAiHint": "men seamless tee blue"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/devantamatist1.webp",
+        "alt": "Devant Seamless T shirt - Amethyst",
+        "color": "Amethyst",
+        "dataAiHint": "Gymshark camiseta Amethyst"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/devantamatist2.webp",
+        "alt": "Devant Seamless T shirt - Amethyst - Vista adicional",
+        "color": "Amethyst",
+        "dataAiHint": "Gymshark camiseta Amethyst"
       }
     ],
     "options": {
@@ -908,32 +1540,46 @@
     },
     "colors": [
       {
-        "name": "Negro",
         "hex": "#111111",
+        "name": "Negro",
         "options": {
           "type": "talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 0,
+              "value": "M"
             }
           ]
         },
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/devantblack.jpg"
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/devantblack.webp"
       },
       {
-        "name": "Azul",
         "hex": "#1d4ed8",
+        "name": "Azul",
         "options": {
           "type": "talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
         },
         "imageSrc": "/assets/images/marcas/gymshark/hombre/devantblue.webp"
+      },
+      {
+        "name": "Amethyst",
+        "hex": "#9088d1",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/devantamatist1.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
       }
     ],
     "feature1": "Construcción Técnica Seamless Sin Costuras",
@@ -945,7 +1591,7 @@
   {
     "id": 9113,
     "name": "Devant Seamless T shirt Longsleeves",
-    "price": "Q.557.00",
+    "price": "Q.542.00",
     "availability": "Disponible",
     "description": "Camiseta técnica manga larga Gymshark Devant Seamless para hombre. Rendimiento superior sin fricción con paneles de ventilación estratégica y elasticidad total para entrenar sin límites.",
     "gender": "hombre",
@@ -957,10 +1603,22 @@
     "is_new": true,
     "images": [
       {
-        "src": "/assets/images/marcas/gymshark/hombre/devantlongblue.webp",
         "alt": "Devant Seamless T shirt Longsleeves - Azul",
+        "src": "/assets/images/marcas/gymshark/hombre/devantlongblue.webp",
         "color": "Azul",
         "dataAiHint": "men seamless longsleeve blue"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/devantlongamatist1.webp",
+        "alt": "Devant Seamless T shirt Longsleeves - Amethyst",
+        "color": "Amethyst",
+        "dataAiHint": "Gymshark camiseta Amethyst"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/hombre/devantlongamatist2.webp",
+        "alt": "Devant Seamless T shirt Longsleeves - Amethyst - Vista adicional",
+        "color": "Amethyst",
+        "dataAiHint": "Gymshark camiseta Amethyst"
       }
     ],
     "options": {
@@ -969,22 +1627,36 @@
     },
     "colors": [
       {
-        "name": "Azul",
         "hex": "#1d4ed8",
+        "name": "Azul",
         "options": {
           "type": "talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             },
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
         },
         "imageSrc": "/assets/images/marcas/gymshark/hombre/devantlongblue.webp"
+      },
+      {
+        "name": "Amethyst",
+        "hex": "#9088d1",
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/devantlongamatist1.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
       }
     ],
     "feature1": "Manga Larga de Alto Rendimiento Sin Costuras",
@@ -2456,8 +3128,16 @@
           "type": "talla",
           "values": [
             {
-              "stock": 0,
+              "stock": 4,
               "value": "M"
+            },
+            {
+              "value": "L",
+              "stock": 1
+            },
+            {
+              "value": "S",
+              "stock": 1
             }
           ]
         },
@@ -2470,11 +3150,11 @@
           "type": "talla",
           "values": [
             {
-              "stock": 0,
+              "stock": 1,
               "value": "S"
             },
             {
-              "stock": 0,
+              "stock": 1,
               "value": "M"
             },
             {
@@ -2492,7 +3172,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -2510,7 +3190,7 @@
               "value": "S"
             },
             {
-              "stock": 0,
+              "stock": 2,
               "value": "M"
             },
             {
@@ -2528,7 +3208,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 3,
+              "stock": 2,
               "value": "M"
             }
           ]
@@ -3739,8 +4419,8 @@
   {
     "id": 2674,
     "name": "2079-Dark Wave Joggers",
-    "price": "Q.609.00",
-    "availability": "Agotado",
+    "price": "Q.700.00",
+    "availability": "Disponible",
     "description": "Pantalones deportivos con corte cónico moderno y tejido premium que mantiene su forma. Ofrecen suavidad y resistencia superior tanto para entrenar como para un look casual.",
     "gender": "hombre",
     "category": "ropa",
@@ -3750,8 +4430,9 @@
     "images": [
       {
         "alt": "2079-Dark Wave Joggers",
-        "src": "/assets/images/marcas/youngla/hombre/pantsdark.webp",
-        "dataAiHint": "men joggers"
+        "src": "/assets/images/marcas/youngla/hombre/2079 - Dark Wave Joggers black wash.webp",
+        "dataAiHint": "men joggers",
+        "color": "Black Wash"
       }
     ],
     "options": {
@@ -3771,7 +4452,21 @@
             }
           ]
         },
-        "imageSrc": "/assets/images/marcas/youngla/hombre/pantsdark.webp"
+        "imageSrc": "/assets/images/marcas/youngla/hombre/2079 - Dark Wave Joggers black wash.webp"
+      },
+      {
+        "name": "Black Wash",
+        "hex": "#303030",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/2079 - Dark Wave Joggers black wash.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 2
+            }
+          ]
+        }
       }
     ],
     "feature1": "Corte Cónico de Estética Moderna",
@@ -4976,7 +5671,7 @@
   {
     "id": 2720,
     "name": "8004 - Batman Compression Longsleeves",
-    "price": "Q.683.00",
+    "price": "Q.616.00",
     "availability": "Disponible",
     "description": "Camiseta de compresión técnica diseñada para mejorar el rendimiento muscular y la recuperación. Su tejido ultra-elástico de 4 vías ofrece soporte estratégico y transpirabilidad superior.",
     "gender": "hombre",
@@ -4997,6 +5692,12 @@
         "src": "/assets/images/marcas/youngla/hombre/8004 - Batman Compression Longsleeves off white.webp",
         "color": "Off White",
         "dataAiHint": "batman shirt off white"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/8004  Batman Compression Longsleeves allblack.webp",
+        "alt": "8004 - Batman Compression Longsleeves - All Black",
+        "color": "All Black",
+        "dataAiHint": "YoungLA playera All Black"
       }
     ],
     "options": {
@@ -5029,12 +5730,26 @@
           "type": "talla",
           "values": [
             {
-              "stock": 2,
+              "stock": 4,
               "value": "M"
             }
           ]
         },
         "imageSrc": "/assets/images/marcas/youngla/hombre/8004 - Batman Compression Longsleeves off white.webp"
+      },
+      {
+        "name": "All Black",
+        "hex": "#111111",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/8004  Batman Compression Longsleeves allblack.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 4
+            }
+          ]
+        }
       }
     ],
     "feature1": "Compresión Graduada de Alto Soporte",
@@ -5290,7 +6005,7 @@
     "id": 3005,
     "name": "Silicone Lifting Straps (Black/Carmine Red)",
     "price": "Q.331.00",
-    "availability": "Agotado",
+    "availability": "Disponible",
     "description": "Maximiza tu fuerza de tracción en peso muerto, remos y jalones. Estos straps de levantamiento cuentan con inserciones de silicona antideslizante a lo largo de la cinta para asegurar un agarre inquebrantable a la barra.",
     "gender": "unisex",
     "category": "accesorio",
@@ -5308,7 +6023,7 @@
       "type": "color",
       "values": [
         {
-          "stock": 0,
+          "stock": 1,
           "value": "Black/Carmine Red"
         }
       ]
@@ -5391,8 +6106,8 @@
   {
     "id": 3008,
     "name": "Wrist Straps",
-    "price": "Q.331.00",
-    "availability": "Agotado",
+    "price": "Q.380.00",
+    "availability": "Disponible",
     "description": "Muñequeras de soporte premium diseñadas para estabilizar tus muñecas durante levantamientos pesados de empuje. Fabricadas con un tejido elástico resistente y cierre de velcro de alta adherencia.",
     "gender": "unisex",
     "category": "accesorio",
@@ -5410,7 +6125,7 @@
       "type": "color",
       "values": [
         {
-          "stock": 0,
+          "stock": 2,
           "value": "Black"
         }
       ]
@@ -6749,7 +7464,7 @@
   {
     "id": 3052,
     "name": "4259 - Batman Compression Tees",
-    "price": "Q.646.00",
+    "price": "Q.587.00",
     "availability": "Disponible",
     "description": "Camiseta de compresión técnica de Batman. Diseñada para mejorar el rendimiento muscular y la recuperación, con un ajuste de compresión superior.",
     "gender": "hombre",
@@ -6776,6 +7491,18 @@
         "src": "/assets/images/marcas/youngla/hombre/4259 - Batman Compression Tees New Colors darc grey.webp",
         "color": "Darc Grey",
         "dataAiHint": "compression tee darc grey"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees allblack.webp",
+        "alt": "4259 - Batman Compression Tees - All Black",
+        "color": "All Black",
+        "dataAiHint": "YoungLA playera All Black"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees navy.webp",
+        "alt": "4259 - Batman Compression Tees - Navy",
+        "color": "Navy",
+        "dataAiHint": "YoungLA playera Navy"
       }
     ],
     "options": {
@@ -6798,7 +7525,7 @@
               "value": "M"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -6832,6 +7559,46 @@
           ]
         },
         "imageSrc": "/assets/images/marcas/youngla/hombre/4259 - Batman Compression Tees New Colors darc grey.webp"
+      },
+      {
+        "name": "All Black",
+        "hex": "#111111",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees allblack.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 3
+            },
+            {
+              "value": "S",
+              "stock": 1
+            },
+            {
+              "value": "L",
+              "stock": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Navy",
+        "hex": "#16243c",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees navy.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 2
+            },
+            {
+              "value": "M",
+              "stock": 4
+            }
+          ]
+        }
       }
     ],
     "feature1": "Compresión Graduada de Alto Soporte",
@@ -7159,7 +7926,7 @@
   {
     "id": 9101,
     "name": "5209 - Batman Armored Zip-Ups",
-    "price": "Q.830.00",
+    "price": "Q.793.00",
     "availability": "Disponible",
     "description": "Chaqueta táctica con cremallera completa Batman Armored de YoungLA. Confeccionada con acabados wash de alto nivel y detalles blindados para máxima durabilidad y estilo.",
     "gender": "hombre",
@@ -7208,8 +7975,12 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
+            },
+            {
+              "value": "M",
+              "stock": 2
             }
           ]
         },
