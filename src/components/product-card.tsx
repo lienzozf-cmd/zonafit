@@ -12,6 +12,7 @@ interface ProductCardProps {
   index: number;
   preferInitialProduct?: boolean;
   imagePriority?: boolean;
+  preferredColorName?: string;
 }
 
 const brandColorMap: { [key: string]: string } = {
@@ -34,7 +35,7 @@ const brandColorMap: { [key: string]: string } = {
 
 const PLACEHOLDER_IMAGE = '/assets/images/logos/logo.webp';
 
-const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialProduct = false, imagePriority = false }: ProductCardProps) => {
+const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialProduct = false, imagePriority = false, preferredColorName }: ProductCardProps) => {
   const products = useCartStore((state) => state.products);
   const addItem = useCartStore((state) => state.addItem);
   const liveGetProductOption = useCartStore((state) => state.getProductOption);
@@ -54,6 +55,8 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
   // Obtener el primer color disponible con stock > 0, o fallback al primero
   const getFirstAvailableColor = (prod: Product): ProductColor | null => {
     if (!prod.colors || prod.colors.length === 0) return null;
+    const preferred = prod.colors.find(color => color.name === preferredColorName);
+    if (preferred) return preferred;
     const availableColor = prod.colors.find(c =>
       (c.options?.values || []).some(v => (getProductOption(prod.id, v.value, c.name)?.stock ?? 0) > 0)
     );
@@ -107,7 +110,7 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
     const nextOption = getFirstAvailableOption(product, nextColor);
     setSelectedOption(nextOption);
     setCurrentImage(getProductImage(product, nextColor, nextOption));
-  }, [product, getProductOption]);
+  }, [product, getProductOption, preferredColorName]);
 
   useEffect(() => {
     const options = selectedColor?.options?.values || product.options?.values || [];

@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),ts=require('typescript');
+const context={exports:{}};vm.runInNewContext(ts.transpileModule(fs.readFileSync('src/lib/featured-selection.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,context);
+const {getFeaturedSelection}=context.exports;
+const catalog=JSON.parse(fs.readFileSync('src/lib/products.json'));
+const expected=[3,3052,9113,9112,9136,9135,9142,9115,3009,9109,9133,9130];
+const before=JSON.stringify(catalog),selection=getFeaturedSelection(catalog);
+assert.deepEqual(Array.from(selection,x=>x.product.id),expected);
+assert.equal(selection.length,12);
+assert.equal(selection[1].preferredColorName,'All Black');assert.equal(selection[4].preferredColorName,'Red');
+for(const item of selection)if(item.preferredColorName)assert(item.product.colors.some(c=>c.name===item.preferredColorName));
+const unavailable=catalog.map(p=>({...p,availability:'Agotado'})).reverse();
+assert.deepEqual(Array.from(getFeaturedSelection(unavailable),x=>x.product.id),expected,'Stock and catalog order must not reorder the list');
+assert.equal(JSON.stringify(catalog),before,'Selection must not alter or delete catalog products');
+assert(catalog.some(p=>p.id===2614),'Removed feature remains in catalog');
+console.log('Featured selection passed: exact 12-item order, All Black/Red defaults, stock-independent order and catalog preserved.');

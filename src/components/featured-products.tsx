@@ -1,51 +1,18 @@
 'use client';
 import ProductCard from './product-card';
-import { useEffect, useState } from 'react';
-import { type Product, isProductAvailable, products as initialProducts } from '@/lib/data';
+import { useMemo } from 'react';
+import { products as initialProducts } from '@/lib/data';
+import { getFeaturedSelection } from '@/lib/featured-selection';
 import { useCartStore } from '@/stores/cart-store';
-
-const featuredProductIds = [3, 3052, 2614, 9102, 9113, 9103, 9107, 2677, 9114, 9109, 3009, 9112];
 
 const FeaturedProducts = () => {
   const products = useCartStore((state) => state.products);
-  const getProductOption = useCartStore((state) => state.getProductOption);
   const sessionId = useCartStore((state) => state.sessionId);
 
-  const checkIsAvailable = (p: Product) => {
-    if (p.availability === 'Agotado') return false;
-    if (p.colors && p.colors.length > 0) {
-      return p.colors.some(c =>
-        (c.options?.values || []).some(v => (getProductOption(p.id, v.value, c.name)?.stock ?? 0) > 0)
-      );
-    }
-    return (p.options?.values || []).some(v => (getProductOption(p.id, v.value)?.stock ?? 0) > 0);
-  };
-
-  const getSortedFeatured = (source: Product[]) => {
-    return source.filter(product =>
-      featuredProductIds.map(String).includes(String(product.id))
-    ).sort((a, b) => {
-      const aAvailable = checkIsAvailable(a);
-      const bAvailable = checkIsAvailable(b);
-
-      // Los disponibles van primero; los agotados van estrictamente al final
-      if (aAvailable && !bAvailable) return -1;
-      if (!aAvailable && bAvailable) return 1;
-
-      const aIndex = featuredProductIds.findIndex(id => String(id) === String(a.id));
-      const bIndex = featuredProductIds.findIndex(id => String(id) === String(b.id));
-      return aIndex - bIndex;
-    });
-  };
-
-  const [featuredProducts, setFeaturedProducts] = useState<Product[]>(() =>
-    getSortedFeatured(products && products.length > 0 ? products : initialProducts)
+  const featuredProducts = useMemo(
+    () => getFeaturedSelection(products.length > 0 ? products : initialProducts),
+    [products]
   );
-
-  useEffect(() => {
-    const source = (products && products.length > 0) ? products : initialProducts;
-    setFeaturedProducts(getSortedFeatured(source));
-  }, [products, getProductOption]);
 
   if (featuredProducts.length === 0) {
     return null; // Or a loading skeleton
@@ -73,10 +40,11 @@ const FeaturedProducts = () => {
         </div>
 
         <div className="product-grid featured-product-grid">
-          {featuredProducts.map((product, index) => (
+          {featuredProducts.map(({ product, preferredColorName }, index) => (
             <ProductCard
               key={product.id}
               product={product}
+              preferredColorName={preferredColorName}
               sessionId={sessionId}
               index={index}
             />
