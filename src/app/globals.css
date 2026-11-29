@@ -1693,23 +1693,27 @@ footer {
   align-items: center;
   justify-content: center;
   gap: 5px 12px;
-  border: 1px solid #a84332;
+  border: 1px solid #ff7900;
   border-radius: 12px;
-  background: linear-gradient(115deg, #220b0e, #7e171c 48%, #220b0e);
-  box-shadow: 0 5px 24px #0008, inset 0 1px 0 #ffddac33;
-  color: #fff;
+  isolation: isolate;
+  background: linear-gradient(180deg, #303030 0%, #111 42%, #020202 49%, #0b0b0b 100%);
+  box-shadow: 0 0 10px #ff790044, 0 5px 24px #000b, inset 0 1px 0 #ffffff55;
+  color: #ff8a1c;
+  text-shadow: 0 0 5px #ff7900aa, 0 0 12px #ff660066;
   text-align: center;
   line-height: 1.2;
   font-size: clamp(.6875rem, .6rem + .3vw, .875rem);
   font-weight: 800;
   letter-spacing: .065em;
 }
-.black-friday-ribbon-name { color: #ffdfab; font-weight: 900; }
+.black-friday-ribbon-name { color: inherit; font-weight: 900; }
 .black-friday-ribbon-percent {
   padding: 2px 8px;
   border-radius: 5px;
-  background: #ffdfab;
-  color: #331013;
+  background: #070707;
+  color: inherit;
+  border: 1px solid #ff8a1c;
+  box-shadow: inset 0 0 8px #ff790033, 0 0 8px #ff790044;
   font-size: 1.15em;
 }
 @media (max-width: 1024px) {
@@ -1717,4 +1721,26 @@ footer {
 }
 @media (max-width: 420px) {
   .black-friday-ribbon-copy { flex-basis: 100%; }
+}
+
+.black-friday-ribbon::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border: 1px solid #ffb04f;
+  border-radius: inherit;
+  box-shadow: 0 0 15px #ff7900cc, 0 0 35px #ff660077, inset 0 0 18px #ff790022;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease-out;
+}
+@media (hover: hover) {
+  .black-friday-ribbon:hover {
+    color: #ffb04f;
+    text-shadow: 0 0 5px #ff7900, 0 0 14px #ff7900dd, 0 0 25px #ff6600aa;
+  }
+  .black-friday-ribbon:hover::after { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .black-friday-ribbon::after { transition: none; }
 }
