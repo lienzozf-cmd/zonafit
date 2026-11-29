@@ -7,3 +7,18 @@ export function parseCatalogPrice(price: string | number | undefined): number {
   const amount = Number(normalized);
   return Number.isFinite(amount) ? amount : 0;
 }
+
+/** Color-specific prices are stored in the existing catalog colors metadata. */
+export function getCatalogPrice(
+  product: { price: string; colors?: readonly { name: string; price?: string }[] | null },
+  colorName?: string | null,
+): string {
+  return product.colors?.find(color => color.name === colorName)?.price || product.price;
+}
+
+export function getCatalogUnitPrice(
+  product: { price: string; colors?: readonly { name: string; price?: string }[] | null },
+  colorName?: string | null,
+): number {
+  return parseCatalogPrice(getCatalogPrice(product, colorName));
+}

@@ -69,6 +69,7 @@ export const categoryFilters: Record<string, (p: Product) => boolean> = {
   'suplementos-aminoacidos': inSubcategory('suplemento', 'aminoacidos', 'aminoácidos'),
   'suplementos-l-carnitina': inSubcategory('suplemento', 'l-carnitina', 'carnitina'),
   'suplementos-control-peso': inSubcategory('suplemento', 'control-peso'),
+  'suplementos-alimentos': inSubcategory('suplemento', 'alimento'),
   'suplementos-bienestar': inSubcategory('suplemento', 'bienestar'),
 
   'joyeria': (p) => p.category === 'joyeria',

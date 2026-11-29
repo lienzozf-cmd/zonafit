@@ -1,0 +1,280 @@
+{
+  "additions": [
+    {
+      "id": 9112,
+      "color": "Green",
+      "hex": "#6d7958",
+      "size": "S",
+      "price": "Q.513.00",
+      "images": [
+        "/assets/images/marcas/gymshark/hombre/Devant Seamless T-Shirt green.webp"
+      ]
+    },
+    {
+      "id": 9113,
+      "color": "Amethyst",
+      "hex": "#9088d1",
+      "size": "M",
+      "price": "Q.542.00",
+      "images": [
+        "/assets/images/marcas/gymshark/hombre/devantlongamatist1.webp",
+        "/assets/images/marcas/gymshark/hombre/devantlongamatist2.webp"
+      ]
+    },
+    {
+      "id": 9113,
+      "color": "Black",
+      "hex": "#242424",
+      "size": "M",
+      "price": "Q.557.00",
+      "images": [
+        "/assets/images/marcas/gymshark/hombre/Devant Seamless Long Sleeve T-Shirt black.jpg"
+      ]
+    }
+  ],
+  "newProducts": [
+    {
+      "id": 9144,
+      "name": "6049 - Linen Monaco Pants",
+      "brand": "YoungLA",
+      "price": "Q.730.00",
+      "category": "ropa",
+      "subcategory": "pantalon",
+      "gender": "hombre",
+      "description": "6049 - Linen Monaco Pants.",
+      "availability": "Disponible",
+      "visible": true,
+      "is_new": true,
+      "is_compression": false,
+      "images": [
+        {
+          "src": "/assets/images/marcas/youngla/hombre/6049 Linen Monaco Pants natural linen.webp",
+          "alt": "6049 - Linen Monaco Pants - Natural Linen",
+          "color": "Natural Linen",
+          "dataAiHint": "men clothing"
+        }
+      ],
+      "options": {
+        "type": "Presentación",
+        "values": []
+      },
+      "colors": [
+        {
+          "name": "Natural Linen",
+          "hex": "#d9d2bf",
+          "imageSrc": "/assets/images/marcas/youngla/hombre/6049 Linen Monaco Pants natural linen.webp",
+          "options": {
+            "type": "Talla",
+            "values": [
+              {
+                "value": "S",
+                "stock": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 9145,
+      "name": "5257 - Looney Tunes Plaid Zip-Ups",
+      "brand": "YoungLA",
+      "price": "Q.740.00",
+      "category": "ropa",
+      "subcategory": "sudadera",
+      "gender": "hombre",
+      "description": "5257 - Looney Tunes Plaid Zip-Ups.",
+      "availability": "Disponible",
+      "visible": true,
+      "is_new": true,
+      "is_compression": false,
+      "images": [
+        {
+          "src": "/assets/images/marcas/youngla/hombre/5257  Looney Tunes Plaid Zip-Ups grey.webp",
+          "alt": "5257 - Looney Tunes Plaid Zip-Ups - Heather Grey",
+          "color": "Heather Grey",
+          "dataAiHint": "men clothing"
+        }
+      ],
+      "options": {
+        "type": "Presentación",
+        "values": []
+      },
+      "colors": [
+        {
+          "name": "Heather Grey",
+          "hex": "#b6b6b6",
+          "imageSrc": "/assets/images/marcas/youngla/hombre/5257  Looney Tunes Plaid Zip-Ups grey.webp",
+          "options": {
+            "type": "Talla",
+            "values": [
+              {
+                "value": "XL",
+                "stock": 1
+              }
+            ]
+          }
+        }
+      ],
+      "feature2": "Cierre frontal con capucha"
+    },
+    {
+      "id": 9146,
+      "name": "Death Blight Oversized Zip-Up Hoodie [HEAVENLY RED]",
+      "brand": "Breathe Divinity",
+      "price": "Q.1018.00",
+      "category": "ropa",
+      "subcategory": "sudadera",
+      "gender": "hombre",
+      "description": "Death Blight Oversized Zip-Up Hoodie [HEAVENLY RED].",
+      "availability": "Disponible",
+      "visible": true,
+      "is_new": true,
+      "is_compression": false,
+      "images": [
+        {
+          "src": "/assets/images/marcas/breathedivinity/Death Blight Oversized Zip-Up Hoodie HEAVENLY RED.webp",
+          "alt": "Death Blight Oversized Zip-Up Hoodie [HEAVENLY RED] - Heavenly Red",
+          "color": "Heavenly Red",
+          "dataAiHint": "men clothing"
+        }
+      ],
+      "options": {
+        "type": "Presentación",
+        "values": []
+      },
+      "colors": [
+        {
+          "name": "Heavenly Red",
+          "hex": "#a51f28",
+          "imageSrc": "/assets/images/marcas/breathedivinity/Death Blight Oversized Zip-Up Hoodie HEAVENLY RED.webp",
+          "options": {
+            "type": "Talla",
+            "values": [
+              {
+                "value": "XS",
+                "stock": 1
+              }
+            ]
+          }
+        }
+      ],
+      "feature1": "Corte oversized",
+      "feature2": "Cierre frontal con capucha"
+    },
+    {
+      "id": 9147,
+      "name": "Dulce de leche syrup",
+      "brand": "Dragon Pharma",
+      "price": "Q.195.00",
+      "category": "suplemento",
+      "subcategory": "alimento",
+      "gender": "unisex",
+      "description": "Syrup Dragon Pharma sabor dulce de leche, presentación de 350 g.",
+      "availability": "Disponible",
+      "visible": true,
+      "is_new": true,
+      "is_compression": false,
+      "images": [
+        {
+          "src": "/assets/images/marcas/dragonpharma/Dulce de leche syrup dragon pharma.webp",
+          "alt": "Dulce de leche syrup",
+          "dataAiHint": "supplement product"
+        }
+      ],
+      "options": {
+        "type": "Sabor",
+        "values": [
+          {
+            "value": "Dulce de leche",
+            "stock": 1
+          }
+        ]
+      },
+      "colors": [],
+      "servings_info": "350 g"
+    },
+    {
+      "id": 9148,
+      "name": "Chocolate syrup",
+      "brand": "Dragon Pharma",
+      "price": "Q.195.00",
+      "category": "suplemento",
+      "subcategory": "alimento",
+      "gender": "unisex",
+      "description": "Syrup Dragon Pharma sabor chocolate, presentación de 350 g.",
+      "availability": "Disponible",
+      "visible": true,
+      "is_new": true,
+      "is_compression": false,
+      "images": [
+        {
+          "src": "/assets/images/marcas/dragonpharma/Chocolate Syrup dragon pharma.webp",
+          "alt": "Chocolate syrup",
+          "dataAiHint": "supplement product"
+        }
+      ],
+      "options": {
+        "type": "Sabor",
+        "values": [
+          {
+            "value": "Chocolate",
+            "stock": 1
+          }
+        ]
+      },
+      "colors": [],
+      "servings_info": "350 g"
+    },
+    {
+      "id": 9149,
+      "name": "Omega 3 - 60ct",
+      "brand": "Dragon Pharma",
+      "price": "Q.315.00",
+      "category": "suplemento",
+      "subcategory": "bienestar",
+      "gender": "unisex",
+      "description": "Omega 3 - 60ct.",
+      "availability": "Disponible",
+      "visible": true,
+      "is_new": true,
+      "is_compression": false,
+      "images": [
+        {
+          "src": "/assets/images/marcas/dragonpharma/Omega 3 - 60ct.webp",
+          "alt": "Omega 3 - 60ct",
+          "dataAiHint": "supplement product"
+        }
+      ],
+      "options": {
+        "type": "Presentación",
+        "values": [
+          {
+            "value": "Único",
+            "stock": 1
+          }
+        ]
+      },
+      "colors": [],
+      "servings_info": "60 cápsulas blandas"
+    }
+  ],
+  "priceUpdates": [
+    {
+      "id": 2720,
+      "price": "Q.675.00"
+    },
+    {
+      "id": 3029,
+      "price": "Q.645.00"
+    },
+    {
+      "id": 3033,
+      "price": "Q.645.00"
+    },
+    {
+      "id": 3052,
+      "price": "Q.645.00"
+    }
+  ]
+}

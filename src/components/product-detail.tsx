@@ -4,6 +4,7 @@ import { useParams, useRouter } from 'next/navigation';
 import Image from 'next/image';
 import type { Product, ProductOption, ProductColor } from '@/lib/data';
 import { getProductCharacteristics } from '@/lib/product-characteristics';
+import { getCatalogPrice, getCatalogUnitPrice } from '@/lib/catalog-price';
 import { useToast } from '@/hooks/use-toast';
 import { Button } from '@/components/ui/button';
 import { Check, Shield, ArrowLeft, Pill, Server, ZoomIn, X, Activity, Layers, Zap, Wind, Sparkles, ShieldCheck, Droplets, Flame, Dumbbell } from 'lucide-react';
@@ -281,8 +282,7 @@ const ProductDetailPage = ({ initialProduct }: { initialProduct: Product }) => {
       return;
     }
 
-    const priceString = product.price || '0';
-    const priceAsNumber = parseFloat(priceString.replace('Q.', ''));
+    const priceAsNumber = getCatalogUnitPrice(product, selectedColor?.name);
     const optionValue = selectedOption?.value || 'Único';
     const cartItemId = selectedColor ? `${product.id}-${selectedColor.name}-${optionValue}` : `${product.id}-default-${optionValue}`;
     const cartItemName = selectedColor ? `${product.name} - ${selectedColor.name}` : product.name;
@@ -332,8 +332,7 @@ const ProductDetailPage = ({ initialProduct }: { initialProduct: Product }) => {
 
   const isPendingOption = hasMultipleOptions && !selectedOption;
 
-  const cleanPriceStr = (product.price || '0').replace(/^Q\.?\s*/i, '').replace(/,/g, '').trim();
-  const basePriceNum = parseFloat(cleanPriceStr) || 0;
+  const basePriceNum = getCatalogUnitPrice(product, selectedColor?.name);
 
   return (
     <>
@@ -448,7 +447,7 @@ const ProductDetailPage = ({ initialProduct }: { initialProduct: Product }) => {
 
               <div className="flex flex-wrap items-center gap-3">
                 <p className="text-3xl md:text-4xl font-black text-white tracking-tighter">
-                  {product.price}
+                  {getCatalogPrice(product, selectedColor?.name)}
                 </p>
                 {product.originalPrice && (
                   <p className="text-lg text-zinc-500 line-through font-bold">

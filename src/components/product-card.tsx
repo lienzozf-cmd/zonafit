@@ -5,6 +5,7 @@ import Link from 'next/link';
 import type { Product, ProductOption, ProductColor } from '@/lib/data';
 import { useToast } from '@/hooks/use-toast';
 import { useCartStore } from '@/stores/cart-store';
+import { getCatalogUnitPrice } from '@/lib/catalog-price';
 
 interface ProductCardProps {
   product: Product;
@@ -202,7 +203,7 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
       return;
     }
     
-    const priceAsNumber = parseFloat((product.price || '0').replace('Q.', ''));
+    const priceAsNumber = getCatalogUnitPrice(product, selectedColor?.name);
     const cartItemId = selectedColor ? `${product.id}-${selectedColor.name}-${selectedOption.value}` : `${product.id}-default-${selectedOption.value}`;
     const cartItemName = selectedColor ? `${product.name} - ${selectedColor.name}` : product.name;
 
@@ -248,11 +249,10 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
 
   const productUrl = `/product/${product.id}?pos=${index}&sid=${sessionId}`;
 
-  const basePriceNum = useMemo(() => {
-    const cleanStr = (product.price || '0').replace(/^Q\.?\s*/i, '').replace(/,/g, '').trim();
-    const parsed = parseFloat(cleanStr);
-    return isNaN(parsed) ? 0 : parsed;
-  }, [product.price]);
+  const basePriceNum = useMemo(
+    () => getCatalogUnitPrice(product, selectedColor?.name),
+    [product, selectedColor?.name]
+  );
 
   const isNew = [9112, 9113, 9114].includes(Number(product.id));
 

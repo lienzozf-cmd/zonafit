@@ -18,6 +18,7 @@ export type ProductOption = {
 
 export type ProductColor = {
   name: string;
+  price?: string;
   hex: string;
   imageSrc: string;
   options: {

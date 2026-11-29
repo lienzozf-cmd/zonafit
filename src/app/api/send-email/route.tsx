@@ -6,7 +6,7 @@ import { rateLimit, getClientIp } from '@/lib/rate-limit';
 import { products as catalogProducts } from '@/lib/data';
 import { supabaseServer } from '@/lib/supabase';
 import type { CartItem } from '@/lib/types';
-import { parseCatalogPrice } from '@/lib/catalog-price';
+import { getCatalogUnitPrice } from '@/lib/catalog-price';
 
 // Zod validation schemas
 const orderItemSchema = z.object({
@@ -165,27 +165,28 @@ export async function POST(request: Request) {
     // Query authoritative price from Supabase
     const { data: dbProducts } = await supabaseServer
       .from('products')
-      .select('id, price, name')
+      .select('id, price, name, colors')
       .in('id', productIds);
 
-    const priceMap = new Map<number, number>();
+    const priceMap = new Map<number, { price: string; colors?: { name: string; price?: string }[] }>();
     if (dbProducts) {
       for (const p of dbProducts) {
-        priceMap.set(p.id, parseCatalogPrice(p.price));
+        priceMap.set(p.id, p);
       }
     }
 
     // Fallback lookup in static catalog for any products not in db
     for (const p of catalogProducts) {
       if (!priceMap.has(p.id)) {
-        priceMap.set(p.id, parseCatalogPrice(p.price));
+        priceMap.set(p.id, p);
       }
     }
 
     // Recalculate authoritative subtotal
     let calculatedSubtotal = 0;
     const validatedItems = orderItems.map((item) => {
-      const unitPrice = priceMap.get(item.productId);
+      const pricedProduct = priceMap.get(item.productId);
+      const unitPrice = pricedProduct ? getCatalogUnitPrice(pricedProduct, item.color) : undefined;
       if (unitPrice === undefined || unitPrice <= 0) {
         throw new Error(`Producto ID ${item.productId} no encontrado o sin precio válido.`);
       }

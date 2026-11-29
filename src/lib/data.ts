@@ -10,6 +10,7 @@ export type ProductOption = {
 
 export type ProductColor = {
   name: string;
+  price?: string;
   hex: string;
   imageSrc: string;
   options: {
@@ -172,6 +173,7 @@ export const navLinks = [
       { title: 'L-Carnitina', href: '/suplementos/l-carnitina' },
       { title: 'Salud y Bienestar', href: '/suplementos/bienestar' },
       { title: 'Control de Peso', href: '/suplementos/control-de-peso' },
+      { title: 'Alimentos y Syrups', href: '/suplementos/alimentos' },
       { title: 'Ver Todo', href: '/suplementos' },
     ],
   },

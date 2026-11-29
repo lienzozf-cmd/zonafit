@@ -3,7 +3,7 @@ import type { Product, ProductColor } from './data';
 export type ProductCharacteristic = { tag: string; text: string };
 
 const supplementTypes: Record<string, string> = {
-  creatina: 'Creatina', proteina: 'Proteína', 'pre-entreno': 'Pre-entreno',
+  alimento: 'Syrup', creatina: 'Creatina', proteina: 'Proteína', 'pre-entreno': 'Pre-entreno',
   aminoacidos: 'Aminoácidos', 'aminoácidos': 'Aminoácidos',
   'l-carnitina': 'L-carnitina', carnitina: 'L-carnitina',
   bienestar: 'Suplemento de bienestar', 'control-peso': 'Suplemento de control de peso',

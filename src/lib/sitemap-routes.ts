@@ -56,6 +56,7 @@ export const sitemapRoutes = [
   "/suplementos/aminoacidos",
   "/suplementos/bienestar",
   "/suplementos/control-de-peso",
+  "/suplementos/alimentos",
   "/suplementos/creatinas",
   "/suplementos/l-carnitina",
   "/suplementos/pre-entrenos",
