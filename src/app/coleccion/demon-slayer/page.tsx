@@ -8,6 +8,7 @@ import { ArrowLeft, ShoppingBag, Check, Eye, X, Volume2, VolumeX, Flame, ShieldC
 import Header from '@/components/header';
 import Footer from '@/components/footer';
 import { useCartStore } from '@/stores/cart-store';
+import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 import { type Product, type ProductColor, type ProductOption, products as initialProducts } from '@/lib/data';
 
 interface CharacterMeta {
@@ -137,7 +138,7 @@ function DemonSlayerProductCard({
   const handleAddToCart = () => {
     if (currentStock <= 0 || !selectedOption) return;
 
-    const priceAsNumber = parseFloat((product.price || '0').replace('Q.', ''));
+    const priceAsNumber = getCatalogSaleUnitPrice(product, selectedColor?.name);
     const optionValue = selectedOption.value;
     const cartItemId = selectedColor 
       ? `${product.id}-${selectedColor.name}-${optionValue}` 
@@ -180,7 +181,7 @@ function DemonSlayerProductCard({
       {/* Product Image Box */}
       <div className="relative w-full aspect-square rounded-xl overflow-hidden bg-black/60 mb-3 flex items-center justify-center p-2">
         <div
-          onClick={() => onEnlarge(currentImage, product.name, product.brand, meta.character, product.price)}
+          onClick={() => onEnlarge(currentImage, product.name, product.brand, meta.character, formatQuetzales(getCatalogSaleUnitPrice(product, selectedColor?.name)))}
           className="relative w-full h-full cursor-zoom-in"
           title="Toca para ampliar en alta resolución"
         >
@@ -207,7 +208,7 @@ function DemonSlayerProductCard({
         {/* Zoom Button */}
         <button
           type="button"
-          onClick={() => onEnlarge(currentImage, product.name, product.brand, meta.character, product.price)}
+          onClick={() => onEnlarge(currentImage, product.name, product.brand, meta.character, formatQuetzales(getCatalogSaleUnitPrice(product, selectedColor?.name)))}
           className="absolute bottom-2.5 right-2.5 p-1.5 rounded-full bg-zinc-900/90 border border-zinc-700 text-zinc-300 hover:text-white hover:border-emerald-500 transition-colors shadow z-10 cursor-pointer"
           title="Ampliar foto"
         >
@@ -249,7 +250,7 @@ function DemonSlayerProductCard({
         </h3>
 
         <p className="text-red-500 font-black text-lg my-1 tracking-tight">
-          {product.price}
+          {formatQuetzales(getCatalogSaleUnitPrice(product, selectedColor?.name))}
         </p>
 
         {/* SIZE SELECTOR BUTTONS (BOTONES DE TALLAS) */}

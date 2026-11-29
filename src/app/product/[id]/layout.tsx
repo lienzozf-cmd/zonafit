@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 import { getSeoCatalog } from '@/lib/seo-catalog';
 import { absoluteUrl, serializeJsonLd } from '@/lib/seo';
 import { isProductAvailable } from '@/lib/data';
@@ -9,7 +10,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const product = products.find(p => String(p.id) === id && p.visible !== false);
   if (!product) return { title: 'Producto no encontrado', robots: { index: false, follow: true } };
   const title = `${product.name} | ${product.brand} Guatemala`;
-  const description = `${product.name} de ${product.brand}. ${product.description || ''} Precio: ${product.price}. Consulta tallas y disponibilidad. Envíos en Guatemala.`.replace(/\s+/g, ' ').slice(0, 300);
+  const description = `${product.name} de ${product.brand}. ${product.description || ''} Precio Black Friday: ${formatQuetzales(getCatalogSaleUnitPrice(product))}. Consulta tallas y disponibilidad. Envíos en Guatemala.`.replace(/\s+/g, ' ').slice(0, 300);
   const image = absoluteUrl(product.images?.[0]?.src || '/assets/images/logos/logo.webp');
   return {
     title, description, alternates: { canonical: `/product/${product.id}` },
@@ -22,7 +23,7 @@ export default async function ProductLayout({ children, params }: { children: Re
   const { id } = await params;
   const { products, live } = await getSeoCatalog();
   const product = products.find(p => String(p.id) === id && p.visible !== false);
-  const price = Number(product?.price.replace(/^Q\.?\s*/i, '').replace(/,/g, '').trim());
+  const price = product ? getCatalogSaleUnitPrice(product) : 0;
   const jsonLd = product ? {
     '@context': 'https://schema.org', '@type': 'Product',
     '@id': absoluteUrl(`/product/${product.id}#product`),
@@ -31,7 +32,7 @@ export default async function ProductLayout({ children, params }: { children: Re
     sku: `ZF-${product.id}`, brand: { '@type': 'Brand', name: product.brand },
     // Only publish offers verified against the same live catalog as the rendered page.
     ...(live && Number.isFinite(price) && price > 0 ? { offers: {
-      '@type': 'Offer', priceCurrency: 'GTQ', price: price.toFixed(2),
+      '@type': 'Offer', priceCurrency: 'GTQ', price: String(price),
       itemCondition: 'https://schema.org/NewCondition',
       availability: isProductAvailable(product) ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
       url: absoluteUrl(`/product/${product.id}`), seller: { '@id': absoluteUrl('/#store') },

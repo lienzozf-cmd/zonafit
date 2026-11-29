@@ -4,6 +4,7 @@ import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import { produce } from 'immer';
 import { celebrateCartAddition } from '@/lib/cart-confetti';
+import { repriceCartItems } from '@/lib/catalog-price';
 import { freshTask } from '@/lib/fresh-task';
 import type { CartItem } from '@/lib/types';
 import { type Product, type ProductOption, products as initialProducts } from '@/lib/data';
@@ -39,7 +40,10 @@ const refreshCatalog = freshTask(async (force) => {
   const response = await fetch('/api/products', { cache: force ? 'reload' : 'default' });
   if (!response.ok) throw new Error('Failed to fetch products');
   const products: Product[] = await response.json();
-  useCartStore.setState({ products });
+  useCartStore.setState(state => {
+    const items = repriceCartItems(state.items, products);
+    return { products, items, ...calculateTotals(items) };
+  });
 }, 30_000);
 
 export const useCartStore = create<AppState>()(
@@ -84,6 +88,7 @@ export const useCartStore = create<AppState>()(
               return; 
             }
             
+            state.items = repriceCartItems(state.items, state.products);
             const { itemCount, total } = calculateTotals(state.items);
             state.itemCount = itemCount;
             state.total = total;
@@ -114,6 +119,7 @@ export const useCartStore = create<AppState>()(
               return;
             }
 
+            state.items = repriceCartItems(state.items, state.products);
             const { itemCount, total } = calculateTotals(state.items);
             state.itemCount = itemCount;
             state.total = total;
@@ -201,6 +207,11 @@ export const useCartStore = create<AppState>()(
       },
     }),
     {
+      merge: (persisted, current) => {
+        const saved = persisted as Partial<AppState> | undefined;
+        const items = repriceCartItems(saved?.items || [], current.products);
+        return { ...current, ...saved, items, ...calculateTotals(items) };
+      },
       name: 'cart-storage-v5', // New version to prevent conflicts
       storage: createJSONStorage(() => {
         if (typeof window !== 'undefined' && window.localStorage && typeof window.localStorage.getItem === 'function') {

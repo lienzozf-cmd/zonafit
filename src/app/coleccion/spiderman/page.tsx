@@ -8,6 +8,7 @@ import { ArrowLeft, ShoppingBag, Check, ZoomIn, X, Volume2, VolumeX, Sparkles, S
 import Header from '@/components/header';
 import Footer from '@/components/footer';
 import { useCartStore } from '@/stores/cart-store';
+import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 
 interface SpidermanItem {
   id: string;
@@ -94,6 +95,7 @@ export default function SpidermanColeccionPage() {
   const addItem = useCartStore((state) => state.addItem);
   const setIsCartOpen = useCartStore((state) => state.setIsCartOpen);
   const products = useCartStore((state) => state.products);
+  const salePriceFor = (item: {productId: number; price: string}) => formatQuetzales(getCatalogSaleUnitPrice(products.find(p => p.id === item.productId) || {price: item.price}));
 
   const getItemStock = (item: SpidermanItem) => {
     const product = products.find(product => Number(product.id) === item.productId);
@@ -345,7 +347,7 @@ export default function SpidermanColeccionPage() {
                     {/* Price in vibrant red */}
                     <div className="flex items-baseline gap-2 my-2">
                       <span className="text-xl sm:text-2xl font-black text-[#e50914] tracking-tight">
-                        {item.price}
+                        {salePriceFor(item)}
                       </span>
                     </div>
 
@@ -497,7 +499,7 @@ export default function SpidermanColeccionPage() {
               <div className="p-4 bg-zinc-950 border-t border-zinc-800 flex items-center justify-between gap-4">
                 <div>
                   <span className="text-[#e50914] font-black text-lg sm:text-xl">
-                    {enlargedItem.item.price}
+                    {salePriceFor(enlargedItem.item)}
                   </span>
                   <span className="block text-[11px] text-zinc-400">
                     {isItemAvailable(enlargedItem.item)

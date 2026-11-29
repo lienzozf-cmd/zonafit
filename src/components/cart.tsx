@@ -1,5 +1,6 @@
 'use client';
 import Image from 'next/image';
+import { formatQuetzales, getCartPriceSummary } from '@/lib/catalog-price';
 import { celebrateCheckout } from '@/lib/cart-confetti';
 import {
   Sheet,
@@ -26,6 +27,7 @@ const Cart = () => {
   const getProductOption = useCartStore((state) => state.getProductOption);
   const fetchProducts = useCartStore((state) => state.fetchProducts);
   const router = useRouter();
+  const summary = getCartPriceSummary(items);
 
   const handleCheckout = () => {
     void fetchProducts(true);
@@ -132,10 +134,10 @@ const Cart = () => {
                         
                         <div className="text-right">
                           <p className="text-sm font-bold text-red-500">
-                            Q{(item.price * item.quantity).toFixed(2)}
+                            {formatQuetzales(item.price * item.quantity)}
                           </p>
                           <p className="text-[10px] text-zinc-600">
-                            Q{item.price.toFixed(2)} c/u
+                            {formatQuetzales(item.price)} c/u
                           </p>
                         </div>
                       </div>
@@ -155,11 +157,13 @@ const Cart = () => {
 
             <div className="p-6 bg-zinc-950 border-t border-zinc-900 space-y-4">
               <div className="space-y-2">
+                <div className="flex justify-between text-sm text-zinc-400"><span>Subtotal sin descuento</span><span>{formatQuetzales(summary.subtotal)}</span></div>
+                <div className="flex justify-between gap-3 rounded-lg border border-amber-400/30 bg-amber-400/10 p-2 text-sm font-bold text-amber-300"><span>Black Friday · 10% de descuento</span><span>−{formatQuetzales(summary.discount)}</span></div>
                 <div className="flex justify-between items-end pt-1">
                   <span className="text-lg font-bold text-white">Total</span>
                   <div className="text-right">
                     <span className="text-2xl font-black text-red-600 tracking-tight">
-                      Q{total.toFixed(2)}
+                      {formatQuetzales(total)}
                     </span>
                   </div>
                 </div>

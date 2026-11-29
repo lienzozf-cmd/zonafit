@@ -5,7 +5,7 @@ import Link from 'next/link';
 import type { Product, ProductOption, ProductColor } from '@/lib/data';
 import { useToast } from '@/hooks/use-toast';
 import { useCartStore } from '@/stores/cart-store';
-import { getCatalogUnitPrice } from '@/lib/catalog-price';
+import { getCatalogUnitPrice, getCatalogSaleUnitPrice, formatQuetzales } from '@/lib/catalog-price';
 
 interface ProductCardProps {
   product: Product;
@@ -203,7 +203,7 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
       return;
     }
     
-    const priceAsNumber = getCatalogUnitPrice(product, selectedColor?.name);
+    const priceAsNumber = getCatalogSaleUnitPrice(product, selectedColor?.name);
     const cartItemId = selectedColor ? `${product.id}-${selectedColor.name}-${selectedOption.value}` : `${product.id}-default-${selectedOption.value}`;
     const cartItemName = selectedColor ? `${product.name} - ${selectedColor.name}` : product.name;
 
@@ -212,6 +212,7 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
       productId: product.id,
       name: cartItemName,
       price: priceAsNumber,
+      originalPrice: getCatalogUnitPrice(product, selectedColor?.name),
       image: currentImage,
       option: selectedOption.value,
       color: selectedColor?.name,
@@ -253,6 +254,8 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
     () => getCatalogUnitPrice(product, selectedColor?.name),
     [product, selectedColor?.name]
   );
+
+  const salePrice = getCatalogSaleUnitPrice(product, selectedColor?.name);
 
   const isNew = [9112, 9113, 9114].includes(Number(product.id));
 
@@ -304,11 +307,10 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
             <div className="product-price-row">
               <p className="product-price">
                 <span className="product-currency">Q</span>
-                {basePriceNum.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                {salePrice.toLocaleString('en-US')}
               </p>
-              {product.originalPrice && (
-                <p className="text-sm text-zinc-600 line-through font-bold">{product.originalPrice}</p>
-              )}
+              <p className="text-sm text-zinc-400 line-through">{formatQuetzales(basePriceNum)}</p>
+              <span className="text-xs font-black text-amber-300">−10%</span>
             </div>
 
             <div className="product-status-row">

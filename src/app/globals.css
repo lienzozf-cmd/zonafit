@@ -54,7 +54,7 @@ body {
   line-height: 1.6;
   overflow-x: hidden;
   margin: 0;
-  padding-top: 105px; /* Height of fixed floating header (desktop) */
+  padding-top: 154px; /* Height of fixed floating header (desktop) */
   /* GPU compositing for smoother rendering */
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
@@ -1431,7 +1431,7 @@ footer {
 }
 @media (max-width: 1024px) {
   body {
-    padding-top: 96px; /* Header height on mobile */
+    padding-top: 148px; /* Header height on mobile */
   }
 
   .site-header {
@@ -1677,3 +1677,44 @@ footer {
   }
 }
 
+
+/* Compact promotion below the floating menu, with space reserved in the page. */
+.black-friday-ribbon {
+  position: fixed;
+  z-index: 90;
+  top: 91px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(92%, 1000px);
+  min-height: 40px;
+  padding: 7px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px 12px;
+  border: 1px solid #a84332;
+  border-radius: 12px;
+  background: linear-gradient(115deg, #220b0e, #7e171c 48%, #220b0e);
+  box-shadow: 0 5px 24px #0008, inset 0 1px 0 #ffddac33;
+  color: #fff;
+  text-align: center;
+  line-height: 1.2;
+  font-size: clamp(.6875rem, .6rem + .3vw, .875rem);
+  font-weight: 800;
+  letter-spacing: .065em;
+}
+.black-friday-ribbon-name { color: #ffdfab; font-weight: 900; }
+.black-friday-ribbon-percent {
+  padding: 2px 8px;
+  border-radius: 5px;
+  background: #ffdfab;
+  color: #331013;
+  font-size: 1.15em;
+}
+@media (max-width: 1024px) {
+  .black-friday-ribbon { top: 76px; max-width: 460px; padding: 6px 9px; gap: 4px 7px; }
+}
+@media (max-width: 420px) {
+  .black-friday-ribbon-copy { flex-basis: 100%; }
+}

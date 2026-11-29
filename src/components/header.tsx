@@ -6,6 +6,7 @@ import { navLinks, isProductAvailable } from '@/lib/data';
 import type { Product } from '@/lib/data';
 import { Search, ShoppingCart, Menu } from 'lucide-react';
 import Cart from './cart';
+import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from './ui/sheet';
 import { Dialog, DialogContent, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
@@ -372,7 +373,7 @@ const Header = () => {
                             <div className="search-result-info">
                             <div className="search-result-name">{result.name}</div>
                             <div className="search-result-price">
-                              <span>{result.price}</span>
+                              <span>{formatQuetzales(getCatalogSaleUnitPrice(result))}</span>
                             </div>
                             </div>
                         </div>
@@ -396,6 +397,11 @@ const Header = () => {
         </div>
       </header>
 
+      <aside className="black-friday-ribbon" aria-label="Promoción Black Friday">
+        <span className="black-friday-ribbon-name">BLACK FRIDAY</span>
+        <strong className="black-friday-ribbon-percent">10%</strong>
+        <span className="black-friday-ribbon-copy">DE DESCUENTO EN TODA LA TIENDA</span>
+      </aside>
       <Cart />
     </>
   );

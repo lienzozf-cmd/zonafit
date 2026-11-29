@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Sparkles, X, Volume2, VolumeX, ShoppingBag, Check, Eye } from 'lucide-react';
 import { useCartStore } from '@/stores/cart-store';
+import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 
 interface SpidermanTee {
   id: string;
@@ -88,6 +89,7 @@ export default function SpidermanBoxBanner({ onOpenChange }: SpidermanBoxBannerP
   const addItem = useCartStore((state) => state.addItem);
   const setIsCartOpen = useCartStore((state) => state.setIsCartOpen);
   const products = useCartStore((state) => state.products);
+  const salePriceFor = (item: {productId: number; price: string}) => formatQuetzales(getCatalogSaleUnitPrice(products.find(p => p.id === item.productId) || {price: item.price}));
 
   const getTeeStock = useCallback((tee: SpidermanTee) => {
     const product = products.find(product => Number(product.id) === tee.productId);
@@ -724,7 +726,7 @@ export default function SpidermanBoxBanner({ onOpenChange }: SpidermanBoxBannerP
 
                       {/* Price in vibrant red */}
                       <p className="text-[#e50914] font-bold text-base sm:text-lg my-1.5 tracking-tight">
-                        {tee.price}
+                        {salePriceFor(tee)}
                       </p>
 
                       {/* Availability Badge: green pill or zinc sold out pill */}
@@ -899,7 +901,7 @@ export default function SpidermanBoxBanner({ onOpenChange }: SpidermanBoxBannerP
               <div className="flex flex-col sm:flex-row items-center justify-between gap-3 px-4 sm:px-6 py-4 bg-zinc-950 border-t border-zinc-800">
                 <div className="text-center sm:text-left">
                   <div className="text-[#e50914] font-black text-xl sm:text-2xl tracking-tight">
-                    {enlargedTee.tee.price}
+                    {salePriceFor(enlargedTee.tee)}
                   </div>
                   <div className="text-zinc-400 text-xs">
                     Edición Limitada Spider-Man · Talla M

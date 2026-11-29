@@ -1,5 +1,6 @@
-
 'use client';
+
+import { getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 
 import { useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
@@ -119,10 +120,7 @@ export default function ProductGridPage({
       filtered = filtered.filter(p => p.brand === selectedBrand);
     }
 
-    const getNumericPrice = (p: Product) => {
-      const parsed = parseFloat(p.price.replace(/[^0-9.]/g, ''));
-      return isNaN(parsed) ? 0 : parsed;
-    };
+    const getNumericPrice = (p: Product) => getCatalogSaleUnitPrice(p);
 
     return [...filtered].sort((a, b) => {
       const aAvailable = checkIsProductAvailable(a);

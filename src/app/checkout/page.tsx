@@ -17,6 +17,7 @@ import Header from '@/components/header';
 import Footer from '@/components/footer';
 import Image from 'next/image';
 import { useCartStore } from '@/stores/cart-store';
+import { formatQuetzales, getCartPriceSummary } from '@/lib/catalog-price';
 import Link from 'next/link';
 import {
   ShoppingCart,
@@ -88,13 +89,9 @@ export default function CheckoutPage() {
   const shippingCost = 35;
   const codCommissionPercentage = 0.04; // 4%
 
-  const subtotal = items.reduce((acc, item) => {
-    return acc + (item.price * item.quantity);
-  }, 0);
-
-  const discountAmount = 0;
-  const codCommission = paymentMethod === 'cod' ? Math.round(subtotal * codCommissionPercentage) : 0;
-  const orderTotal = subtotal + shippingCost + codCommission;
+  const { subtotal, discount: discountAmount, total: discountedSubtotal } = getCartPriceSummary(items);
+  const codCommission = paymentMethod === 'cod' ? Math.round(discountedSubtotal * codCommissionPercentage) : 0;
+  const orderTotal = discountedSubtotal + shippingCost + codCommission;
   const isCartEmpty = items.length === 0;
 
   useEffect(() => {
@@ -632,7 +629,7 @@ export default function CheckoutPage() {
                         </div>
                       </div>
                       <div className="text-right flex-shrink-0 pl-2">
-                        <p className="font-black text-sm text-white font-mono">Q{(item.price * item.quantity).toFixed(2)}</p>
+                        <p className="font-black text-sm text-white font-mono">{formatQuetzales(item.price * item.quantity)}</p>
                       </div>
                     </div>
                   ))}
@@ -641,26 +638,30 @@ export default function CheckoutPage() {
                 {/* Financial breakdown */}
                 <div className="mt-6 border-t border-zinc-800 pt-4 space-y-2.5 text-sm">
                   <div className="flex justify-between text-zinc-400">
-                    <span>Subtotal</span>
-                    <span className="font-bold text-white font-mono">Q{subtotal.toFixed(2)}</span>
+                    <span>Subtotal sin descuento</span>
+                    <span className="font-bold text-white font-mono">{formatQuetzales(subtotal)}</span>
+                  </div>
+                  <div className="flex justify-between gap-3 rounded-lg border border-amber-400/30 bg-amber-400/10 p-2 font-bold text-amber-300">
+                    <span>Black Friday · 10% de descuento</span>
+                    <span className="font-mono">−{formatQuetzales(discountAmount)}</span>
                   </div>
                   <div className="flex justify-between text-zinc-400">
                     <span className="flex items-center gap-1.5">
                       <Truck className="w-4 h-4 text-red-500" />
                       Envío a Todo el País
                     </span>
-                    <span className="font-bold text-white font-mono">Q{shippingCost.toFixed(2)}</span>
+                    <span className="font-bold text-white font-mono">{formatQuetzales(shippingCost)}</span>
                   </div>
                   {paymentMethod === 'cod' && (
                     <div className="flex justify-between text-amber-400 bg-amber-500/10 p-2 rounded-lg border border-amber-500/20">
                       <span>Comisión Forza (4%)</span>
-                      <span className="font-bold font-mono">Q{codCommission.toFixed(2)}</span>
+                      <span className="font-bold font-mono">{formatQuetzales(codCommission)}</span>
                     </div>
                   )}
                   <div className="flex justify-between items-baseline text-lg font-black pt-3 border-t border-zinc-800 mt-2">
                     <span className="text-white uppercase tracking-wider">Total a Pagar</span>
                     <span className="text-2xl text-red-500 font-mono tracking-tight drop-shadow-[0_0_10px_rgba(220,38,38,0.5)]">
-                      Q{orderTotal.toFixed(2)}
+                      {formatQuetzales(orderTotal)}
                     </span>
                   </div>
                 </div>
@@ -722,7 +723,7 @@ export default function CheckoutPage() {
                       <h3 className="font-black text-sm text-white uppercase tracking-wider">Pago Contra Entrega en Efectivo</h3>
                     </div>
                     <p className="text-xs text-zinc-400 leading-relaxed">
-                      Pagarás el monto exacto de <strong className="text-white font-mono">Q{orderTotal.toFixed(2)}</strong> en efectivo directamente al repartidor de Forza cuando entregue tu pedido en tu dirección.
+                      Pagarás el monto exacto de <strong className="text-white font-mono">{formatQuetzales(orderTotal)}</strong> en efectivo directamente al repartidor de Forza cuando entregue tu pedido en tu dirección.
                     </p>
                   </div>
                 )}
@@ -732,7 +733,7 @@ export default function CheckoutPage() {
                   <Truck className="w-5 h-5 text-red-500 flex-shrink-0 mt-0.5" />
                   <div>
                     <div className="text-xs font-bold text-white uppercase tracking-wider">Envíos Rápidos en Toda Guatemala</div>
-                    <div className="text-[11px] text-zinc-400 mt-0.5">Tarifa plana de Q35.00 con número de guía rastreable en tiempo real.</div>
+                    <div className="text-[11px] text-zinc-400 mt-0.5">Tarifa plana de Q35 con número de guía rastreable en tiempo real.</div>
                   </div>
                 </div>
 
