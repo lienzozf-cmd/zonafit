@@ -6,6 +6,7 @@ const expected=[3,3052,9113,9112,9136,9135,9142,9115,3009,9109,9133,9130];
 const before=JSON.stringify(catalog),selection=getFeaturedSelection(catalog);
 assert.deepEqual(Array.from(selection,x=>x.product.id),expected);
 assert.equal(selection.length,12);
+assert.equal(selection[3].preferredColorName,'Amethyst');assert.equal(selection[2].preferredColorName,undefined,'Longsleeve default is unchanged');
 assert.equal(selection[1].preferredColorName,'All Black');assert.equal(selection[4].preferredColorName,'Red');
 for(const item of selection)if(item.preferredColorName)assert(item.product.colors.some(c=>c.name===item.preferredColorName));
 const unavailable=catalog.map(p=>({...p,availability:'Agotado'})).reverse();

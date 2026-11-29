@@ -5,7 +5,7 @@ export const FEATURED_SELECTION: { id: number; preferredColorName?: string }[] =
   { id: 3 },
   { id: 3052, preferredColorName: 'All Black' },
   { id: 9113 },
-  { id: 9112 },
+  { id: 9112, preferredColorName: 'Amethyst' },
   { id: 9136, preferredColorName: 'Red' },
   { id: 9135 },
   { id: 9142 },
