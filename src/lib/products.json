@@ -136,7 +136,7 @@
     "category": "suplemento",
     "subcategory": "alimento",
     "gender": "unisex",
-    "description": "Syrup Dragon Pharma sabor dulce de leche, presentación de 350 g.",
+    "description": "Syrup Dragon Pharma sabor dulce de leche.",
     "availability": "Disponible",
     "visible": true,
     "is_new": true,
@@ -157,8 +157,7 @@
         }
       ]
     },
-    "colors": [],
-    "servings_info": "350 g"
+    "colors": []
   },
   {
     "id": 9148,
@@ -168,7 +167,7 @@
     "category": "suplemento",
     "subcategory": "alimento",
     "gender": "unisex",
-    "description": "Syrup Dragon Pharma sabor chocolate, presentación de 350 g.",
+    "description": "Syrup Dragon Pharma sabor chocolate.",
     "availability": "Disponible",
     "visible": true,
     "is_new": true,
@@ -189,8 +188,7 @@
         }
       ]
     },
-    "colors": [],
-    "servings_info": "350 g"
+    "colors": []
   },
   {
     "id": 9149,
