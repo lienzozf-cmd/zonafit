@@ -1744,3 +1744,41 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .black-friday-ribbon::after { transition: none; }
 }
+
+.black-friday-ribbon-shine {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.black-friday-ribbon-shine::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 40%, #ffffff22 46%, #ffffffaa 50%, #ffffff22 54%, transparent 60%);
+  transform: translateX(-110%);
+}
+.black-friday-ribbon-motion {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 28px;
+  min-height: 28px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+.black-friday-ribbon-motion:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+@keyframes black-friday-shine {
+  0% { transform: translateX(-110%); }
+  65%, 100% { transform: translateX(110%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .black-friday-ribbon-shine::before { animation: black-friday-shine 1s linear infinite; }
+}
+.black-friday-ribbon[data-paused='true'] .black-friday-ribbon-shine::before { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .black-friday-ribbon-motion { display: none; }
+}

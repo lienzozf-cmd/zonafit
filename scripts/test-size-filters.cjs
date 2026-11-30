@@ -1,0 +1,18 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs'), vm = require('node:vm'), ts = require('typescript');
+const context = { exports: {} };
+vm.runInNewContext(ts.transpileModule(fs.readFileSync('src/lib/size-filters.ts', 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText, context);
+const { getClothingSizes, matchesClothingSize } = context.exports;
+const catalog = require('../src/lib/products.json');
+assert.deepEqual(Array.from(getClothingSizes(catalog)), ['XS', 'S', 'M', 'L', 'XL', 'XXL']);
+const clothing = { category: 'ropa', visible: true, availability: 'Disponible', options: { values: [{ value: 'XS', stock: 0 }, { value: 'S', stock: 1 }] }, colors: [] };
+assert(matchesClothingSize(clothing, 'S'));
+assert(!matchesClothingSize(clothing, 'XS'), 'Sold-out sizes must not match');
+assert(!matchesClothingSize({ ...clothing, category: 'suplemento' }, 'S'));
+assert(!matchesClothingSize({ ...clothing, visible: false }, 'S'));
+assert(!matchesClothingSize({ ...clothing, availability: 'Agotado' }, 'S'));
+assert(matchesClothingSize({ ...clothing, colors: [{ options: { values: [{ value: 'M', stock: 1 }] } }] }, 'M'));
+assert(!matchesClothingSize({ ...clothing, colors: [{ options: { values: [{ value: 'M', stock: 0 }] } }] }, 'S'), 'Colored garments must use color inventory');
+assert(matchesClothingSize({ ...clothing, colors: [{ options: { values: [{ value: '2XL', stock: 1 }] } }] }, 'XXL'));
+assert(matchesClothingSize({ category: 'suplemento' }, 'all'), 'Clearing size preserves other product categories');
+console.log('Size filtering passed: ordered XS–XXL, color and plain stock, sold-out/hidden exclusions, clothing only and reset.');

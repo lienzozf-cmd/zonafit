@@ -13,6 +13,8 @@ import FilterSortControls from '@/components/filter-sort-controls';
 import type { CollectionSeo } from '@/lib/seo';
 import { useCartStore } from '@/stores/cart-store';
 
+import { getClothingSizes, matchesClothingSize } from '@/lib/size-filters';
+
 import { filterProductsByCategory } from '@/lib/category-filters';
 
 interface ProductGridPageProps {
@@ -44,6 +46,7 @@ export default function ProductGridPage({
   const getProductOption = useCartStore((state) => state.getProductOption);
   const [sortOption, setSortOption] = useState('');
   const [selectedBrand, setSelectedBrand] = useState('all');
+  const [selectedSize, setSelectedSize] = useState('all');
 
   // Sincronizar productos iniciales con el stock dinámico y en tiempo real de la tienda
   const mergedProducts = useMemo(() => {
@@ -93,6 +96,8 @@ export default function ProductGridPage({
     return [...new Set(brands)];
   }, [mergedProducts]);
 
+  const availableSizes = useMemo(() => getClothingSizes(mergedProducts), [mergedProducts]);
+
   // Misma comprobación de stock que ejecuta ProductCard
   const checkIsProductAvailable = (p: Product): boolean => {
     const storeProduct = storeProducts.find(sp => String(sp.id) === String(p.id));
@@ -120,6 +125,8 @@ export default function ProductGridPage({
       filtered = filtered.filter(p => p.brand === selectedBrand);
     }
 
+    filtered = filtered.filter(product => matchesClothingSize(product, selectedSize));
+
     const getNumericPrice = (p: Product) => getCatalogSaleUnitPrice(p);
 
     return [...filtered].sort((a, b) => {
@@ -140,7 +147,7 @@ export default function ProductGridPage({
 
       return 0;
     });
-  }, [mergedProducts, storeProducts, selectedBrand, sortOption, hideBrandFilter, getProductOption, hasFetchedCatalog]);
+  }, [mergedProducts, storeProducts, selectedBrand, selectedSize, sortOption, hideBrandFilter, getProductOption, hasFetchedCatalog]);
 
   return (
     <>
@@ -167,6 +174,9 @@ export default function ProductGridPage({
             selectedBrand={selectedBrand}
             setSelectedBrand={setSelectedBrand}
             brands={availableBrands}
+            selectedSize={selectedSize}
+            setSelectedSize={setSelectedSize}
+            sizes={availableSizes}
             hideBrandFilter={hideBrandFilter}
           />
           {displayedProducts.length > 0 ? (
@@ -184,7 +194,7 @@ export default function ProductGridPage({
             </div>
           ) : (
             <p className="text-center">
-              No hay productos en esta categoría.
+              No hay productos que coincidan con los filtros seleccionados.
             </p>
           )}
         </div>

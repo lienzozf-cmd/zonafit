@@ -12,7 +12,7 @@ export const FEATURED_SELECTION: { id: number; preferredColorName?: string }[] =
   { id: 9115 },
   { id: 3009 },
   { id: 9109 },
-  { id: 9133 },
+  { id: 9131 },
   { id: 9130 },
 ];
 

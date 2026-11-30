@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 const context={exports:{}};vm.runInNewContext(ts.transpileModule(fs.readFileSync('src/lib/featured-selection.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,context);
 const {getFeaturedSelection}=context.exports;
 const catalog=JSON.parse(fs.readFileSync('src/lib/products.json'));
-const expected=[2643,3052,9113,9112,9136,9135,9142,9115,3009,9109,9133,9130];
+const expected=[2643,3052,9113,9112,9136,9135,9142,9115,3009,9109,9131,9130];
 const before=JSON.stringify(catalog),selection=getFeaturedSelection(catalog);
 assert.deepEqual(Array.from(selection,x=>x.product.id),expected);
 assert.equal(selection.length,12);
