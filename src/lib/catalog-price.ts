@@ -10,30 +10,34 @@ export function parseCatalogPrice(price: string | number | undefined): number {
 
 /** Color-specific prices are stored in the existing catalog colors metadata. */
 export function getCatalogPrice(
-  product: { price: string; colors?: readonly { name: string; price?: string }[] | null },
+  product: { id?: number; brand?: string; price: string; colors?: readonly { name: string; price?: string }[] | null },
   colorName?: string | null,
 ): string {
   return product.colors?.find(color => color.name === colorName)?.price || product.price;
 }
 
 export function getCatalogUnitPrice(
-  product: { price: string; colors?: readonly { name: string; price?: string }[] | null },
+  product: { id?: number; brand?: string; price: string; colors?: readonly { name: string; price?: string }[] | null },
   colorName?: string | null,
 ): number {
   return parseCatalogPrice(getCatalogPrice(product, colorName));
 }
 
 export const BLACK_FRIDAY_PERCENT = 10;
+const FIFTEEN_PERCENT_IDS = new Set([2535, 2536, 2612, 2660, 2673, 2695, 2700, 3009, 3040, 9145]);
+export function getBlackFridayPercent(product: { id?: number; brand?: string }): number {
+  return product.brand?.toLowerCase() === "women's best" || FIFTEEN_PERCENT_IDS.has(Number(product.id)) ? 15 : BLACK_FRIDAY_PERCENT;
+}
 
 /** Round each discounted unit once, before multiplying by quantity. */
-export function applyBlackFridayDiscount(basePrice: number): number {
-  return Math.round(basePrice * (100 - BLACK_FRIDAY_PERCENT) / 100);
+export function applyBlackFridayDiscount(basePrice: number, percent = BLACK_FRIDAY_PERCENT): number {
+  return Math.round(basePrice * (100 - percent) / 100);
 }
 
 export function getCatalogSaleUnitPrice(
   product: Parameters<typeof getCatalogUnitPrice>[0], colorName?: string | null,
 ): number {
-  return applyBlackFridayDiscount(getCatalogUnitPrice(product, colorName));
+  return applyBlackFridayDiscount(getCatalogUnitPrice(product, colorName), getBlackFridayPercent(product));
 }
 
 export function formatQuetzales(amount: number): string {
@@ -46,7 +50,7 @@ export function repriceCartItems<T extends { productId: number; color?: string; 
   return items.map(item => {
     const product = products.find(p => p.id === item.productId);
     const originalPrice = product ? getCatalogUnitPrice(product, item.color) : (item.originalPrice ?? item.price);
-    return { ...item, originalPrice, price: applyBlackFridayDiscount(originalPrice) };
+    return { ...item, originalPrice, price: product ? getCatalogSaleUnitPrice(product, item.color) : applyBlackFridayDiscount(originalPrice) };
   });
 }
 

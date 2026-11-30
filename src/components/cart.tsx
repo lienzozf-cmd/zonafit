@@ -158,7 +158,7 @@ const Cart = () => {
             <div className="p-6 bg-zinc-950 border-t border-zinc-900 space-y-4">
               <div className="space-y-2">
                 <div className="flex justify-between text-sm text-zinc-400"><span>Subtotal sin descuento</span><span>{formatQuetzales(summary.subtotal)}</span></div>
-                <div className="flex justify-between gap-3 rounded-lg border border-amber-400/30 bg-amber-400/10 p-2 text-sm font-bold text-amber-300"><span>Black Friday · 10% de descuento</span><span>−{formatQuetzales(summary.discount)}</span></div>
+                <div className="flex justify-between gap-3 rounded-lg border border-amber-400/30 bg-amber-400/10 p-2 text-sm font-bold text-amber-300"><span>Descuento Black Friday</span><span>−{formatQuetzales(summary.discount)}</span></div>
                 <div className="flex justify-between items-end pt-1">
                   <span className="text-lg font-bold text-white">Total</span>
                   <div className="text-right">

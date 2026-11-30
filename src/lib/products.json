@@ -1,5 +1,189 @@
 [
   {
+    "id": 9150,
+    "name": "6013 - Baggy Ass Jeans",
+    "price": "Q.800.00",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "pantalon",
+    "description": "6013 - Baggy Ass Jeans.",
+    "availability": "Disponible",
+    "visible": true,
+    "is_compression": false,
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/6013  Baggy Ass Jeans blue wash.jpg",
+        "alt": "6013 - Baggy Ass Jeans - Blue Wash",
+        "color": "Blue Wash",
+        "dataAiHint": "men clothing"
+      },
+      {
+        "src": "/assets/images/marcas/youngla/hombre/6013 - Baggy Ass Jeans black wash.webp",
+        "alt": "6013 - Baggy Ass Jeans - Black Wash",
+        "color": "Black Wash",
+        "dataAiHint": "men clothing"
+      }
+    ],
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Blue Wash",
+        "hex": "#557b9b",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/6013  Baggy Ass Jeans blue wash.jpg",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Black Wash",
+        "hex": "#292929",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/6013 - Baggy Ass Jeans black wash.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 9151,
+    "name": "4126 - Dressy Sweater Tees",
+    "price": "Q.545.00",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "playera",
+    "description": "4126 - Dressy Sweater Tees.",
+    "availability": "Disponible",
+    "visible": true,
+    "is_compression": false,
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/4126  Dressy Sweater Tees black.webp",
+        "alt": "4126 - Dressy Sweater Tees - Black",
+        "color": "Black",
+        "dataAiHint": "men clothing"
+      }
+    ],
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#171717",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4126  Dressy Sweater Tees black.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "L",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 9152,
+    "name": "5073 - Naruto Peek Through Hoodies",
+    "price": "Q.745.00",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "sudadera",
+    "description": "5073 - Naruto Peek Through Hoodies.",
+    "availability": "Disponible",
+    "visible": true,
+    "is_compression": false,
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/5073 Naruto Peek Through Hoodies sasuke.webp",
+        "alt": "5073 - Naruto Peek Through Hoodies - Sasuke",
+        "color": "Sasuke",
+        "dataAiHint": "men clothing"
+      }
+    ],
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Sasuke",
+        "hex": "#242424",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/5073 Naruto Peek Through Hoodies sasuke.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": 9153,
+    "name": "2012 - Naruto Artwork Sweats",
+    "price": "Q.740.00",
+    "brand": "YoungLA",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "pantalon",
+    "description": "2012 - Naruto Artwork Sweats.",
+    "availability": "Disponible",
+    "visible": true,
+    "is_compression": false,
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/2012  Naruto Artwork Sweats sasuke.webp",
+        "alt": "2012 - Naruto Artwork Sweats - Sasuke",
+        "color": "Sasuke",
+        "dataAiHint": "men clothing"
+      }
+    ],
+    "options": {
+      "type": "Talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Sasuke",
+        "hex": "#242424",
+        "imageSrc": "/assets/images/marcas/youngla/hombre/2012  Naruto Artwork Sweats sasuke.webp",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "id": 9144,
     "name": "6049 - Linen Monaco Pants",
     "brand": "YoungLA",
@@ -8245,7 +8429,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 0,
+              "stock": 1,
               "value": "L"
             },
             {

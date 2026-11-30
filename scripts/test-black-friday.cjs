@@ -5,8 +5,15 @@ const prices=load('src/lib/catalog-price.ts');
 const catalog=[...require('../src/lib/products.json'),...load('src/lib/spiderman-products.ts').SPIDERMAN_PRODUCTS];
 for(const p of catalog)for(const color of [undefined,...(p.colors||[]).map(c=>c.name)]) {
  const base=prices.getCatalogUnitPrice(p,color),sale=prices.getCatalogSaleUnitPrice(p,color);
- assert.equal(sale,Math.round(base*90/100),`${p.id}/${color}`);assert(Number.isInteger(sale));assert(sale>0);
+ assert.equal(sale,Math.round(base*(100-prices.getBlackFridayPercent(p))/100),`${p.id}/${color}`);assert(Number.isInteger(sale));assert(sale>0);
 }
+for(const id of [2535,2536,2612,2660,2673,2695,2700,3009,3040,9145,3041,3042,3043]) {
+ const p=catalog.find(p=>p.id===id);assert(p);assert.equal(prices.getBlackFridayPercent(p),15);
+ const item=prices.repriceCartItems([{productId:id,price:1,quantity:1}],catalog)[0];assert.equal(item.price,Math.round(prices.getCatalogUnitPrice(p)*.85));
+ assert.deepEqual(prices.repriceCartItems([item],catalog)[0],item);
+}
+assert.equal(prices.getBlackFridayPercent({brand:"Women's Best",id:99999}),15);
+for(const id of [9150,9151,9152,9153]) assert.equal(prices.getBlackFridayPercent(catalog.find(p=>p.id===id)),10);
 for(const [base,sale] of [[645,581],[675,608],[557,501],[542,488],[195,176],[1018,916],[295,266],[513,462]])assert.equal(prices.applyBlackFridayDiscount(base),sale);
 const black={productId:9113,color:'Black',price:1,quantity:1};
 const original=prices.repriceCartItems([black],catalog);assert.equal(original[0].price,501);assert.equal(original[0].originalPrice,557);

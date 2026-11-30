@@ -6,7 +6,7 @@ import { rateLimit, getClientIp } from '@/lib/rate-limit';
 import { products as catalogProducts } from '@/lib/data';
 import { supabaseServer } from '@/lib/supabase';
 import type { CartItem } from '@/lib/types';
-import { getCatalogUnitPrice, applyBlackFridayDiscount } from '@/lib/catalog-price';
+import { getCatalogUnitPrice, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 
 // Zod validation schemas
 const orderItemSchema = z.object({
@@ -165,10 +165,10 @@ export async function POST(request: Request) {
     // Query authoritative price from Supabase
     const { data: dbProducts } = await supabaseServer
       .from('products')
-      .select('id, price, name, colors')
+      .select('id, price, name, brand, colors')
       .in('id', productIds);
 
-    const priceMap = new Map<number, { price: string; colors?: { name: string; price?: string }[] }>();
+    const priceMap = new Map<number, { id: number; brand?: string; price: string; colors?: { name: string; price?: string }[] }>();
     if (dbProducts) {
       for (const p of dbProducts) {
         priceMap.set(p.id, p);
@@ -188,7 +188,7 @@ export async function POST(request: Request) {
     const validatedItems = orderItems.map((item) => {
       const pricedProduct = priceMap.get(item.productId);
       const basePrice = pricedProduct ? getCatalogUnitPrice(pricedProduct, item.color) : undefined;
-      const unitPrice = basePrice === undefined ? undefined : applyBlackFridayDiscount(basePrice);
+      const unitPrice = pricedProduct ? getCatalogSaleUnitPrice(pricedProduct, item.color) : undefined;
       if (unitPrice === undefined || unitPrice <= 0) {
         throw new Error(`Producto ID ${item.productId} no encontrado o sin precio válido.`);
       }
@@ -273,7 +273,7 @@ export async function POST(request: Request) {
 ${itemsWithAbsoluteImageUrls.map((item) => `• ${item.quantity}x ${escapeHtml(item.name)} (${escapeHtml(item.option)}${item.color ? ` - ${escapeHtml(item.color)}` : ''}) - Q${(item.price * item.quantity).toFixed(0)}`).join('\n')}
 --------------------------------------
 <b>Subtotal:</b> Q${calculatedSubtotal.toFixed(0)}
-${calculatedDiscount > 0 ? `<b>Black Friday (10%):</b> -Q${calculatedDiscount.toFixed(0)}\n` : ''}<b>Envío:</b> Q${calculatedShipping.toFixed(0)}
+${calculatedDiscount > 0 ? `<b>Black Friday:</b> -Q${calculatedDiscount.toFixed(0)}\n` : ''}<b>Envío:</b> Q${calculatedShipping.toFixed(0)}
 <b>Comisión Contra Entrega:</b> Q${calculatedCommission.toFixed(0)}
 <b>TOTAL:</b> <b>Q${calculatedTotal.toFixed(0)}</b>
 --------------------------------------

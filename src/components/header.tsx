@@ -399,7 +399,7 @@ const Header = () => {
 
       <aside className="black-friday-ribbon" aria-label="Promoción Black Friday">
         <span className="black-friday-ribbon-name">BLACK FRIDAY</span>
-        <strong className="black-friday-ribbon-percent">10%</strong>
+        <strong className="black-friday-ribbon-percent">10%–15%</strong>
         <span className="black-friday-ribbon-copy">DE DESCUENTO EN TODA LA TIENDA</span>
       </aside>
       <Cart />
