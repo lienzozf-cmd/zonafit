@@ -11,7 +11,12 @@ export default function FitAvatar({ gender, height, weight }: FitAvatarProps) {
   const female = gender === 'mujer';
   // Deliberately stylized athletic proportions, independent of size recommendations.
   const heightScale = .8 + (Math.min(210, Math.max(140, height)) - 140) / 70 * .24;
-  const widthScale = .84 + (Math.min(260, Math.max(80, weight)) - 80) / 180 * .32;
+  const weightRatio = (Math.min(260, Math.max(80, weight)) - 80) / 180;
+  // A lighter female build is slimmer; the same weight looks leaner on a taller frame.
+  const femaleHeightFactor = Math.min(1.1, Math.max(.92, Math.sqrt(178 / height)));
+  const widthScale = female
+    ? (.68 + Math.pow(weightRatio, .85) * .4) * femaleHeightFactor
+    : .84 + weightRatio * .32;
   const color = female ? '#f472b6' : '#38bdf8';
   const torso = female
     ? 'M103 70 Q93 73 86 83 L91 107 Q96 124 99 139 Q98 149 93 160 Q120 172 147 160 Q142 149 141 139 Q144 124 149 107 L154 83 Q147 73 137 70 L132 63 H108 Z'
