@@ -1782,3 +1782,15 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .black-friday-ribbon-motion { display: none; }
 }
+
+.fit-avatar {
+  display: block;
+  width: min(100%, 230px);
+  height: 290px;
+  overflow: visible;
+  filter: drop-shadow(0 0 12px currentColor);
+}
+.fit-avatar-body { transform-box: view-box; transform-origin: 0 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .fit-avatar-body { transition: transform 150ms ease-out; }
+}

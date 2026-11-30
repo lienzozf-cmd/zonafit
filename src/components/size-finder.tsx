@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo } from 'react';
 import { useRouter } from 'next/navigation';
+import FitAvatar from './fit-avatar';
 
 // Sizing calculation helper (Objective brands sizing guidelines)
 interface SizeRecommendation {
@@ -332,6 +333,7 @@ function calculateAllRecommendedSizes(
 }
 
 const SizeFinder = () => {
+  const controlId = React.useId();
   // Form states
   const [gender, setGender] = useState<'hombre' | 'mujer'>('hombre');
   const [height, setHeight] = useState<number>(178); // set default close to user example
@@ -403,9 +405,10 @@ const SizeFinder = () => {
                     type="button"
                     disabled={isRedirecting}
                     onClick={() => setGender('hombre')}
+                    aria-pressed={gender === 'hombre'}
                     className={`py-3 px-6 rounded-xl border font-bold text-sm tracking-wide transition-all ${
                       gender === 'hombre'
-                        ? 'border-red-600 bg-red-950/20 text-white shadow-[0_0_15px_rgba(220,38,38,0.15)]'
+                        ? 'border-sky-400 bg-sky-950/20 text-sky-200 shadow-[0_0_20px_rgba(56,189,248,0.35)]'
                         : 'border-zinc-800 bg-zinc-900/40 text-zinc-500 hover:text-zinc-300 hover:border-zinc-700'
                     } ${isRedirecting ? 'opacity-50 cursor-not-allowed' : ''}`}
                   >
@@ -415,9 +418,10 @@ const SizeFinder = () => {
                     type="button"
                     disabled={isRedirecting}
                     onClick={() => setGender('mujer')}
+                    aria-pressed={gender === 'mujer'}
                     className={`py-3 px-6 rounded-xl border font-bold text-sm tracking-wide transition-all ${
                       gender === 'mujer'
-                        ? 'border-red-600 bg-red-950/20 text-white shadow-[0_0_15px_rgba(220,38,38,0.15)]'
+                        ? 'border-pink-400 bg-pink-950/20 text-pink-200 shadow-[0_0_20px_rgba(244,114,182,0.35)]'
                         : 'border-zinc-800 bg-zinc-900/40 text-zinc-500 hover:text-zinc-300 hover:border-zinc-700'
                     } ${isRedirecting ? 'opacity-50 cursor-not-allowed' : ''}`}
                   >
@@ -446,17 +450,19 @@ const SizeFinder = () => {
               {/* Height Slider */}
               <div>
                 <div className="flex justify-between items-center mb-2">
-                  <label className="text-zinc-400 text-xs font-bold uppercase tracking-wider">Altura</label>
+                  <label htmlFor={`${controlId}-height`} className="text-zinc-400 text-xs font-bold uppercase tracking-wider">Altura</label>
                   <span className="text-white font-mono font-bold text-lg">{height} cm</span>
                 </div>
                 <input
                   type="range"
+                  id={`${controlId}-height`}
+                  aria-valuetext={`${height} centímetros`}
                   min="140"
                   max="210"
                   disabled={isRedirecting}
                   value={height}
                   onChange={(e) => setHeight(parseInt(e.target.value))}
-                  className={`w-full h-2 bg-zinc-900 rounded-lg appearance-none cursor-pointer accent-red-600 focus:outline-none ${isRedirecting ? 'opacity-50 cursor-not-allowed' : ''}`}
+                  className={`w-full h-2 bg-zinc-900 rounded-lg appearance-none cursor-pointer accent-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white ${isRedirecting ? 'opacity-50 cursor-not-allowed' : ''}`}
                 />
                 <div className="flex justify-between text-[10px] text-zinc-600 mt-1 font-mono">
                   <span>140 cm</span>
@@ -468,17 +474,19 @@ const SizeFinder = () => {
               {/* Weight Slider */}
               <div>
                 <div className="flex justify-between items-center mb-2">
-                  <label className="text-zinc-400 text-xs font-bold uppercase tracking-wider">Peso</label>
+                  <label htmlFor={`${controlId}-weight`} className="text-zinc-400 text-xs font-bold uppercase tracking-wider">Peso</label>
                   <span className="text-white font-mono font-bold text-lg">{weight} lbs</span>
                 </div>
                 <input
                   type="range"
+                  id={`${controlId}-weight`}
+                  aria-valuetext={`${weight} libras`}
                   min="80"
                   max="260"
                   disabled={isRedirecting}
                   value={weight}
                   onChange={(e) => setWeight(parseInt(e.target.value))}
-                  className={`w-full h-2 bg-zinc-900 rounded-lg appearance-none cursor-pointer accent-red-600 focus:outline-none ${isRedirecting ? 'opacity-50 cursor-not-allowed' : ''}`}
+                  className={`w-full h-2 bg-zinc-900 rounded-lg appearance-none cursor-pointer accent-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white ${isRedirecting ? 'opacity-50 cursor-not-allowed' : ''}`}
                 />
                 <div className="flex justify-between text-[10px] text-zinc-600 mt-1 font-mono">
                   <span>80 lbs</span>
@@ -578,10 +586,13 @@ const SizeFinder = () => {
                 </div>
               ) : (
                 <div className="flex flex-col items-center justify-center p-4">
-                  <div className="text-red-600/40 text-5xl mb-4">📐</div>
                   <h3 className="text-white font-bold text-base mb-2 italic">Perfil de Ajuste de Ropa</h3>
+                  <FitAvatar gender={gender} height={height} weight={weight} />
+                  <p className={`font-mono text-sm font-bold mb-3 ${gender === 'hombre' ? 'text-sky-300' : 'text-pink-300'}`}>
+                    {height} cm · {weight} lbs
+                  </p>
                   <p className="text-zinc-500 text-xs leading-relaxed max-w-xs">
-                    Ingresa tus especificaciones de altura, peso y tipo de prenda. Calcularemos tu talla recomendada y generaremos tu perfil completo de tallas para playeras, pants y sudaderas.
+                    Mueve altura y peso para ajustar tu figura atlética y ver tu talla recomendada. Ilustración orientativa del ajuste de ropa.
                   </p>
                 </div>
               )}
