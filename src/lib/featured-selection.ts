@@ -2,7 +2,7 @@ import type { Product } from './data';
 
 // This is the homepage display order, independent of stock or catalog order.
 export const FEATURED_SELECTION: { id: number; preferredColorName?: string }[] = [
-  { id: 3 },
+  { id: 2643 },
   { id: 3052, preferredColorName: 'All Black' },
   { id: 9113 },
   { id: 9112, preferredColorName: 'Amethyst' },
