@@ -4,8 +4,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { navLinks, isProductAvailable } from '@/lib/data';
 import type { Product } from '@/lib/data';
-import { Search, ShoppingCart, Menu, Pause, Play } from 'lucide-react';
+import { Search, ShoppingCart, Menu } from 'lucide-react';
 import Cart from './cart';
+import BlackFridayCountdown from './black-friday-countdown';
 import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from './ui/sheet';
@@ -94,7 +95,6 @@ const Header = () => {
   const setIsCartOpen = useCartStore((state) => state.setIsCartOpen);
   const itemCount = useCartStore((state) => state.itemCount);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isRibbonPaused, setIsRibbonPaused] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
   const [searchResults, setSearchResults] = useState<Product[]>([]);
@@ -398,14 +398,12 @@ const Header = () => {
         </div>
       </header>
 
-      <aside data-paused={isRibbonPaused} className="black-friday-ribbon" aria-label="Promoción Black Friday">
+      <aside className="black-friday-ribbon" aria-label="Promoción Black Friday">
         <span className="black-friday-ribbon-shine" aria-hidden="true" />
         <span className="black-friday-ribbon-name">BLACK FRIDAY</span>
         <strong className="black-friday-ribbon-percent">10%–15%</strong>
         <span className="black-friday-ribbon-copy">DE DESCUENTO EN TODA LA TIENDA</span>
-        <button type="button" className="black-friday-ribbon-motion" onClick={() => setIsRibbonPaused(paused => !paused)} aria-label={isRibbonPaused ? 'Reanudar luz de Black Friday' : 'Pausar luz de Black Friday'}>
-          {isRibbonPaused ? <Play size={14} aria-hidden="true" /> : <Pause size={14} aria-hidden="true" />}
-        </button>
+        <BlackFridayCountdown />
       </aside>
       <Cart />
     </>

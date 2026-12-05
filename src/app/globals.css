@@ -1706,7 +1706,11 @@ footer {
   font-weight: 800;
   letter-spacing: .065em;
 }
-.black-friday-ribbon-name { color: inherit; font-weight: 900; }
+.black-friday-ribbon-name {
+  color: #fff5a3;
+  font-weight: 900;
+  text-shadow: 0 0 3px #fffde0, 0 0 8px #ffe34d, 0 0 18px #ffd000aa;
+}
 .black-friday-ribbon-percent {
   padding: 2px 8px;
   border-radius: 5px;
@@ -1759,28 +1763,12 @@ footer {
   background: linear-gradient(105deg, transparent 40%, #ffffff22 46%, #ffffffaa 50%, #ffffff22 54%, transparent 60%);
   transform: translateX(-110%);
 }
-.black-friday-ribbon-motion {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  min-width: 28px;
-  min-height: 28px;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-}
-.black-friday-ribbon-motion:focus-visible { outline: 2px solid white; outline-offset: 3px; }
 @keyframes black-friday-shine {
   0% { transform: translateX(-110%); }
   65%, 100% { transform: translateX(110%); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .black-friday-ribbon-shine::before { animation: black-friday-shine 1s linear infinite; }
-}
-.black-friday-ribbon[data-paused='true'] .black-friday-ribbon-shine::before { animation-play-state: paused; }
-@media (prefers-reduced-motion: reduce) {
-  .black-friday-ribbon-motion { display: none; }
 }
 
 .fit-avatar {
@@ -1793,4 +1781,22 @@ footer {
 .fit-avatar-body { transform-box: view-box; transform-origin: 0 0; }
 @media (prefers-reduced-motion: no-preference) {
   .fit-avatar-body { transition: transform 150ms ease-out; }
+}
+
+.black-friday-countdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #ff5353;
+  text-shadow: 0 0 6px #ff202088;
+}
+.black-friday-countdown-label { font-size: .625rem; letter-spacing: .04em; }
+.black-friday-countdown-units { display: flex; gap: 6px; }
+.black-friday-countdown-unit { display: grid; gap: 1px; min-width: 24px; }
+.black-friday-countdown-unit strong { font-size: 1rem; font-variant-numeric: tabular-nums; line-height: 1; }
+.black-friday-countdown-unit > span { font-size: .5rem; letter-spacing: .025em; }
+@media (max-width: 1024px) {
+  .black-friday-ribbon { column-gap: 10px; }
+  .black-friday-countdown { flex-basis: 100%; }
 }
