@@ -9,6 +9,7 @@ import MetaPixel from '@/components/meta-pixel';
 import CookieConsent from '@/components/cookie-consent';
 import MouseTrail from '@/components/mouse-trail';
 import CarbonFiberBackground from '@/components/carbon-fiber-background';
+import ChristmasAtmosphere from '@/components/christmas-atmosphere';
 
 import { SITE_URL as siteUrl } from '@/lib/seo';
 
@@ -145,6 +146,7 @@ export default function RootLayout({
       </head>
       <body className="relative min-h-screen">
         <CarbonFiberBackground />
+        <ChristmasAtmosphere />
         <MetaPixel />
         <AnalyticsTracker />
         <MouseTrail />

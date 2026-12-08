@@ -1,5 +1,7 @@
 'use client';
 
+import { GENERAL_MUSIC_SRC } from '@/lib/music-tracks';
+
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -381,9 +383,9 @@ export default function DemonSlayerColeccionPage() {
     fetchProducts();
   }, [fetchProducts]);
 
-  // Audio track Demon Slayer Opening
+  // Use the general track on this retained collection route.
   useEffect(() => {
-    const audio = new Audio('/Demon Slayer - Opening .mp3');
+    const audio = new Audio(GENERAL_MUSIC_SRC);
     audio.loop = true;
     audio.volume = 0.6;
     audioRef.current = audio;
@@ -516,7 +518,7 @@ export default function DemonSlayerColeccionPage() {
             ) : (
               <>
                 <VolumeX className="w-4 h-4 text-zinc-400" />
-                <span className="text-zinc-400 font-bold tracking-wider">Activar Opening</span>
+                <span className="text-zinc-400 font-bold tracking-wider">Activar música</span>
               </>
             )}
           </button>

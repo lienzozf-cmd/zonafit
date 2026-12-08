@@ -1,5 +1,5 @@
 'use client';
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -9,18 +9,13 @@ import {
   type CarouselApi,
 } from '@/components/ui/carousel';
 import Autoplay from "embla-carousel-autoplay"
-import { Dumbbell } from 'lucide-react';
-import DemonSlayerBanner from '@/components/demon-slayer-banner';
-import SpidermanBoxBanner from '@/components/spiderman-box-banner';
+import { Dumbbell, Pause, Play } from 'lucide-react';
+import BatmanBanner from '@/components/batman-banner';
 
 const banners = [
   {
-    isDemonSlayer: true,
-    alt: 'Demon Slayer: Kimetsu no Yaiba x Zona Fit'
-  },
-  {
-    isInteractive: true,
-    alt: 'Caja Spider-Man x Civil Regime'
+    isBatman: true,
+    alt: 'Batman: Gotham Night Collection'
   },
   { src: '/assets/images/banners/banner2.webp', alt: 'Banner 2' },
   { src: '/assets/images/banners/banner1.webp', alt: 'Banner 1' },
@@ -34,6 +29,11 @@ const HeroSection = () => {
   const [current, setCurrent] = useState(0)
   const [count, setCount] = useState(0)
   const [visitedSlides, setVisitedSlides] = useState<number[]>([0])
+  const [motionPaused, setMotionPaused] = useState(false)
+  const autoplayPlugin = useMemo(() => Autoplay({
+    delay: (scrollSnaps) => scrollSnaps.map((_, index) => index === 0 ? 14000 : 5000),
+    stopOnInteraction: false,
+  }), []);
 
   useEffect(() => {
     if (!api) {
@@ -47,8 +47,12 @@ const HeroSection = () => {
       setVisitedSlides(previous => previous.includes(selected) ? previous : [...previous, selected]);
     };
     onSelect();
+    const preference = matchMedia('(prefers-reduced-motion: reduce)');
+    const applyPreference = () => { if (preference.matches) { api.plugins()?.autoplay?.stop(); setMotionPaused(true); } };
+    applyPreference();
+    preference.addEventListener('change', applyPreference);
     api.on('select', onSelect);
-    return () => { api.off('select', onSelect); };
+    return () => { api.off('select', onSelect); preference.removeEventListener('change', applyPreference); };
   }, [api])
 
   const scrollTo = useCallback(
@@ -64,11 +68,11 @@ const HeroSection = () => {
       const autoplay = api.plugins()?.autoplay;
       if (isOpen) {
         autoplay?.stop();
-      } else {
+      } else if (!motionPaused) {
         autoplay?.play();
       }
     },
-    [api]
+    [api, motionPaused]
   );
 
   return (
@@ -76,13 +80,7 @@ const HeroSection = () => {
       <Carousel
         setApi={setApi}
         className="w-full h-full"
-        plugins={[
-          Autoplay({
-            delay: (scrollSnaps) =>
-              scrollSnaps.map((_, index) => (index === 0 || index === 1 ? 10000 : 5000)),
-            stopOnInteraction: false,
-          }),
-        ]}
+        plugins={[autoplayPlugin]}
         opts={{
           loop: true,
         }}
@@ -91,13 +89,12 @@ const HeroSection = () => {
           {banners.map((banner, index) => (
             <CarouselItem key={index}>
               {!visitedSlides.includes(index) ? (
-                <div aria-hidden="true" className="relative aspect-[16/9] md:h-[85vh] w-full bg-black" />
-              ) : banner.isDemonSlayer ? (
-                <DemonSlayerBanner onOpenChange={handleBoxOpenChange} />
-              ) : banner.isInteractive ? (
-                <SpidermanBoxBanner onOpenChange={handleBoxOpenChange} />
+                <div aria-hidden="true" className="hero-static-slide" />
+              ) : banner.isBatman ? (
+                <BatmanBanner onOpenChange={handleBoxOpenChange} motionPaused={motionPaused} />
               ) : (
-                <div className="relative aspect-[16/9] md:h-[85vh] w-full">
+                <div className="hero-static-slide">
+                  <Image src={banner.src!} alt="" aria-hidden="true" fill sizes="94vw" loading="lazy" fetchPriority="low" quality={80} className="hero-static-backdrop" />
                   <Image
                     src={banner.src!}
                     alt={banner.alt}
@@ -106,7 +103,7 @@ const HeroSection = () => {
                     loading={index === 0 ? 'eager' : 'lazy'}
                     fetchPriority={index === 0 ? 'high' : 'low'}
                     sizes="(max-width: 768px) 100vw, 94vw"
-                    className="object-cover md:object-contain"
+                    className="object-contain"
                     data-ai-hint="fitness store"
                     quality={80}
                   />
@@ -136,9 +133,16 @@ const HeroSection = () => {
         </Link>
       </div>
       <div className="carousel-dots">
+        <button type="button" className="hero-motion-control" aria-label={motionPaused ? 'Reanudar animación de banners' : 'Pausar animación de banners'} onClick={() => {
+          if (motionPaused) api?.plugins()?.autoplay?.play(); else api?.plugins()?.autoplay?.stop();
+          setMotionPaused(!motionPaused);
+        }}>{motionPaused ? <Play size={13} aria-hidden="true" /> : <Pause size={13} aria-hidden="true" />}</button>
         {Array.from({ length: count }).map((_, index) => (
           <button
             key={index}
+            type="button"
+            aria-label={`Ver banner ${index + 1}: ${banners[index].alt}`}
+            aria-current={index === current ? 'true' : undefined}
             onClick={() => scrollTo(index)}
             className={`dot ${index === current ? 'is-selected' : ''}`}
           />

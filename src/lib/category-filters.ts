@@ -1,4 +1,5 @@
 import type { Product } from './data';
+import { isBatmanProduct } from './batman-collection';
 
 const animeKeywords = [
   'naruto', 'inosuke', 'tanjiro', 'nezuko', 'zenitsu', 'uzui',
@@ -86,7 +87,7 @@ export const categoryFilters: Record<string, (p: Product) => boolean> = {
     }
     return false;
   },
-  'coleccion-batman': (p) => /batman/i.test(`${p.name} ${p.description || ''}`),
+  'coleccion-batman': isBatmanProduct,
   'coleccion-superman': (p) => {
     const nameLower = (p.name || '').toLowerCase();
     const descLower = (p.description || '').toLowerCase();

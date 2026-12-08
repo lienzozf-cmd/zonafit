@@ -1,0 +1,36 @@
+const fs=require('node:fs'),vm=require('node:vm'),ts=require('typescript'),assert=require('node:assert/strict');
+function load(file,mocks={}) {
+ const compiled=ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText;
+ const context={exports:{},console,require:name=>{if(name in mocks)return mocks[name];throw Error('Unexpected import '+name);}};
+ vm.runInNewContext(compiled,context);return context.exports;
+}
+const {isBatmanProduct,getBatmanCollection}=load('src/lib/batman-collection.ts');
+const data=require('../src/lib/products.json');
+const expected=[2720,3024,3029,3033,3034,3050,3052,3055,3056,9101];
+assert.deepEqual(Array.from(getBatmanCollection(data),p=>p.id).sort((a,b)=>a-b),expected);
+const emptyStock=data.map(p=>({...p,availability:'Agotado',options:{...p.options,values:p.options.values.map(o=>({...o,stock:0}))},colors:p.colors?.map(c=>({...c,options:{...c.options,values:c.options.values.map(o=>({...o,stock:0}))}}))}));
+assert.deepEqual(Array.from(getBatmanCollection(emptyStock),p=>p.id).sort((a,b)=>a-b),expected,'All ten models remain in the collection when sold out');
+assert(!getBatmanCollection(data.map(p=>({...p,visible:false}))).length,'Hidden catalog entries remain private');
+const sample={...data.find(p=>p.id===3052),name:'Night collection',description:'',feature1:'',feature2:'',feature3:'',feature4:'',colors:[],images:[]};
+assert(!isBatmanProduct(sample));
+assert(isBatmanProduct({...sample,images:[{src:'/assets/batman-shirt.webp',alt:'',dataAiHint:''}]}));
+assert(isBatmanProduct({...sample,description:'Gotham edition'}));
+assert(isBatmanProduct({...sample,colors:[{name:'Joker',imageSrc:''}]}));
+assert(!isBatmanProduct({...sample,category:'suplemento',name:'Batman protein'}));
+const filter=load('src/lib/category-filters.ts',{'./batman-collection':{isBatmanProduct}}).categoryFilters['coleccion-batman'];
+assert.deepEqual(data.filter(filter).map(p=>p.id),Array.from(getBatmanCollection(data),p=>p.id),'Banner and collection page share membership');
+const music=load('src/lib/music-tracks.ts');
+assert.equal(music.getMusicTrack({}),music.GENERAL_MUSIC_SRC);
+assert.equal(music.getMusicTrack({pathname:'/coleccion/batman'}),music.GENERAL_MUSIC_SRC);
+assert.equal(music.getMusicTrack({productId:3052}),music.GENERAL_MUSIC_SRC);
+assert.equal(music.getMusicTrack({gender:'mujer'}),music.WOMEN_MUSIC_SRC);
+assert.equal(music.getMusicTrack({productId:3}),music.LIFTING_MUSIC_SRC);
+for(const file of [music.GENERAL_MUSIC_SRC,music.WOMEN_MUSIC_SRC,music.LIFTING_MUSIC_SRC]) assert(fs.existsSync('public'+file),file);
+assert(music.hasCollectionAudio('/coleccion/spiderman'));
+assert(!music.hasCollectionAudio('/coleccion/batman'));
+assert(!music.hasCollectionAudio('/spiderman-other'));
+const hero=fs.readFileSync('src/components/hero-section.tsx','utf8');
+assert(!/DemonSlayerBanner|SpidermanBoxBanner/.test(hero));
+assert(hero.includes('BatmanBanner'));
+assert(!/Chris Brown/.test(fs.readFileSync('src/components/background-music.tsx','utf8')));
+console.log('Batman and seasonal checks passed: all ten models including sold-out garments, shared category membership, metadata matching, music asset availability and banner replacement.');

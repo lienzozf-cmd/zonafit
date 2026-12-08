@@ -1,0 +1,7 @@
+import type { SVGProps } from 'react';
+
+export default function BatmanEmblem(props: SVGProps<SVGSVGElement>) {
+  return <svg viewBox="0 0 400 190" fill="currentColor" aria-hidden="true" {...props}>
+    <path d="M200 40 188 22 181 55C166 57 153 54 138 45 120 35 109 22 102 10 98 35 87 43 69 44 48 43 27 30 5 10 17 59 43 99 83 117 84 101 96 95 108 99 122 103 129 116 129 132 148 121 174 132 200 180 226 132 252 121 271 132 271 116 278 103 292 99 304 95 316 101 317 117 357 99 383 59 395 10 373 30 352 43 331 44 313 43 302 35 298 10 291 22 280 35 262 45 247 54 234 57 219 55L212 22Z" />
+  </svg>;
+}

@@ -273,7 +273,7 @@ export async function POST(request: Request) {
 ${itemsWithAbsoluteImageUrls.map((item) => `• ${item.quantity}x ${escapeHtml(item.name)} (${escapeHtml(item.option)}${item.color ? ` - ${escapeHtml(item.color)}` : ''}) - Q${(item.price * item.quantity).toFixed(0)}`).join('\n')}
 --------------------------------------
 <b>Subtotal:</b> Q${calculatedSubtotal.toFixed(0)}
-${calculatedDiscount > 0 ? `<b>Black Friday:</b> -Q${calculatedDiscount.toFixed(0)}\n` : ''}<b>Envío:</b> Q${calculatedShipping.toFixed(0)}
+<b>Envío:</b> Q${calculatedShipping.toFixed(0)}
 <b>Comisión Contra Entrega:</b> Q${calculatedCommission.toFixed(0)}
 <b>TOTAL:</b> <b>Q${calculatedTotal.toFixed(0)}</b>
 --------------------------------------

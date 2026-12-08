@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const product = products.find(p => String(p.id) === id && p.visible !== false);
   if (!product) return { title: 'Producto no encontrado', robots: { index: false, follow: true } };
   const title = `${product.name} | ${product.brand} Guatemala`;
-  const description = `${product.name} de ${product.brand}. ${product.description || ''} Precio Black Friday: ${formatQuetzales(getCatalogSaleUnitPrice(product))}. Consulta tallas y disponibilidad. Envíos en Guatemala.`.replace(/\s+/g, ' ').slice(0, 300);
+  const description = `${product.name} de ${product.brand}. ${product.description || ''} Precio: ${formatQuetzales(getCatalogSaleUnitPrice(product))}. Consulta tallas y disponibilidad. Envíos en Guatemala.`.replace(/\s+/g, ' ').slice(0, 300);
   const image = absoluteUrl(product.images?.[0]?.src || '/assets/images/logos/logo.webp');
   return {
     title, description, alternates: { canonical: `/product/${product.id}` },

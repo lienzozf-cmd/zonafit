@@ -638,12 +638,8 @@ export default function CheckoutPage() {
                 {/* Financial breakdown */}
                 <div className="mt-6 border-t border-zinc-800 pt-4 space-y-2.5 text-sm">
                   <div className="flex justify-between text-zinc-400">
-                    <span>Subtotal sin descuento</span>
+                    <span>Subtotal</span>
                     <span className="font-bold text-white font-mono">{formatQuetzales(subtotal)}</span>
-                  </div>
-                  <div className="flex justify-between gap-3 rounded-lg border border-amber-400/30 bg-amber-400/10 p-2 font-bold text-amber-300">
-                    <span>Descuento Black Friday</span>
-                    <span className="font-mono">−{formatQuetzales(discountAmount)}</span>
                   </div>
                   <div className="flex justify-between text-zinc-400">
                     <span className="flex items-center gap-1.5">

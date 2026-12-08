@@ -4,7 +4,7 @@ import { useParams, useRouter } from 'next/navigation';
 import Image from 'next/image';
 import type { Product, ProductOption, ProductColor } from '@/lib/data';
 import { getProductCharacteristics } from '@/lib/product-characteristics';
-import { getBlackFridayPercent, getCatalogUnitPrice, getCatalogSaleUnitPrice, formatQuetzales } from '@/lib/catalog-price';
+import { getCatalogUnitPrice, getCatalogSaleUnitPrice, formatQuetzales } from '@/lib/catalog-price';
 import { useToast } from '@/hooks/use-toast';
 import { Button } from '@/components/ui/button';
 import { Check, Shield, ArrowLeft, Pill, Server, ZoomIn, X, Activity, Layers, Zap, Wind, Sparkles, ShieldCheck, Droplets, Flame, Dumbbell } from 'lucide-react';
@@ -333,7 +333,6 @@ const ProductDetailPage = ({ initialProduct }: { initialProduct: Product }) => {
 
   const isPendingOption = hasMultipleOptions && !selectedOption;
 
-  const basePriceNum = getCatalogUnitPrice(product, selectedColor?.name);
   const salePrice = getCatalogSaleUnitPrice(product, selectedColor?.name);
 
   return (
@@ -451,8 +450,6 @@ const ProductDetailPage = ({ initialProduct }: { initialProduct: Product }) => {
                 <p className="text-3xl md:text-4xl font-black text-white tracking-tighter">
                   {formatQuetzales(salePrice)}
                 </p>
-                <p className="text-lg text-zinc-400 line-through font-bold">{formatQuetzales(basePriceNum)}</p>
-                <span className="rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-xs font-black text-amber-300">BLACK FRIDAY −{getBlackFridayPercent(product)}%</span>
               </div>
             </div>
 

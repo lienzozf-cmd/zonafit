@@ -6,7 +6,6 @@ import { navLinks, isProductAvailable } from '@/lib/data';
 import type { Product } from '@/lib/data';
 import { Search, ShoppingCart, Menu } from 'lucide-react';
 import Cart from './cart';
-import BlackFridayCountdown from './black-friday-countdown';
 import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from './ui/sheet';
@@ -284,7 +283,7 @@ const Header = () => {
   const MobileMenu = () => (
      <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
         <SheetTrigger asChild>
-            <button className="mobile-menu-button">
+            <button type="button" className="mobile-menu-button" aria-label="Abrir menú">
             <Menu className="cart-icon" />
             </button>
         </SheetTrigger>
@@ -302,6 +301,7 @@ const Header = () => {
   return (
     <>
       <header className="site-header">
+        <div className="holiday-garland" aria-hidden="true" />
         {isMobile ? <MobileMenu /> : (
           <>
             <div className="site-branding">
@@ -398,13 +398,6 @@ const Header = () => {
         </div>
       </header>
 
-      <aside className="black-friday-ribbon" aria-label="Promoción Black Friday">
-        <span className="black-friday-ribbon-shine" aria-hidden="true" />
-        <span className="black-friday-ribbon-name">BLACK FRIDAY</span>
-        <strong className="black-friday-ribbon-percent">10%–15%</strong>
-        <span className="black-friday-ribbon-copy">DE DESCUENTO EN TODA LA TIENDA</span>
-        <BlackFridayCountdown />
-      </aside>
       <Cart />
     </>
   );

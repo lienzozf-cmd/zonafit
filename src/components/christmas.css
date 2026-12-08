@@ -1,0 +1,19 @@
+/* Snow lives below the storefront content; the opaque footer covers this layer. */
+.winter-snow { position:fixed; inset:0; z-index:0; overflow:hidden; pointer-events:none; contain:strict; color:#e4f3ff; }
+.winter-flake { position:absolute; top:-24px; display:block; border-radius:50%; background:#e1edf2; opacity:.55; }
+.winter-crystal { background:none; border-radius:0; opacity:.55; }
+.winter-crystal svg { width:100%; height:100%; }
+.winter-snow[data-paused="true"] { visibility:hidden; }
+.winter-snow[data-paused="true"] .winter-flake { animation-play-state:paused; }
+.winter-snow-control { position:fixed; z-index:60; bottom:18px; left:18px; display:flex; align-items:center; gap:6px; padding:8px 11px; min-height:34px; background:#0b1514df; border:1px solid #325146; border-radius:20px; color:#c4d7d0; font-size:9px; letter-spacing:.03em; box-shadow:0 4px 20px #0003; }
+.winter-snow-control:hover { border-color:#6c9d86; background:#12231e; }
+.winter-snow-control:focus-visible { outline:2px solid #c6e4d0; outline-offset:4px; }
+.winter-snow-control:disabled { opacity:.65; cursor:default; }
+.holiday-garland { position:absolute; inset-inline:3%; top:-16px; height:41px; background:url('/assets/images/seasonal/pine-garland.svg') repeat-x center top / 245px 41px; pointer-events:none; z-index:3; filter:drop-shadow(0 3px 3px #0008); }
+.holiday-garland::after { content:''; position:absolute; left:49%; top:6px; width:24px; height:24px; background:url('/assets/images/seasonal/christmas-bow.svg') no-repeat center / contain; }
+@media (prefers-reduced-motion: no-preference) {
+ .winter-flake { animation:winter-fall var(--snow-duration) var(--snow-delay) linear infinite; }
+}
+@keyframes winter-fall { from { transform:translate3d(0,-10px,0) rotate(0deg); } to { transform:translate3d(var(--snow-drift),calc(100vh + 35px),0) rotate(190deg); } }
+@media (prefers-reduced-motion: reduce) { .winter-snow { display:none; } }
+@media (max-width: 767px) { .winter-flake:nth-child(n+23) { display:none; } .winter-snow-control { bottom:12px; left:12px; font-size:8px; padding:7px 10px; } .holiday-garland { top:-12px; height:32px; background-size:200px 33px; inset-inline:6%; } .holiday-garland::after { width:19px; height:19px; top:5px; } }

@@ -1,5 +1,7 @@
 'use client';
 
+import { GENERAL_MUSIC_SRC } from '@/lib/music-tracks';
+
 import React, { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -112,9 +114,9 @@ export default function SpidermanColeccionPage() {
     return 0;
   });
 
-  // Initialize Post Malone Sunflower track
+  // Use the new general track on this retained collection route
   useEffect(() => {
-    const audioUrl = '/' + encodeURIComponent('Post Malone, Swae Lee - Sunflower (Spider-Man Into the Spider-Verse).mp3');
+    const audioUrl = GENERAL_MUSIC_SRC;
     const audio = new Audio(audioUrl);
     audio.loop = true;
     audio.volume = 0.65;
@@ -201,7 +203,7 @@ export default function SpidermanColeccionPage() {
               <span>Volver a la tienda</span>
             </Link>
 
-            {/* Sunflower Music Pill */}
+            {/* General music control */}
             <button
               type="button"
               onClick={toggleSound}
@@ -211,7 +213,7 @@ export default function SpidermanColeccionPage() {
               {isPlaying ? (
                 <>
                   <Volume2 className="w-3.5 h-3.5 text-red-400 animate-pulse" />
-                  <span className="hidden xs:inline">Sunflower · Post Malone</span>
+                  <span className="hidden xs:inline">Something in the Way · Nirvana</span>
                   <span className="xs:hidden">Música ON</span>
                 </>
               ) : (

@@ -6,7 +6,7 @@ function load(file) {
   const { outputText } = ts.transpileModule(fs.readFileSync(file, 'utf8'), {
     compilerOptions: { module: ts.ModuleKind.CommonJS },
   });
-  const context = { exports: {}, console };
+  const context = { exports: {}, console, require: name => { if (name === './batman-collection') return load('src/lib/batman-collection.ts'); throw new Error('Unexpected import: ' + name); } };
   vm.runInNewContext(outputText, context);
   return context.exports;
 }

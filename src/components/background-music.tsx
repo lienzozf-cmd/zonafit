@@ -1,202 +1,78 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
 import { usePathname } from 'next/navigation';
+import { GENERAL_MUSIC_SRC, getMusicTrack, hasCollectionAudio } from '@/lib/music-tracks';
 
-const BackgroundMusic = () => {
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [showUI, setShowUI] = useState(false);
+export default function BackgroundMusic() {
   const pathname = usePathname();
+  const isAdmin = pathname.startsWith('/admin');
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const userPaused = useRef(false);
+  const interacted = useRef(false);
+  const suspended = useRef(false);
+  const [playing, setPlaying] = useState(false);
 
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
-
-    let targetSrc = '/Chris Brown - Turn Up The Music (Official Audio).mp3';
-
-    if (
-      pathname.startsWith('/coleccion/spiderman') || 
-      pathname === '/spiderman' ||
-      pathname.startsWith('/coleccion/demon-slayer') ||
-      pathname === '/demon-slayer'
-    ) {
-      audio.pause();
-      return;
-    } else if (pathname.startsWith('/mujeres')) {
-      targetSrc = '/Justin Bieber - Beauty And A Beat ft. Nicki Minaj (Official Audio).mp3';
-    } else if (pathname === '/product/3' || pathname === '/product/2671') {
-      targetSrc = '/DAVID LAID - Outside GYM MOTIVATION.mp3';
-    } else if (pathname.startsWith('/product/')) {
-      // Do nothing, let the custom event handle product page loads
-      return;
-    }
-
-    const currentRelativeSrc = audio.getAttribute('src');
-    if (currentRelativeSrc !== targetSrc) {
-      audio.src = targetSrc;
-      audio.load();
-      if (isPlaying) {
-        audio.play().catch(() => {});
-      }
-    }
-  }, [pathname, isPlaying]);
-
-  useEffect(() => {
-    const uiTimer = setTimeout(() => setShowUI(true), 3500);
-
-    const audio = audioRef.current;
-    if (!audio) return;
-
-    audio.volume = 0.4;
-    audio.muted = true; // Start muted — browsers ALWAYS allow this
-
-    // Sync button icon with real audio state
-    audio.addEventListener('play', () => setIsPlaying(true));
-    audio.addEventListener('pause', () => setIsPlaying(false));
-
-    // Start playing immediately (muted — always allowed by Chrome)
-    audio.play().catch(() => {});
-
-    // KEY TRICK: Changing .muted on an already-playing audio does NOT
-    // require a user gesture — only the initial play() does.
-    // So mousemove CAN unmute without any Chrome restriction!
-    let unlocked = false;
-    const unlockAudio = () => {
-      if (unlocked) return;
-      unlocked = true;
-      audio.muted = false; // No user gesture needed — audio already playing!
-      window.removeEventListener('mousemove', unlockAudio);
-      window.removeEventListener('touchstart', unlockAudio);
-      window.removeEventListener('pointerdown', unlockAudio);
+    audio.volume = 0.35;
+    const play = () => {
+      if (userPaused.current || suspended.current || window.location.pathname.startsWith('/admin') || hasCollectionAudio(window.location.pathname)) return;
+      void audio.play().catch(() => { setPlaying(false); });
     };
-
-    const handlePlayEvent = (e: Event) => {
-      const customEvent = e as CustomEvent;
-      const gender = customEvent.detail?.gender;
-      const productId = customEvent.detail?.productId;
-      
-      let targetSrc = '/Chris Brown - Turn Up The Music (Official Audio).mp3';
-
-      if (productId === 3 || productId === 2671) {
-        targetSrc = '/DAVID LAID - Outside GYM MOTIVATION.mp3';
-      } else if (gender === 'mujer') {
-        targetSrc = '/Justin Bieber - Beauty And A Beat ft. Nicki Minaj (Official Audio).mp3';
-      }
-
-      audio.muted = false;
-      
-      const currentRelativeSrc = audio.getAttribute('src');
-      if (currentRelativeSrc !== targetSrc) {
-        audio.src = targetSrc;
-        audio.load();
-        audio.play().catch(() => {});
-      } else if (audio.paused) {
-        audio.play().catch(() => {});
-      }
+    const unlock = () => {
+      interacted.current = true; play();
+      window.removeEventListener('pointerdown', unlock); window.removeEventListener('keydown', unlock);
     };
-
-    const handlePauseBgMusic = () => {
-      const audio = audioRef.current;
-      if (!audio) return;
-      audio.pause();
+    const requestTrack = (event: Event) => {
+      const detail = (event as CustomEvent<{ gender?: string; productId?: number }>).detail || {};
+      const src = getMusicTrack(detail);
+      if (audio.getAttribute('src') !== src) { audio.src = src; audio.load(); }
+      if (interacted.current) play();
     };
-
-    const handleResumeBgMusic = () => {
-      const audio = audioRef.current;
-      if (!audio) return;
-      // Do not resume on spiderman or demon-slayer route
-      if (
-        window.location.pathname.startsWith('/coleccion/spiderman') || 
-        window.location.pathname === '/spiderman' ||
-        window.location.pathname.startsWith('/coleccion/demon-slayer') || 
-        window.location.pathname === '/demon-slayer'
-      ) {
-        return;
-      }
-      audio.muted = false;
-      audio.play().catch(() => {});
-    };
-
-    window.addEventListener('pause-background-music', handlePauseBgMusic);
-    window.addEventListener('resume-background-music', handleResumeBgMusic);
-
-    window.addEventListener('play-music', handlePlayEvent);
-
-    window.addEventListener('mousemove', unlockAudio, { once: true });
-    window.addEventListener('touchstart', unlockAudio, { once: true });
-    window.addEventListener('pointerdown', unlockAudio, { once: true });
-
+    const pause = () => { suspended.current = true; audio.pause(); };
+    const resume = () => { suspended.current = false; if (interacted.current) play(); };
+    const onPlay = () => setPlaying(true);
+    const onPause = () => setPlaying(false);
+    audio.addEventListener('play', onPlay); audio.addEventListener('pause', onPause);
+    audio.addEventListener('error', onPause);
+    window.addEventListener('pointerdown', unlock); window.addEventListener('keydown', unlock);
+    window.addEventListener('play-music', requestTrack);
+    window.addEventListener('pause-background-music', pause); window.addEventListener('resume-background-music', resume);
     return () => {
-      clearTimeout(uiTimer);
-      window.removeEventListener('pause-background-music', handlePauseBgMusic);
-      window.removeEventListener('resume-background-music', handleResumeBgMusic);
-      window.removeEventListener('play-music', handlePlayEvent as EventListener);
-      window.removeEventListener('mousemove', unlockAudio);
-      window.removeEventListener('touchstart', unlockAudio);
-      window.removeEventListener('pointerdown', unlockAudio);
+      audio.pause();
+      audio.removeEventListener('play', onPlay); audio.removeEventListener('pause', onPause); audio.removeEventListener('error', onPause);
+      window.removeEventListener('pointerdown', unlock); window.removeEventListener('keydown', unlock);
+      window.removeEventListener('play-music', requestTrack);
+      window.removeEventListener('pause-background-music', pause); window.removeEventListener('resume-background-music', resume);
     };
-  }, []);
+  }, [isAdmin]);
 
-  const toggle = (e: React.MouseEvent) => {
-    e.stopPropagation();
+  useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
-    // Make sure it's unmuted first
-    audio.muted = false;
-    if (audio.paused) {
-      audio.play().catch(() => {});
-    } else {
-      audio.pause();
+    if (pathname.startsWith('/admin') || hasCollectionAudio(pathname)) { audio.pause(); return; }
+    if (!pathname.startsWith('/product/') || /^\/product\/(3|2671)$/.test(pathname)) {
+      const track = getMusicTrack({ pathname });
+      if (audio.getAttribute('src') !== track) { audio.src = track; audio.load(); }
     }
+    if (interacted.current && !userPaused.current && !suspended.current) void audio.play().catch(() => {});
+  }, [pathname]);
+
+  const toggle = () => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    interacted.current = true;
+    if (!audio.paused) { userPaused.current = true; audio.pause(); }
+    else { userPaused.current = false; if (!suspended.current) void audio.play().catch(() => {}); }
   };
-
-  return (
-    <div className="fixed bottom-6 right-6 z-[100] pointer-events-none">
-      <audio ref={audioRef} src="/Chris Brown - Turn Up The Music (Official Audio).mp3" loop playsInline />
-
-      <AnimatePresence>
-        {showUI && (
-          <motion.button
-            onClick={toggle}
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.8 }}
-            whileHover={{ scale: 1.1, backgroundColor: '#ffd700' }}
-            whileTap={{ scale: 0.95 }}
-            className="pointer-events-auto flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-600 border border-yellow-300 text-black shadow-[0_0_15px_rgba(234,179,8,0.6)] cursor-pointer"
-            title={isPlaying ? 'Silenciar música' : 'Activar música'}
-          >
-            <AnimatePresence mode="wait">
-              {isPlaying ? (
-                <motion.div
-                  key="on"
-                  initial={{ opacity: 0, rotate: -15 }}
-                  animate={{ opacity: 1, rotate: 0 }}
-                  exit={{ opacity: 0, rotate: 15 }}
-                  transition={{ duration: 0.15 }}
-                >
-                  <Volume2 size={18} />
-                </motion.div>
-              ) : (
-                <motion.div
-                  key="off"
-                  initial={{ opacity: 0, rotate: -15 }}
-                  animate={{ opacity: 1, rotate: 0 }}
-                  exit={{ opacity: 0, rotate: 15 }}
-                  transition={{ duration: 0.15 }}
-                >
-                  <VolumeX size={18} />
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </motion.button>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-};
-
-export default BackgroundMusic;
+  if (isAdmin) return null;
+  return <div className="fixed bottom-5 right-5 z-[100]">
+    <audio ref={audioRef} src={GENERAL_MUSIC_SRC} loop playsInline preload="none" data-background-music />
+    <button type="button" onClick={toggle} aria-label={playing ? 'Silenciar música' : 'Activar música'} title={playing ? 'Silenciar música' : 'Activar música'} className="flex h-10 w-10 items-center justify-center rounded-full border border-amber-300/50 bg-zinc-950/90 text-amber-200 shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200">
+      {playing ? <Volume2 size={18} aria-hidden="true" /> : <VolumeX size={18} aria-hidden="true" />}
+    </button>
+  </div>;
+}

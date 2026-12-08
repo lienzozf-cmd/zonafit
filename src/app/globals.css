@@ -54,7 +54,7 @@ body {
   line-height: 1.6;
   overflow-x: hidden;
   margin: 0;
-  padding-top: 154px; /* Height of fixed floating header (desktop) */
+  padding-top: 100px; /* Space for the floating header. */
   /* GPU compositing for smoother rendering */
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
@@ -1431,7 +1431,7 @@ footer {
 }
 @media (max-width: 1024px) {
   body {
-    padding-top: 148px; /* Header height on mobile */
+    padding-top: 80px; /* Space for the mobile floating header. */
   }
 
   .site-header {
@@ -1678,99 +1678,6 @@ footer {
 }
 
 
-/* Compact promotion below the floating menu, with space reserved in the page. */
-.black-friday-ribbon {
-  position: fixed;
-  z-index: 90;
-  top: 91px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(92%, 1000px);
-  min-height: 40px;
-  padding: 7px 18px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 5px 12px;
-  border: 1px solid #ff7900;
-  border-radius: 12px;
-  isolation: isolate;
-  background: linear-gradient(180deg, #303030 0%, #111 42%, #020202 49%, #0b0b0b 100%);
-  box-shadow: 0 0 10px #ff790044, 0 5px 24px #000b, inset 0 1px 0 #ffffff55;
-  color: #ff8a1c;
-  text-shadow: 0 0 5px #ff7900aa, 0 0 12px #ff660066;
-  text-align: center;
-  line-height: 1.2;
-  font-size: clamp(.6875rem, .6rem + .3vw, .875rem);
-  font-weight: 800;
-  letter-spacing: .065em;
-}
-.black-friday-ribbon-name {
-  color: #fff5a3;
-  font-weight: 900;
-  text-shadow: 0 0 3px #fffde0, 0 0 8px #ffe34d, 0 0 18px #ffd000aa;
-}
-.black-friday-ribbon-percent {
-  padding: 2px 8px;
-  border-radius: 5px;
-  background: #070707;
-  color: inherit;
-  border: 1px solid #ff8a1c;
-  box-shadow: inset 0 0 8px #ff790033, 0 0 8px #ff790044;
-  font-size: 1.15em;
-}
-@media (max-width: 1024px) {
-  .black-friday-ribbon { top: 76px; max-width: 460px; padding: 6px 9px; gap: 4px 7px; }
-}
-@media (max-width: 420px) {
-  .black-friday-ribbon-copy { flex-basis: 100%; }
-}
-
-.black-friday-ribbon::after {
-  content: '';
-  position: absolute;
-  inset: -1px;
-  border: 1px solid #ffb04f;
-  border-radius: inherit;
-  box-shadow: 0 0 15px #ff7900cc, 0 0 35px #ff660077, inset 0 0 18px #ff790022;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 180ms ease-out;
-}
-@media (hover: hover) {
-  .black-friday-ribbon:hover {
-    color: #ffb04f;
-    text-shadow: 0 0 5px #ff7900, 0 0 14px #ff7900dd, 0 0 25px #ff6600aa;
-  }
-  .black-friday-ribbon:hover::after { opacity: 1; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .black-friday-ribbon::after { transition: none; }
-}
-
-.black-friday-ribbon-shine {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  border-radius: inherit;
-  pointer-events: none;
-}
-.black-friday-ribbon-shine::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(105deg, transparent 40%, #ffffff22 46%, #ffffffaa 50%, #ffffff22 54%, transparent 60%);
-  transform: translateX(-110%);
-}
-@keyframes black-friday-shine {
-  0% { transform: translateX(-110%); }
-  65%, 100% { transform: translateX(110%); }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .black-friday-ribbon-shine::before { animation: black-friday-shine 1s linear infinite; }
-}
-
 .fit-avatar {
   display: block;
   width: min(100%, 230px);
@@ -1781,22 +1688,4 @@ footer {
 .fit-avatar-body { transform-box: view-box; transform-origin: 0 0; }
 @media (prefers-reduced-motion: no-preference) {
   .fit-avatar-body { transition: transform 150ms ease-out; }
-}
-
-.black-friday-countdown {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  color: #ff5353;
-  text-shadow: 0 0 6px #ff202088;
-}
-.black-friday-countdown-label { font-size: .625rem; letter-spacing: .04em; }
-.black-friday-countdown-units { display: flex; gap: 6px; }
-.black-friday-countdown-unit { display: grid; gap: 1px; min-width: 24px; }
-.black-friday-countdown-unit strong { font-size: 1rem; font-variant-numeric: tabular-nums; line-height: 1; }
-.black-friday-countdown-unit > span { font-size: .5rem; letter-spacing: .025em; }
-@media (max-width: 1024px) {
-  .black-friday-ribbon { column-gap: 10px; }
-  .black-friday-countdown { flex-basis: 100%; }
 }

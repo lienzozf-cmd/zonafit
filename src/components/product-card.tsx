@@ -5,7 +5,7 @@ import Link from 'next/link';
 import type { Product, ProductOption, ProductColor } from '@/lib/data';
 import { useToast } from '@/hooks/use-toast';
 import { useCartStore } from '@/stores/cart-store';
-import { getBlackFridayPercent, getCatalogUnitPrice, getCatalogSaleUnitPrice, formatQuetzales } from '@/lib/catalog-price';
+import { getCatalogUnitPrice, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 
 interface ProductCardProps {
   product: Product;
@@ -250,11 +250,6 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
 
   const productUrl = `/product/${product.id}?pos=${index}&sid=${sessionId}`;
 
-  const basePriceNum = useMemo(
-    () => getCatalogUnitPrice(product, selectedColor?.name),
-    [product, selectedColor?.name]
-  );
-
   const salePrice = getCatalogSaleUnitPrice(product, selectedColor?.name);
 
   const isNew = [9112, 9113, 9114].includes(Number(product.id));
@@ -309,8 +304,6 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
                 <span className="product-currency">Q</span>
                 {salePrice.toLocaleString('en-US')}
               </p>
-              <p className="text-sm text-zinc-400 line-through">{formatQuetzales(basePriceNum)}</p>
-              <span className="text-xs font-black text-amber-300">−{getBlackFridayPercent(product)}%</span>
             </div>
 
             <div className="product-status-row">
