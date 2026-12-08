@@ -71,7 +71,7 @@ export default function BatmanBanner({ onOpenChange, motionPaused = false }: { o
       </div>
       <div className="batman-signal-area">
         <span className="batman-coordinate" aria-hidden="true">40°42′ N / 74°00′ W</span>
-        <button type="button" className="batman-signal" onClick={open} aria-label="Activar batiseñal y entrar a la colección Batman" aria-haspopup="dialog">
+        <button type="button" className="batman-signal" data-lit={opening} onClick={open} aria-label="Activar batiseñal y entrar a la colección Batman" aria-haspopup="dialog">
           <span className="batman-orbit" aria-hidden="true" />
           <span className="batman-signal-disc" aria-hidden="true"><BatmanEmblem /></span>
           <span className="batman-signal-caption">TOCA EL SÍMBOLO<span>GOTHAM TE NECESITA</span></span>

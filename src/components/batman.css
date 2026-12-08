@@ -103,3 +103,16 @@
  .batman-banner[data-motion-paused="true"] .batman-cta::before { animation-play-state:paused; }
 }
 @keyframes batman-button-sweep { to { transform:translateX(110%); } }
+/* Restore the signal light while keeping the metal silhouette sharp. */
+.batman-signal::before { background:radial-gradient(circle at 50% 42%,#dce8ff30 0%,#97b1da16 38%,#111315 72%); box-shadow:0 0 65px #bbd5ff20,inset 0 0 45px #d6e5ff0c; }
+.batman-signal-disc { filter:drop-shadow(0 3px 1px #000) drop-shadow(0 0 14px #e0ecff55); }
+.batman-signal:hover .batman-signal-disc, .batman-signal:focus-visible .batman-signal-disc { filter:drop-shadow(0 3px 1px #000) drop-shadow(0 0 22px #e0ecffbb); }
+
+/* Light the actual SVG face, not only its surrounding shadow. */
+.batman-emblem-light { opacity:0; transition:opacity .15s ease; }
+.batman-signal:is(:hover,:focus-visible,:active,[data-lit="true"]) .batman-emblem-light,
+.batman-cinematic-emblem .batman-emblem-light { opacity:1; }
+.batman-signal:is(:hover,:focus-visible,:active,[data-lit="true"]) .batman-signal-disc,
+.batman-cinematic-emblem { filter:drop-shadow(0 3px 1px #000) drop-shadow(0 0 18px #ffd629cc) drop-shadow(0 0 40px #ffbd2855); }
+.batman-signal:is(:hover,:focus-visible,:active,[data-lit="true"])::before { background:radial-gradient(circle at 50% 42%,#ffd62940,#ffbe281a 45%,#111315 75%); box-shadow:0 0 70px #ffd62930,inset 0 0 45px #ffd62918; }
+.batman-cinematic-scene { background:radial-gradient(ellipse at 50% 45%,#ffd62922,transparent 65%); }

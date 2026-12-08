@@ -7929,6 +7929,12 @@
     "is_compression": true,
     "images": [
       {
+        "alt": "4259 - Batman Compression Tees - All Black",
+        "src": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees allblack.webp",
+        "color": "All Black",
+        "dataAiHint": "YoungLA playera All Black"
+      },
+      {
         "alt": "4259 - Batman Compression Tees - Black",
         "src": "/assets/images/marcas/youngla/hombre/4259 - Batman Compression Tees black.webp",
         "color": "Black",
@@ -7947,14 +7953,8 @@
         "dataAiHint": "compression tee darc grey"
       },
       {
-        "src": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees allblack.webp",
-        "alt": "4259 - Batman Compression Tees - All Black",
-        "color": "All Black",
-        "dataAiHint": "YoungLA playera All Black"
-      },
-      {
-        "src": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees navy.webp",
         "alt": "4259 - Batman Compression Tees - Navy",
+        "src": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees navy.webp",
         "color": "Navy",
         "dataAiHint": "YoungLA playera Navy"
       }
@@ -7964,6 +7964,28 @@
       "values": []
     },
     "colors": [
+      {
+        "hex": "#111111",
+        "name": "All Black",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "stock": 3,
+              "value": "M"
+            },
+            {
+              "stock": 1,
+              "value": "S"
+            },
+            {
+              "stock": 1,
+              "value": "L"
+            }
+          ]
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees allblack.webp"
+      },
       {
         "hex": "#000000",
         "name": "Black",
@@ -8015,44 +8037,22 @@
         "imageSrc": "/assets/images/marcas/youngla/hombre/4259 - Batman Compression Tees New Colors darc grey.webp"
       },
       {
-        "name": "All Black",
-        "hex": "#111111",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees allblack.webp",
-        "options": {
-          "type": "Talla",
-          "values": [
-            {
-              "value": "M",
-              "stock": 3
-            },
-            {
-              "value": "S",
-              "stock": 1
-            },
-            {
-              "value": "L",
-              "stock": 1
-            }
-          ]
-        }
-      },
-      {
-        "name": "Navy",
         "hex": "#16243c",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees navy.webp",
+        "name": "Navy",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 2
+              "stock": 2,
+              "value": "S"
             },
             {
-              "value": "M",
-              "stock": 4
+              "stock": 4,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4259  Batman Compression Tees navy.webp"
       }
     ],
     "feature1": "Compresión Graduada de Alto Soporte",

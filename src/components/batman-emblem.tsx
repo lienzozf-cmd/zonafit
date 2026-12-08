@@ -24,6 +24,7 @@ export default function BatmanEmblem(props: SVGProps<SVGSVGElement>) {
       <clipPath id={id + '-clip'}><path d={silhouette} /></clipPath>
     </defs>
     <path d={silhouette} fill={'url(#' + id + '-metal)'} />
+    <path className="batman-emblem-light" d={silhouette} fill="#ffd629" />
     <g clipPath={'url(#' + id + '-clip)'}>
       <rect className="batman-metal-shine" x="0" y="45" width="220" height="340" fill={'url(#' + id + '-shine)'} />
     </g>
