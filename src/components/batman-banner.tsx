@@ -59,16 +59,15 @@ export default function BatmanBanner({ onOpenChange, motionPaused = false }: { o
         <div className="gotham-skyline">{Array.from({ length: 19 }, (_, i) => <i key={i} style={{ height: `${24 + (i * 31 % 69)}%`, width: `${3 + i % 4}%` }} />)}</div>
       </div>
       <div className="batman-copy">
-        <p className="batman-kicker"><span /> ZONA FIT GT × YOUNGLA</p>
+        <p className="batman-kicker"><span /> YOUNGLA</p>
         <p className="batman-chapter">GOTHAM CITY / NIGHT COLLECTION</p>
-        <h1><span>THE</span>BATMAN<span className="batman-title-shadow" aria-hidden="true">BATMAN</span></h1>
+        <h1>BATMAN</h1>
         <p className="batman-tagline">La noche es tuya.</p>
         <p className="batman-description">Fuerza en las sombras. Una colección hecha para quienes entrenan sin miedo.</p>
         <div className="batman-actions">
           <button type="button" className="batman-cta" onClick={open}>ACTIVAR BATISEÑAL <ArrowUpRight size={19} aria-hidden="true" /></button>
           <Link prefetch={false} href="/coleccion/batman" className="batman-text-link">Ver las {collection.length} prendas <span aria-hidden="true">↗</span></Link>
         </div>
-        <p className="batman-collection-note">Colección completa · Incluye modelos agotados</p>
       </div>
       <div className="batman-signal-area">
         <span className="batman-coordinate" aria-hidden="true">40°42′ N / 74°00′ W</span>

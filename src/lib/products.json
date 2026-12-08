@@ -8110,7 +8110,7 @@
     "id": 3055,
     "name": "2099 - Batman Stealth Sweats",
     "price": "Q.809.00",
-    "availability": "Agotado",
+    "availability": "Disponible",
     "description": "Pantalones deportivos Stealth diseñados en colaboración con Batman. Con paneles tácticos, bolsillos ocultos y el emblema del murciélago de forma sutil.",
     "gender": "hombre",
     "category": "ropa",
@@ -8137,7 +8137,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 0,
+              "stock": 1,
               "value": "S"
             }
           ]
