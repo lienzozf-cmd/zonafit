@@ -90,3 +90,16 @@
 .hero-static-slide { position:relative; width:100%; height:100%; min-height:650px; overflow:hidden; background:#09090b; }
 .hero-static-backdrop { object-fit:cover; opacity:.22; filter:blur(22px); transform:scale(1.08); }
 @media (max-width:767px) { .hero-static-slide { min-height:720px; } }
+
+/* Polished gunmetal treatment shared with the signal emblem. */
+.batman-banner h1 { color:#aeb5bf; background:linear-gradient(165deg,#171b22 0%,#cbd1da 27%,#454d59 46%,#11151c 55%,#929caa 76%,#252b34 100%); background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent; text-shadow:none; filter:drop-shadow(0 2px 0 #000); }
+.batman-cta { position:relative; isolation:isolate; overflow:hidden; background:linear-gradient(165deg,#202630,#aab3c0 30%,#404956 52%,#151a22 62%,#747f90); border-color:#8c96a5; color:#fff; text-shadow:0 1px 3px #000; }
+.batman-cta:hover { background:linear-gradient(165deg,#303846,#cbd3df 30%,#566273 52%,#202834 62%,#939faf); }
+.batman-cta::before { content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(100deg,transparent 25%,#ffffffa6 50%,transparent 75%); transform:translateX(-110%); }
+.batman-signal-disc, .batman-signal:hover .batman-signal-disc { filter:drop-shadow(0 3px 1px #000); }
+.batman-signal-disc svg { display:block; shape-rendering:geometricPrecision; }
+@media (prefers-reduced-motion:no-preference) {
+ .batman-cta::before { animation:batman-button-sweep 1s linear infinite; }
+ .batman-banner[data-motion-paused="true"] .batman-cta::before { animation-play-state:paused; }
+}
+@keyframes batman-button-sweep { to { transform:translateX(110%); } }
