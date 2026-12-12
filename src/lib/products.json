@@ -115,8 +115,8 @@
     "is_compression": false,
     "images": [
       {
-        "src": "/assets/images/marcas/youngla/hombre/5073 Naruto Peek Through Hoodies sasuke.webp",
         "alt": "5073 - Naruto Peek Through Hoodies - Sasuke",
+        "src": "/assets/images/marcas/youngla/hombre/5073 Naruto Peek Through Hoodies sasuke.webp",
         "color": "Sasuke",
         "dataAiHint": "men clothing"
       }
@@ -139,6 +139,20 @@
           ]
         },
         "imageSrc": "/assets/images/marcas/youngla/hombre/5073 Naruto Peek Through Hoodies sasuke.webp"
+      },
+      {
+        "name": "Akatsuki",
+        "hex": "#202020",
+        "imageSrc": "",
+        "options": {
+          "type": "Talla",
+          "values": [
+            {
+              "value": "M",
+              "stock": 1
+            }
+          ]
+        }
       }
     ]
   },
@@ -6463,7 +6477,7 @@
     "id": 3005,
     "name": "Silicone Lifting Straps (Black/Carmine Red)",
     "price": "Q.331.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Maximiza tu fuerza de tracción en peso muerto, remos y jalones. Estos straps de levantamiento cuentan con inserciones de silicona antideslizante a lo largo de la cinta para asegurar un agarre inquebrantable a la barra.",
     "gender": "unisex",
     "category": "accesorio",
@@ -6481,7 +6495,7 @@
       "type": "color",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "Black/Carmine Red"
         }
       ]
@@ -6565,7 +6579,7 @@
     "id": 3008,
     "name": "Wrist Straps",
     "price": "Q.380.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Muñequeras de soporte premium diseñadas para estabilizar tus muñecas durante levantamientos pesados de empuje. Fabricadas con un tejido elástico resistente y cierre de velcro de alta adherencia.",
     "gender": "unisex",
     "category": "accesorio",
@@ -6583,7 +6597,7 @@
       "type": "color",
       "values": [
         {
-          "stock": 2,
+          "stock": 0,
           "value": "Black"
         }
       ]
