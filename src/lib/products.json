@@ -31,32 +31,32 @@
     },
     "colors": [
       {
-        "name": "Blue Wash",
         "hex": "#557b9b",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/6013  Baggy Ass Jeans blue wash.jpg",
+        "name": "Blue Wash",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/6013  Baggy Ass Jeans blue wash.jpg"
       },
       {
-        "name": "Black Wash",
         "hex": "#292929",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/6013 - Baggy Ass Jeans black wash.webp",
+        "name": "Black Wash",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/6013 - Baggy Ass Jeans black wash.webp"
       }
     ]
   },
@@ -86,18 +86,18 @@
     },
     "colors": [
       {
-        "name": "Black",
         "hex": "#171717",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4126  Dressy Sweater Tees black.webp",
+        "name": "Black",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "L",
-              "stock": 1
+              "stock": 1,
+              "value": "L"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4126  Dressy Sweater Tees black.webp"
       }
     ]
   },
@@ -127,18 +127,18 @@
     },
     "colors": [
       {
-        "name": "Sasuke",
         "hex": "#242424",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/5073 Naruto Peek Through Hoodies sasuke.webp",
+        "name": "Sasuke",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/5073 Naruto Peek Through Hoodies sasuke.webp"
       }
     ]
   },
@@ -168,18 +168,18 @@
     },
     "colors": [
       {
-        "name": "Sasuke",
         "hex": "#242424",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/2012  Naruto Artwork Sweats sasuke.webp",
+        "name": "Sasuke",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/2012  Naruto Artwork Sweats sasuke.webp"
       }
     ]
   },
@@ -210,18 +210,18 @@
     },
     "colors": [
       {
-        "name": "Natural Linen",
         "hex": "#d9d2bf",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/6049 Linen Monaco Pants natural linen.webp",
+        "name": "Natural Linen",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/6049 Linen Monaco Pants natural linen.webp"
       }
     ]
   },
@@ -252,18 +252,18 @@
     },
     "colors": [
       {
-        "name": "Heather Grey",
         "hex": "#b6b6b6",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/5257  Looney Tunes Plaid Zip-Ups grey.webp",
+        "name": "Heather Grey",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XL",
-              "stock": 1
+              "stock": 1,
+              "value": "XL"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/5257  Looney Tunes Plaid Zip-Ups grey.webp"
       }
     ],
     "feature2": "Cierre frontal con capucha"
@@ -277,7 +277,7 @@
     "subcategory": "sudadera",
     "gender": "hombre",
     "description": "Death Blight Oversized Zip-Up Hoodie [HEAVENLY RED].",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "visible": true,
     "is_new": true,
     "is_compression": false,
@@ -295,18 +295,18 @@
     },
     "colors": [
       {
-        "name": "Heavenly Red",
         "hex": "#a51f28",
-        "imageSrc": "/assets/images/marcas/breathedivinity/Death Blight Oversized Zip-Up Hoodie HEAVENLY RED.webp",
+        "name": "Heavenly Red",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XS",
-              "stock": 1
+              "stock": 0,
+              "value": "XS"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/breathedivinity/Death Blight Oversized Zip-Up Hoodie HEAVENLY RED.webp"
       }
     ],
     "feature1": "Corte oversized",
@@ -336,8 +336,8 @@
       "type": "Sabor",
       "values": [
         {
-          "value": "Dulce de leche",
-          "stock": 1
+          "stock": 2,
+          "value": "Dulce de leche"
         }
       ]
     },
@@ -367,8 +367,8 @@
       "type": "Sabor",
       "values": [
         {
-          "value": "Chocolate",
-          "stock": 1
+          "stock": 2,
+          "value": "Chocolate"
         }
       ]
     },
@@ -398,8 +398,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 1
+          "stock": 2,
+          "value": "Único"
         }
       ]
     },
@@ -423,36 +423,36 @@
     },
     "colors": [
       {
-        "name": "Black",
         "hex": "#111111",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/Pumper Pants BLACK.webp",
+        "name": "Black",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 0,
+              "value": "M"
             },
             {
-              "value": "S",
-              "stock": 2
+              "stock": 2,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Pumper Pants BLACK.webp"
       },
       {
-        "name": "Onyx Grey",
         "hex": "#646469",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/Pumper Pants onyx grey.webp",
+        "name": "Onyx Grey",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Pumper Pants onyx grey.webp"
       }
     ],
     "images": [
@@ -489,26 +489,26 @@
     },
     "colors": [
       {
-        "name": "Black",
         "hex": "#111111",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/Legacy Drop Arm Tank black.webp",
+        "name": "Black",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 0,
+              "value": "M"
             },
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             },
             {
-              "value": "XS",
-              "stock": 1
+              "stock": 1,
+              "value": "XS"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Legacy Drop Arm Tank black.webp"
       }
     ],
     "images": [
@@ -541,32 +541,32 @@
     },
     "colors": [
       {
-        "name": "Red",
         "hex": "#7b252a",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt red.webp",
+        "name": "Red",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt red.webp"
       },
       {
-        "name": "Black",
         "hex": "#151515",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt black.webp",
+        "name": "Black",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Shadow Seamless T Shirt black.webp"
       }
     ],
     "images": [
@@ -592,7 +592,7 @@
     "feature1": "Ajuste muscle fit",
     "feature2": "Diseño seamless",
     "price": "Q.556.00",
-    "availability": "Disponible"
+    "availability": "Agotado"
   },
   {
     "id": 9137,
@@ -611,36 +611,36 @@
     },
     "colors": [
       {
-        "name": "Black/Conditioning Red",
         "hex": "#b82936",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/power t shirt Black:Conditioning Red.webp",
+        "name": "Black/Conditioning Red",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 0,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/power t shirt Black:Conditioning Red.webp"
       },
       {
-        "name": "Black/Asphalt Grey",
         "hex": "#656565",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/Power T Shirt Black Asphalt Grey.webp",
+        "name": "Black/Asphalt Grey",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 2,
+              "value": "M"
             },
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Power T Shirt Black Asphalt Grey.webp"
       }
     ],
     "images": [
@@ -679,54 +679,54 @@
     },
     "colors": [
       {
-        "name": "Grey",
         "hex": "#747474",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 - Forme Compression Tees grey.webp",
+        "name": "Grey",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 3
+              "stock": 2,
+              "value": "M"
             },
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 - Forme Compression Tees grey.webp"
       },
       {
-        "name": "Navy",
         "hex": "#16243c",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees navy.webp",
+        "name": "Navy",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees navy.webp"
       },
       {
-        "name": "Black",
         "hex": "#111111",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees black.webp",
+        "name": "Black",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             },
             {
-              "value": "M",
-              "stock": 3
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4339 Forme Compression Tees black.webp"
       }
     ],
     "images": [
@@ -771,22 +771,22 @@
     },
     "colors": [
       {
-        "name": "Black Wash",
         "hex": "#303030",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4185  Chaos Tees black wash.webp",
+        "name": "Black Wash",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "L",
-              "stock": 1
+              "stock": 1,
+              "value": "L"
             },
             {
-              "value": "M",
-              "stock": 2
+              "stock": 2,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4185  Chaos Tees black wash.webp"
       }
     ],
     "images": [
@@ -819,18 +819,18 @@
     },
     "colors": [
       {
-        "name": "Winged Blue Eyes",
         "hex": "#16243c",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/2004  Yu-Gi-Oh Sweats winged blue eyes .webp",
+        "name": "Winged Blue Eyes",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/2004  Yu-Gi-Oh Sweats winged blue eyes .webp"
       }
     ],
     "images": [
@@ -844,7 +844,7 @@
     "feature1": "Diseño Winged Blue Eyes",
     "feature2": "Colección Yu-Gi-Oh!",
     "price": "Q.766.00",
-    "availability": "Disponible"
+    "availability": "Agotado"
   },
   {
     "id": 9141,
@@ -863,32 +863,32 @@
     },
     "colors": [
       {
-        "name": "Burgundy",
         "hex": "#6f2736",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey burgundy.webp",
+        "name": "Burgundy",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey burgundy.webp"
       },
       {
-        "name": "Black",
         "hex": "#111111",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey black.webp",
+        "name": "Black",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "L",
-              "stock": 1
+              "stock": 1,
+              "value": "L"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4187  Varsity Football Cropped Jersey black.webp"
       }
     ],
     "images": [
@@ -928,32 +928,32 @@
     },
     "colors": [
       {
-        "name": "Itachi & Kisame",
         "hex": "#303030",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies itachikisame.webp",
+        "name": "Itachi & Kisame",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 2
+              "stock": 2,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies itachikisame.webp"
       },
       {
-        "name": "Battle",
         "hex": "#303030",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies battle.webp",
+        "name": "Battle",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/5086  Naruto Zip-Up Hoodies battle.webp"
       }
     ],
     "images": [
@@ -998,18 +998,18 @@
     },
     "colors": [
       {
-        "name": "Battle",
         "hex": "#303030",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/4319  Naruto Artwork Tees battle.webp",
+        "name": "Battle",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/4319  Naruto Artwork Tees battle.webp"
       }
     ],
     "images": [
@@ -1047,8 +1047,8 @@
       "type": "Sabor",
       "values": [
         {
-          "value": "Unflavored",
-          "stock": 10
+          "stock": 4,
+          "value": "Unflavored"
         }
       ]
     },
@@ -1078,8 +1078,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 2
+          "stock": 2,
+          "value": "Único"
         }
       ]
     },
@@ -1109,8 +1109,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 2
+          "stock": 1,
+          "value": "Único"
         }
       ]
     },
@@ -1127,7 +1127,7 @@
     "category": "suplemento",
     "subcategory": "creatina",
     "gender": "unisex",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Mutant Creakong CX8 - 30 Servings. Presentación individual.",
     "images": [
       {
@@ -1140,8 +1140,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 1
+          "stock": 0,
+          "value": "Único"
         }
       ]
     },
@@ -1171,8 +1171,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 3
+          "stock": 3,
+          "value": "Único"
         }
       ]
     },
@@ -1197,32 +1197,32 @@
     },
     "colors": [
       {
-        "name": "Blue Raspberry",
         "hex": "#0078d4",
-        "imageSrc": "/assets/images/marcas/suplementos/Fondo de JNX Sports The Curse - 30 Servings Blue Raspberry eliminado.png",
+        "name": "Blue Raspberry",
         "options": {
           "type": "Presentación",
           "values": [
             {
-              "value": "Único",
-              "stock": 2
+              "stock": 2,
+              "value": "Único"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/suplementos/Fondo de JNX Sports The Curse - 30 Servings Blue Raspberry eliminado.png"
       },
       {
-        "name": "Cherry Limeade",
         "hex": "#d72b35",
-        "imageSrc": "/assets/images/marcas/suplementos/Fondo de JNX Sports The Curse - 30 Servings Cherry Limeade eliminado.png",
+        "name": "Cherry Limeade",
         "options": {
           "type": "Presentación",
           "values": [
             {
-              "value": "Único",
-              "stock": 1
+              "stock": 1,
+              "value": "Único"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/suplementos/Fondo de JNX Sports The Curse - 30 Servings Cherry Limeade eliminado.png"
       }
     ],
     "images": [
@@ -1264,8 +1264,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 3
+          "stock": 3,
+          "value": "Único"
         }
       ]
     },
@@ -1295,8 +1295,8 @@
       "type": "Sabor",
       "values": [
         {
-          "value": "Strawberry Watermelon",
-          "stock": 3
+          "stock": 2,
+          "value": "Strawberry Watermelon"
         }
       ]
     },
@@ -1326,8 +1326,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 3
+          "stock": 3,
+          "value": "Único"
         }
       ]
     },
@@ -1357,8 +1357,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 4
+          "stock": 1,
+          "value": "Único"
         }
       ]
     },
@@ -1388,8 +1388,8 @@
       "type": "Sabor",
       "values": [
         {
-          "value": "Unflavored",
-          "stock": 3
+          "stock": 3,
+          "value": "Unflavored"
         }
       ]
     },
@@ -1414,32 +1414,32 @@
     },
     "colors": [
       {
-        "name": "Triple Chocolate",
         "hex": "#593624",
-        "imageSrc": "/assets/images/marcas/suplementos/Fondo de Mutant Whey - 5lbs Triple Chocolate eliminado.png",
+        "name": "Triple Chocolate",
         "options": {
           "type": "Presentación",
           "values": [
             {
-              "value": "Único",
-              "stock": 1
+              "stock": 1,
+              "value": "Único"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/suplementos/Fondo de Mutant Whey - 5lbs Triple Chocolate eliminado.png"
       },
       {
-        "name": "Vanilla Ice Cream",
         "hex": "#f1e1bd",
-        "imageSrc": "/assets/images/marcas/suplementos/Fondo de Mutant Whey - 5lbs Vanilla Ice Cream eliminado.png",
+        "name": "Vanilla Ice Cream",
         "options": {
           "type": "Presentación",
           "values": [
             {
-              "value": "Único",
-              "stock": 0
+              "stock": 0,
+              "value": "Único"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/suplementos/Fondo de Mutant Whey - 5lbs Vanilla Ice Cream eliminado.png"
       }
     ],
     "images": [
@@ -1481,8 +1481,8 @@
       "type": "Presentación",
       "values": [
         {
-          "value": "Único",
-          "stock": 3
+          "stock": 2,
+          "value": "Único"
         }
       ]
     },
@@ -1499,7 +1499,7 @@
     "category": "suplemento",
     "subcategory": "proteina",
     "gender": "unisex",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Optimum Nutrition Gold Standard 100% Whey - 5lbs. Disponible en French Vanilla Creme y Extreme Milk Chocolate.",
     "options": {
       "type": "Presentación",
@@ -1507,32 +1507,32 @@
     },
     "colors": [
       {
-        "name": "French Vanilla Creme",
         "hex": "#f1e1bd",
-        "imageSrc": "/assets/images/marcas/suplementos/Fondo de Optimum Nutrition Gold Standard 100_ Whey - 5lbs French Vanilla Creme eliminado.png",
+        "name": "French Vanilla Creme",
         "options": {
           "type": "Presentación",
           "values": [
             {
-              "value": "Único",
-              "stock": 1
+              "stock": 0,
+              "value": "Único"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/suplementos/Fondo de Optimum Nutrition Gold Standard 100_ Whey - 5lbs French Vanilla Creme eliminado.png"
       },
       {
-        "name": "Extreme Milk Chocolate",
         "hex": "#593624",
-        "imageSrc": "/assets/images/marcas/suplementos/Fondo de Optimum Nutrition Gold Standard 100_ Whey - 5lbs Extreme Milk Chocolate eliminado.png",
+        "name": "Extreme Milk Chocolate",
         "options": {
           "type": "Presentación",
           "values": [
             {
-              "value": "Único",
-              "stock": 1
+              "stock": 0,
+              "value": "Único"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/suplementos/Fondo de Optimum Nutrition Gold Standard 100_ Whey - 5lbs Extreme Milk Chocolate eliminado.png"
       }
     ],
     "images": [
@@ -1585,18 +1585,18 @@
     },
     "colors": [
       {
-        "name": "Carbon",
         "hex": "#424e64",
-        "imageSrc": "/assets/images/marcas/dfyne/Vision Twist Front Sports Bra carbon.webp",
+        "name": "Carbon",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XS",
-              "stock": 1
+              "stock": 1,
+              "value": "XS"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/Vision Twist Front Sports Bra carbon.webp"
       }
     ],
     "visible": true
@@ -1633,18 +1633,18 @@
     },
     "colors": [
       {
-        "name": "Dove",
         "hex": "#8b8097",
-        "imageSrc": "/assets/images/marcas/dfyne/Vision Sports Bra DOVE.webp",
+        "name": "Dove",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XS",
-              "stock": 1
+              "stock": 1,
+              "value": "XS"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/Vision Sports Bra DOVE.webp"
       }
     ],
     "visible": true
@@ -1653,7 +1653,7 @@
     "id": 9117,
     "name": "Impact Leggings",
     "price": "Q.737.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Leggings deportivos DFYNE Impact para mujer. Disponibles en Ink y Espresso.",
     "gender": "mujer",
     "category": "ropa",
@@ -1687,32 +1687,32 @@
     },
     "colors": [
       {
-        "name": "Ink",
         "hex": "#06233d",
-        "imageSrc": "/assets/images/marcas/dfyne/Impact Leggings INK.webp",
+        "name": "Ink",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/Impact Leggings INK.webp"
       },
       {
-        "name": "Espresso",
         "hex": "#36212f",
-        "imageSrc": "/assets/images/marcas/dfyne/Impact Leggings ESPRESSO.webp",
+        "name": "Espresso",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/Impact Leggings ESPRESSO.webp"
       }
     ],
     "visible": true
@@ -1755,32 +1755,36 @@
     },
     "colors": [
       {
-        "name": "Dove",
         "hex": "#8b8097",
-        "imageSrc": "/assets/images/marcas/dfyne/Vision Shorts  4.5 dove.webp",
+        "name": "Dove",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XS",
-              "stock": 1
+              "stock": 1,
+              "value": "XS"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/Vision Shorts  4.5 dove.webp"
       },
       {
-        "name": "Carbon",
         "hex": "#424e64",
-        "imageSrc": "/assets/images/marcas/dfyne/Vision Shorts  4.5 carbon.webp",
+        "name": "Carbon",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XS",
+              "stock": 0,
+              "value": "XS"
+            },
+            {
+              "value": "S",
               "stock": 1
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/Vision Shorts  4.5 carbon.webp"
       }
     ],
     "visible": true
@@ -1841,60 +1845,60 @@
     },
     "colors": [
       {
-        "name": "Winter Berry",
         "hex": "#790b35",
-        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_ONE_PIECE_WINTER_BERRY.webp",
+        "name": "Winter Berry",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_ONE_PIECE_WINTER_BERRY.webp"
       },
       {
-        "name": "Truffle",
         "hex": "#777078",
-        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_ONE_PIECE_TRUFFLE.webp",
+        "name": "Truffle",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_ONE_PIECE_TRUFFLE.webp"
       },
       {
-        "name": "Electric Blue",
         "hex": "#0074db",
-        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_ONE_PIECE_ELECTRIC_BLUE.webp",
+        "name": "Electric Blue",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XS",
-              "stock": 1
+              "stock": 1,
+              "value": "XS"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_ONE_PIECE_ELECTRIC_BLUE.webp"
       },
       {
-        "name": "Espresso",
         "hex": "#36212f",
-        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_ONE_PIECE_ESPRESSO.webp",
+        "name": "Espresso",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XS",
-              "stock": 1
+              "stock": 0,
+              "value": "XS"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_ONE_PIECE_ESPRESSO.webp"
       }
     ],
     "feature1": "Diseño de una sola pieza",
@@ -1973,7 +1977,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -1987,7 +1991,7 @@
           "type": "Talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 2,
               "value": "M"
             }
           ]
@@ -1995,19 +1999,19 @@
         "imageSrc": "/assets/images/marcas/gymshark/hombre/devantamatist1.webp"
       },
       {
-        "name": "Green",
         "hex": "#6d7958",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/Devant Seamless T-Shirt green.webp",
+        "name": "Green",
+        "price": "Q.513.00",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
         },
-        "price": "Q.513.00"
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Devant Seamless T-Shirt green.webp"
       }
     ],
     "feature1": "Construcción Técnica Seamless Sin Costuras",
@@ -2071,7 +2075,7 @@
               "value": "S"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -2081,6 +2085,7 @@
       {
         "hex": "#9088d1",
         "name": "Amethyst",
+        "price": "Q.542.00",
         "options": {
           "type": "Talla",
           "values": [
@@ -2089,28 +2094,27 @@
               "value": "S"
             },
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
         },
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/devantlongamatist1.webp",
-        "price": "Q.542.00"
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/devantlongamatist1.webp"
       },
       {
-        "name": "Black",
         "hex": "#242424",
-        "imageSrc": "/assets/images/marcas/gymshark/hombre/Devant Seamless Long Sleeve T-Shirt black.jpg",
+        "name": "Black",
+        "price": "Q.557.00",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 1
+              "stock": 1,
+              "value": "M"
             }
           ]
         },
-        "price": "Q.557.00"
+        "imageSrc": "/assets/images/marcas/gymshark/hombre/Devant Seamless Long Sleeve T-Shirt black.jpg"
       }
     ],
     "feature1": "Manga Larga de Alto Rendimiento Sin Costuras",
@@ -2123,7 +2127,7 @@
     "id": 9114,
     "name": "Onyx Tank",
     "price": "Q.550.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Top tipo tank exclusivo Gymshark Onyx para mujer. Silueta estilizada de compresión media con espalda ergonómica, soporte premium y máxima libertad de movimiento para entrenar con poder.",
     "gender": "mujer",
     "category": "ropa",
@@ -2146,14 +2150,14 @@
     },
     "colors": [
       {
-        "name": "Negro",
         "hex": "#111111",
+        "name": "Negro",
         "options": {
           "type": "talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
         },
@@ -2192,14 +2196,14 @@
     },
     "colors": [
       {
-        "name": "Anakin",
         "hex": "#1a1a1a",
+        "name": "Anakin",
         "options": {
           "type": "talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
         },
@@ -2238,14 +2242,14 @@
     },
     "colors": [
       {
-        "name": "Grey",
         "hex": "#808080",
+        "name": "Grey",
         "options": {
           "type": "talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
         },
@@ -2263,7 +2267,7 @@
     "name": "T-Shirt Oversized Heavenly Red",
     "price": "Q.756.00",
     "original_price": null,
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Playera oversized con corte drop shoulder y diseño exclusivo Heavenly Red de Breathe Divinity. Confeccionada en algodón premium de alto gramaje para máxima comodidad, durabilidad y estilo dentro y fuera del gimnasio.",
     "gender": "hombre",
     "category": "ropa",
@@ -2282,8 +2286,8 @@
       "type": "talla",
       "values": [
         {
-          "value": "S",
-          "stock": 1
+          "stock": 0,
+          "value": "S"
         }
       ]
     },
@@ -2382,7 +2386,7 @@
     "id": 2,
     "name": "4041 - Warrior Compression Tees",
     "price": "Q.530.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta de compresión técnica diseñada para mejorar el rendimiento muscular y la recuperación. Su tejido ultra-elástico de 4 vías ofrece soporte estratégico y transpirabilidad superior.",
     "gender": "hombre",
     "category": "ropa",
@@ -2452,7 +2456,7 @@
               "value": "M"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -2492,7 +2496,7 @@
     "id": 3,
     "name": "ONYX 5.0 SEAMLESS-T SHIRT",
     "price": "Q.761.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta de compresión técnica diseñada para mejorar el rendimiento muscular y la recuperación. Su tejido ultra-elástico de 4 vías ofrece soporte estratégico y transpirabilidad superior.",
     "gender": "hombre",
     "category": "ropa",
@@ -2536,11 +2540,11 @@
               "value": "S"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -2655,7 +2659,7 @@
       "type": "servicios",
       "values": [
         {
-          "stock": 2,
+          "stock": 1,
           "value": "Único"
         }
       ]
@@ -2673,7 +2677,7 @@
     "id": 9,
     "name": "Creatine Monohydrate (200 Servings)",
     "price": "Q.604.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Fórmula avanzada de pureza garantizada para maximizar fuerza, potencia y recuperación. Ingredientes de grado farmacéutico diseñados para resultados reales sin rellenos innecesarios.",
     "gender": "unisex",
     "category": "suplemento",
@@ -2691,7 +2695,7 @@
       "type": "servicios",
       "values": [
         {
-          "stock": 2,
+          "stock": 0,
           "value": "Único"
         }
       ]
@@ -2727,7 +2731,7 @@
       "type": "material",
       "values": [
         {
-          "stock": 1,
+          "stock": 2,
           "value": "Gold"
         }
       ]
@@ -2795,7 +2799,7 @@
       "type": "material",
       "values": [
         {
-          "stock": 1,
+          "stock": 2,
           "value": "Silver"
         }
       ]
@@ -3008,7 +3012,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 2,
           "value": "S"
         }
       ]
@@ -3231,7 +3235,7 @@
               "value": "S"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             },
             {
@@ -3289,7 +3293,7 @@
     "id": 2620,
     "name": "933 - YoungLA Keychains",
     "price": "Q.131.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Llavero oficial de YoungLA para llevar contigo.",
     "gender": "unisex",
     "category": "accesorio",
@@ -3320,7 +3324,7 @@
           "type": "color",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "Único"
             }
           ]
@@ -3334,7 +3338,7 @@
           "type": "color",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "Único"
             }
           ]
@@ -3374,7 +3378,7 @@
           "value": "S"
         },
         {
-          "stock": 0,
+          "stock": 1,
           "value": "M"
         }
       ]
@@ -3422,7 +3426,7 @@
     "id": 2632,
     "name": "Sets N Reps T-Shirt",
     "price": "Q.399.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Prenda de alto rendimiento con tecnología de gestión de humedad. Su diseño ergonómico y materiales premium garantizan frescura y confort total durante entrenamientos exigentes.",
     "gender": "hombre",
     "category": "ropa",
@@ -3442,7 +3446,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "S"
         }
       ]
@@ -3582,16 +3586,16 @@
           "type": "talla",
           "values": [
             {
-              "stock": 4,
+              "stock": 2,
               "value": "M"
             },
             {
-              "value": "L",
-              "stock": 1
+              "stock": 1,
+              "value": "L"
             },
             {
-              "value": "S",
-              "stock": 1
+              "stock": 0,
+              "value": "S"
             }
           ]
         },
@@ -3680,7 +3684,7 @@
     "id": 2644,
     "name": "8062- Warrior X Compression Hoodies",
     "price": "Q.541.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta de compresión técnica diseñada para mejorar el rendimiento muscular y la recuperación. Su tejido ultra-elástico de 4 vías ofrece soporte estratégico y transpirabilidad superior.",
     "gender": "hombre",
     "category": "ropa",
@@ -3728,7 +3732,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -3848,8 +3852,8 @@
       "type": "sabor",
       "values": [
         {
-          "stock": 36,
-          "value": "Gummy Thark"
+          "stock": 35,
+          "value": "Gummy Shark"
         },
         {
           "stock": 0,
@@ -3898,7 +3902,7 @@
     "id": 2649,
     "name": "BUM Essential Pre-workout",
     "price": "Q.420.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Fórmula avanzada de pureza garantizada para maximizar fuerza, potencia y recuperación. Ingredientes de grado farmacéutico diseñados para resultados reales sin rellenos innecesarios.",
     "gender": "unisex",
     "category": "suplemento",
@@ -3916,7 +3920,7 @@
       "type": "sabor",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "liche"
         }
       ]
@@ -4024,7 +4028,7 @@
       "type": "presentación",
       "values": [
         {
-          "stock": 2,
+          "stock": 1,
           "value": "Único"
         }
       ]
@@ -4337,18 +4341,18 @@
         "imageSrc": "/assets/images/marcas/dfyne/Impact shorts 4,5 electric blue.webp"
       },
       {
-        "name": "Slate Grey",
         "hex": "#596873",
-        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_SHORTS_4,5-SLATE_GREY.webp",
+        "name": "Slate Grey",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_SHORTS_4,5-SLATE_GREY.webp"
       }
     ],
     "feature1": "Compresión Graduada de Alto Soporte",
@@ -4874,7 +4878,7 @@
     "id": 2674,
     "name": "2079-Dark Wave Joggers",
     "price": "Q.700.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones deportivos con corte cónico moderno y tejido premium que mantiene su forma. Ofrecen suavidad y resistencia superior tanto para entrenar como para un look casual.",
     "gender": "hombre",
     "category": "ropa",
@@ -4909,18 +4913,18 @@
         "imageSrc": "/assets/images/marcas/youngla/hombre/2079 - Dark Wave Joggers black wash.webp"
       },
       {
-        "name": "Black Wash",
         "hex": "#303030",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/2079 - Dark Wave Joggers black wash.webp",
+        "name": "Black Wash",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 2
+              "stock": 0,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/2079 - Dark Wave Joggers black wash.webp"
       }
     ],
     "feature1": "Corte Cónico de Estética Moderna",
@@ -5007,7 +5011,7 @@
           "type": "sabor",
           "values": [
             {
-              "stock": 3,
+              "stock": 2,
               "value": "Único"
             }
           ]
@@ -5035,7 +5039,7 @@
           "type": "sabor",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "Único"
             }
           ]
@@ -5177,7 +5181,7 @@
     "id": 2682,
     "name": "2012 Strength Hoodie",
     "price": "Q.473.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Prenda de alto rendimiento con tecnología de gestión de humedad. Su diseño ergonómico y materiales premium garantizan frescura y confort total durante entrenamientos exigentes.",
     "gender": "hombre",
     "category": "ropa",
@@ -5196,7 +5200,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "L"
         }
       ]
@@ -5230,7 +5234,7 @@
       "type": "material",
       "values": [
         {
-          "stock": 1,
+          "stock": 2,
           "value": "Silver"
         }
       ]
@@ -5264,7 +5268,7 @@
       "type": "material",
       "values": [
         {
-          "stock": 1,
+          "stock": 2,
           "value": "Silver"
         }
       ]
@@ -5298,7 +5302,7 @@
       "type": "material",
       "values": [
         {
-          "stock": 1,
+          "stock": 2,
           "value": "Gold"
         }
       ]
@@ -5438,7 +5442,7 @@
     "id": 2692,
     "name": "W288 - Vital Flare Leggings (Short)",
     "price": "Q.551.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta de compresión técnica diseñada para mejorar el rendimiento muscular y la recuperación. Su tejido ultra-elástico de 4 vías ofrece soporte estratégico y transpirabilidad superior.",
     "gender": "mujer",
     "category": "ropa",
@@ -5465,7 +5469,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             },
             {
@@ -5622,7 +5626,7 @@
     "id": 2697,
     "name": "4152 - Yu-Gi-Oh!® Jersey - Blue Eyes",
     "price": "Q.546.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Prenda de alto rendimiento con tecnología de gestión de humedad. Su diseño ergonómico y materiales premium garantizan frescura y confort total durante entrenamientos exigentes.",
     "gender": "hombre",
     "category": "ropa",
@@ -5641,7 +5645,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         },
         {
@@ -5661,7 +5665,7 @@
     "id": 2699,
     "name": "Varsity Jersey",
     "price": "Q.646.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Prenda de alto rendimiento con tecnología de gestión de humedad. Su diseño ergonómico y materiales premium garantizan frescura y confort total durante entrenamientos exigentes.",
     "gender": "hombre",
     "category": "ropa",
@@ -5688,7 +5692,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "S"
             }
           ]
@@ -5958,7 +5962,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "S"
             }
           ]
@@ -5990,7 +5994,7 @@
     "id": 2711,
     "name": "Gymshark X Analis Seamless Leggings",
     "price": "Q.677.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta de compresión técnica diseñada para mejorar el rendimiento muscular y la recuperación. Su tejido ultra-elástico de 4 vías ofrece soporte estratégico y transpirabilidad superior.",
     "gender": "mujer",
     "category": "ropa",
@@ -6017,7 +6021,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -6081,7 +6085,7 @@
     "id": 2719,
     "name": "2047 - Scuba Cargo Sweats",
     "price": "Q.604.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones deportivos con corte cónico moderno y tejido premium que mantiene su forma. Ofrecen suavidad y resistencia superior tanto para entrenar como para un look casual.",
     "gender": "hombre",
     "category": "ropa",
@@ -6108,7 +6112,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "S"
             }
           ]
@@ -6192,18 +6196,18 @@
         "imageSrc": "/assets/images/marcas/youngla/hombre/8004 - Batman Compression Longsleeves off white.webp"
       },
       {
-        "name": "All Black",
         "hex": "#111111",
-        "imageSrc": "/assets/images/marcas/youngla/hombre/8004  Batman Compression Longsleeves allblack.webp",
+        "name": "All Black",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "M",
-              "stock": 4
+              "stock": 1,
+              "value": "M"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/youngla/hombre/8004  Batman Compression Longsleeves allblack.webp"
       }
     ],
     "feature1": "Compresión Graduada de Alto Soporte",
@@ -6234,7 +6238,7 @@
       "type": "sabor",
       "values": [
         {
-          "stock": 4,
+          "stock": 2,
           "value": "Original"
         }
       ]
@@ -6297,7 +6301,7 @@
     "id": 3002,
     "name": "233 - The Immortal Joggers",
     "price": "Q.614.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Los joggers 233 The Immortal están diseñados con una mezcla de algodón ultra premium y poliéster para ofrecer la máxima comodidad y durabilidad. Su ajuste relajado en los muslos con puños elásticos ajustados en los tobillos resalta la silueta física sin comprometer la movilidad.",
     "gender": "hombre",
     "category": "ropa",
@@ -6316,7 +6320,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "S"
         }
       ]
@@ -6347,7 +6351,7 @@
     "id": 3003,
     "name": "Wrath Of Sukuna \"Side By Side\" 199X Oversized Tee",
     "price": "Q.698.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Edición especial inspirada en Jujutsu Kaisen. Esta playera oversized cuenta con un diseño vintage lavado 'heavyweight' de Sukuna en la espalda y el frente. Fabricada al 100% de algodón grueso, ofrece un tacto robusto pero sumamente suave.",
     "gender": "hombre",
     "category": "ropa",
@@ -6372,7 +6376,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -6385,7 +6389,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -6403,7 +6407,7 @@
     "id": 3004,
     "name": "Wrath Of Gojo \"Side By Side\" 199X Oversized Tee",
     "price": "Q.698.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Siente el poder ilimitado con esta camiseta oversized dedicada a Satoru Gojo. Presenta un lavado vintage premium y un arte espectacular en la espalda que combina estilo urbano y cultura anime en una prenda de colección.",
     "gender": "hombre",
     "category": "ropa",
@@ -6428,7 +6432,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -6493,7 +6497,7 @@
     "id": 3006,
     "name": "Silicone Lifting Straps (Black)",
     "price": "Q.331.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Maximiza tu fuerza de tracción en peso muerto, remos y jalones. Estos straps de levantamiento cuentan con inserciones de silicona antideslizante a lo largo de la cinta para asegurar un agarre inquebrantable a la barra.",
     "gender": "unisex",
     "category": "accesorio",
@@ -6511,7 +6515,7 @@
       "type": "color",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "Black"
         }
       ]
@@ -6527,7 +6531,7 @@
     "id": 3007,
     "name": "Silicone Lifting Straps (Build Pink)",
     "price": "Q.331.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Maximiza tu fuerza de tracción en peso muerto, remos y jalones. Estos straps de levantamiento cuentan con inserciones de silicona antideslizante a lo largo de la cinta para asegurar un agarre inquebrantable a la barra.",
     "gender": "unisex",
     "category": "accesorio",
@@ -6545,7 +6549,7 @@
       "type": "color",
       "values": [
         {
-          "stock": 2,
+          "stock": 0,
           "value": "Build Pink"
         }
       ]
@@ -6618,7 +6622,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 2,
           "value": "OS"
         }
       ]
@@ -6686,7 +6690,7 @@
       "type": "servicios",
       "values": [
         {
-          "stock": 2,
+          "stock": 1,
           "value": "30 Serv"
         }
       ]
@@ -6759,7 +6763,7 @@
     "id": 3022,
     "name": "3033 - Yu-Gi-Oh! Cut-Offs",
     "price": "Q.530.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta sin mangas de la colaboración oficial de YoungLA con Yu-Gi-Oh!. Con un corte 'cut-off' que expone los hombros y la espalda de manera estética, luciendo un espectacular estampado del Mago Oscuro.",
     "gender": "hombre",
     "category": "ropa",
@@ -6778,7 +6782,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -6791,7 +6795,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -6809,7 +6813,7 @@
     "id": 3024,
     "name": "6066 - Batman Drifter Pants",
     "price": "Q.735.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones deportivos estilo Drifter inspirados en la estética oscura de Batman. Ofrecen un corte holgado, bolsillos cargo multifuncionales y un acabado lavado gris oscuro lavado a la piedra muy urbano.",
     "gender": "hombre",
     "category": "ropa",
@@ -6828,7 +6832,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "S"
         }
       ]
@@ -6882,7 +6886,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -6932,7 +6936,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -6945,7 +6949,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 0,
+              "stock": 1,
               "value": "M"
             }
           ]
@@ -6963,7 +6967,7 @@
     "id": 3028,
     "name": "2128 - AOT x YLA Baggy Joggers",
     "price": "Q.709.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Los joggers holgados definitivos para entrenar o descansar. De la colaboración de Attack on Titan, estos pantalones ofrecen un estilo oversize relajado con la icónica insignia de las alas de la libertad.",
     "gender": "hombre",
     "category": "ropa",
@@ -6982,7 +6986,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "S"
         }
       ]
@@ -7013,7 +7017,7 @@
     "id": 3029,
     "name": "4255 - Batman Midnight Tees",
     "price": "Q.645.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta de la colaboración especial de Batman. Diseñada con un corte clásico, con gráficos minimalistas del caballero de la noche en el pecho y espalda, perfecta para tus entrenamientos o uso diario.",
     "gender": "hombre",
     "category": "ropa",
@@ -7038,7 +7042,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -7051,7 +7055,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -7102,7 +7106,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 2,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -7115,7 +7119,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 2,
+              "stock": 1,
               "value": "M"
             }
           ]
@@ -7133,7 +7137,7 @@
     "id": 3032,
     "name": "4294 - Apex Compression Tees",
     "price": "Q.546.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta técnica de compresión diseñada para atletas exigentes. Ofrece un soporte muscular superior, regulación de temperatura y un ajuste ceñido que define el físico.",
     "gender": "hombre",
     "category": "ropa",
@@ -7152,7 +7156,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -7165,7 +7169,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -7183,7 +7187,7 @@
     "id": 3033,
     "name": "4254 - Batman Shadow Tees",
     "price": "Q.645.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Destaca en el gimnasio con la camiseta Shadow de Batman. Presenta una silueta atlética, gráficos temáticos de Batman/Joker y una textura de tela premium sumamente cómoda al tacto.",
     "gender": "hombre",
     "category": "ropa",
@@ -7207,7 +7211,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -7238,7 +7242,7 @@
     "id": 3034,
     "name": "2131 - Batman Armored Sweats",
     "price": "Q.777.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones deportivos Armored diseñados en colaboración con Batman. Con paneles reforzados en las rodillas, bolsillos ocultos y detalles estéticos que hacen alusión a la armadura del murciélago.",
     "gender": "hombre",
     "category": "ropa",
@@ -7289,11 +7293,11 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "S"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -7330,7 +7334,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "L"
         }
       ]
@@ -7361,7 +7365,7 @@
     "id": 3037,
     "name": "Adapt Animal X Whitney Shorts",
     "price": "Q.525.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Diseñados en colaboración con Whitney Simmons. Estos shorts de Gymshark cuentan con un tejido jacquard sin costuras con un patrón de estampado animal sutil, combinando estilo y funcionalidad.",
     "gender": "mujer",
     "category": "ropa",
@@ -7386,7 +7390,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -7417,7 +7421,7 @@
     "id": 3038,
     "name": "Adapt Animal X Whitney Sports Bra",
     "price": "Q.525.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Bra deportivo de soporte medio con diseño cruzado en la espalda. Su tejido sin costuras y transpirable ofrece una comodidad excepcional para actividades de gimnasio.",
     "gender": "mujer",
     "category": "ropa",
@@ -7436,7 +7440,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "L"
         }
       ]
@@ -7542,7 +7546,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -7573,7 +7577,7 @@
     "id": 3041,
     "name": "Comfort Oversized Zip-Up Hoodie",
     "price": "Q.541.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Sudadera con cierre completo de la línea Comfort de Women's Best. Ofrece un diseño amplio, capucha espaciosa y un tejido cepillado que se siente extremadamente suave sobre la piel.",
     "gender": "mujer",
     "category": "ropa",
@@ -7592,7 +7596,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "L"
         }
       ]
@@ -7605,7 +7609,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -7623,7 +7627,7 @@
     "id": 3042,
     "name": "Comfort Oversized Health Club Graphic Hoodie",
     "price": "Q.499.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Agrega estilo a tu vestuario deportivo con esta sudadera de Women's Best. Presenta un gráfico retro estilo club de salud en la parte trasera, combinando moda vintage y comodidad premium.",
     "gender": "mujer",
     "category": "ropa",
@@ -7648,7 +7652,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -7661,7 +7665,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -7679,7 +7683,7 @@
     "id": 3043,
     "name": "Comfort Joggers",
     "price": "Q.473.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones deportivos ultracómodos de Women's Best. Diseñados con un ajuste relajado que se estrecha en los tobillos, ideales para entrenamientos ligeros o descanso.",
     "gender": "mujer",
     "category": "ropa",
@@ -7698,7 +7702,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "L"
         }
       ]
@@ -7711,7 +7715,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -7748,7 +7752,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "L"
         }
       ]
@@ -7798,7 +7802,7 @@
       "type": "talla",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -7829,7 +7833,7 @@
     "id": 3050,
     "name": "2158 - Batman Legends Joggers",
     "price": "Q.777.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones deportivos Legends de YoungLA diseñados en colaboración con Batman. Máximo confort y estilo duradero para entrenar o uso casual.",
     "gender": "hombre",
     "category": "ropa",
@@ -7856,7 +7860,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -7874,7 +7878,7 @@
     "id": 3051,
     "name": "2016 - Revenge Joggers",
     "price": "Q.656.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones deportivos Revenge Joggers de YoungLA. Diseñados para ofrecer la máxima comodidad y durabilidad en tus entrenamientos.",
     "gender": "hombre",
     "category": "ropa",
@@ -7901,7 +7905,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -7971,15 +7975,15 @@
           "type": "Talla",
           "values": [
             {
-              "stock": 3,
+              "stock": 2,
               "value": "M"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "S"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -8047,7 +8051,7 @@
               "value": "S"
             },
             {
-              "stock": 4,
+              "stock": 3,
               "value": "M"
             }
           ]
@@ -8110,7 +8114,7 @@
     "id": 3055,
     "name": "2099 - Batman Stealth Sweats",
     "price": "Q.809.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones deportivos Stealth diseñados en colaboración con Batman. Con paneles tácticos, bolsillos ocultos y el emblema del murciélago de forma sutil.",
     "gender": "hombre",
     "category": "ropa",
@@ -8137,8 +8141,12 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "S"
+            },
+            {
+              "value": "M",
+              "stock": 0
             }
           ]
         },
@@ -8155,7 +8163,7 @@
     "id": 3056,
     "name": "5173 - Batman Stealth Hoodies",
     "price": "Q.777.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Sudadera con capucha Stealth diseñada en colaboración con Batman. Un diseño oscuro, cómodo y con materiales altamente resistentes.",
     "gender": "hombre",
     "category": "ropa",
@@ -8182,11 +8190,11 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -8284,46 +8292,46 @@
         "imageSrc": "/assets/images/marcas/dfyne/Impact short Sleeve Top winter berry.webp"
       },
       {
-        "name": "Slate Grey",
         "hex": "#596873",
-        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_short_-sleeve-top-SLATE_GREY.webp",
+        "name": "Slate Grey",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/IMPACT_short_-sleeve-top-SLATE_GREY.webp"
       },
       {
-        "name": "Ink",
         "hex": "#06233d",
-        "imageSrc": "/assets/images/marcas/dfyne/Impact Short Sleeve Top ink.webp",
+        "name": "Ink",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "XS",
-              "stock": 1
+              "stock": 0,
+              "value": "XS"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/Impact Short Sleeve Top ink.webp"
       },
       {
-        "name": "Espresso",
         "hex": "#36212f",
-        "imageSrc": "/assets/images/marcas/dfyne/Impact Short Sleeve Top espresso.webp",
+        "name": "Espresso",
         "options": {
           "type": "Talla",
           "values": [
             {
-              "value": "S",
-              "stock": 1
+              "stock": 1,
+              "value": "S"
             }
           ]
-        }
+        },
+        "imageSrc": "/assets/images/marcas/dfyne/Impact Short Sleeve Top espresso.webp"
       }
     ],
     "feature1": "Ajuste Seamless de Alta Elasticidad",
@@ -8381,7 +8389,7 @@
     "id": 9101,
     "name": "5209 - Batman Armored Zip-Ups",
     "price": "Q.793.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Chaqueta táctica con cremallera completa Batman Armored de YoungLA. Confeccionada con acabados wash de alto nivel y detalles blindados para máxima durabilidad y estilo.",
     "gender": "hombre",
     "category": "ropa",
@@ -8415,7 +8423,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -8429,12 +8437,12 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             },
             {
-              "value": "M",
-              "stock": 2
+              "stock": 0,
+              "value": "M"
             }
           ]
         },
@@ -8541,7 +8549,7 @@
     "id": 9103,
     "name": "5063 - Silver Dawn Jackets",
     "price": "Q.740.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Chaqueta Silver Dawn de YoungLA. Una prenda refinada y moderna con ajuste atlético, bolsillos con cremallera y tejido térmico ligero para cualquier temporada.",
     "gender": "hombre",
     "category": "ropa",
@@ -8569,7 +8577,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 2,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -8587,7 +8595,7 @@
     "id": 9104,
     "name": "3047 - Superman Compression Tanks",
     "price": "Q.504.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta de tirantes (Tank) de compresión Superman de YoungLA. Libertad total de movimiento para hombros y espalda con compresión en torso.",
     "gender": "hombre",
     "category": "ropa",
@@ -8621,7 +8629,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -8635,7 +8643,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -8653,7 +8661,7 @@
     "id": 9105,
     "name": "2141 - Soft AF No Cuff Sweats",
     "price": "Q.704.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Pantalones de chándal Soft AF No Cuff de YoungLA. Diseñados sin puño inferior para una caída libre y relajada, fabricados con el tejido más suave y acogedor.",
     "gender": "hombre",
     "category": "ropa",
@@ -8681,7 +8689,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "S"
             }
           ]
@@ -8699,7 +8707,7 @@
     "id": 9106,
     "name": "4266 - Demon Slayer: Kimetsu no Yaiba - Character Tees",
     "price": "Q.572.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Playera oficial en colaboración con Demon Slayer: Kimetsu no Yaiba. Con estampado de alta definición de Swordsmen Duo en suave algodón de primera calidad.",
     "gender": "unisex",
     "category": "ropa",
@@ -8727,7 +8735,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -8779,7 +8787,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             },
             {
@@ -8879,7 +8887,7 @@
       "type": "presentación",
       "values": [
         {
-          "stock": 24,
+          "stock": 23,
           "value": "Pack"
         }
       ]
@@ -8928,5 +8936,264 @@
     "benefits": "Mayor potencia, resistencia muscular y volumen celular.",
     "servings_info": "30 servicios.",
     "visible": true
+  },
+  {
+    "id": 9001,
+    "name": "SPIDERMAN BEAST (CIVIL REGIME)",
+    "price": "Q.698.00",
+    "availability": "Disponible",
+    "description": "Edición limitada de colección Marvel x Civil Regime. Gráfico de alta definición Spider-Man Beast en corte vintage oversize.",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "playera",
+    "brand": "Civil Regime",
+    "fabric_type": "100% Algodón Pesado Vintage Wash",
+    "is_compression": false,
+    "images": [
+      {
+        "alt": "SPIDERMAN BEAST Frente",
+        "src": "/assets/images/marcas/civil regime/spidermanbeast.webp",
+        "dataAiHint": "spiderman beast frontal"
+      },
+      {
+        "alt": "SPIDERMAN BEAST Espalda",
+        "src": "/assets/images/marcas/civil regime/spidermanbeast2.webp",
+        "dataAiHint": "spiderman beast posterior"
+      }
+    ],
+    "options": {
+      "type": "Talla",
+      "values": [
+        {
+          "stock": 1,
+          "value": "M"
+        }
+      ]
+    },
+    "colors": null,
+    "feature1": "Edición de Colección Marvel x Civil Regime",
+    "feature2": "Corte Oversize Drop Shoulder con lavado vintage",
+    "feature3": "Estampado gráfico resistente de alta durabilidad",
+    "feature4": "Pieza exclusiva y única (1 unidad en stock)",
+    "benefits": null,
+    "servings_info": null,
+    "visible": true,
+    "originalPrice": null
+  },
+  {
+    "id": 9002,
+    "name": "SPIDER PUNK (CIVIL REGIME)",
+    "price": "Q.698.00",
+    "availability": "Agotado",
+    "description": "Edición limitada Spider Punk de la colaboración Marvel x Civil Regime. Estilo rebelde y gráfico icónico en algodón pesado premium.",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "playera",
+    "brand": "Civil Regime",
+    "fabric_type": "100% Algodón Pesado Vintage Wash",
+    "is_compression": false,
+    "images": [
+      {
+        "alt": "SPIDER PUNK Frente",
+        "src": "/assets/images/marcas/civil regime/spidermanpunk2.webp",
+        "dataAiHint": "spider punk frontal"
+      },
+      {
+        "alt": "SPIDER PUNK Espalda",
+        "src": "/assets/images/marcas/civil regime/spidermanpunk.webp",
+        "dataAiHint": "spider punk posterior"
+      }
+    ],
+    "options": {
+      "type": "Talla",
+      "values": [
+        {
+          "stock": 0,
+          "value": "M"
+        }
+      ]
+    },
+    "colors": null,
+    "feature1": "Edición de Colección Marvel x Civil Regime",
+    "feature2": "Corte Oversize Drop Shoulder con lavado vintage",
+    "feature3": "Estampado gráfico frontal y dorsal de alta gama",
+    "feature4": "Pieza exclusiva de colección (Agotado)",
+    "benefits": null,
+    "servings_info": null,
+    "visible": true,
+    "originalPrice": null
+  },
+  {
+    "id": 9003,
+    "name": "MILES MORALES (CIVIL REGIME)",
+    "price": "Q.698.00",
+    "availability": "Agotado",
+    "description": "Edición exclusiva Miles Morales x Civil Regime. Confección premium con textura suave, corte oversize moderno y gráficos vibrantes.",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "playera",
+    "brand": "Civil Regime",
+    "fabric_type": "100% Algodón Pesado Vintage Wash",
+    "is_compression": false,
+    "images": [
+      {
+        "alt": "MILES MORALES Frente",
+        "src": "/assets/images/marcas/civil regime/spidermanmiles.webp",
+        "dataAiHint": "miles morales frontal"
+      },
+      {
+        "alt": "MILES MORALES Espalda",
+        "src": "/assets/images/marcas/civil regime/spidermanmiles2.webp",
+        "dataAiHint": "miles morales posterior"
+      }
+    ],
+    "options": {
+      "type": "Talla",
+      "values": [
+        {
+          "stock": 0,
+          "value": "M"
+        }
+      ]
+    },
+    "colors": null,
+    "feature1": "Edición de Colección Marvel x Civil Regime",
+    "feature2": "Corte Oversize Drop Shoulder con lavado vintage",
+    "feature3": "Estampado gráfico Spider-Man Miles Morales",
+    "feature4": "Pieza exclusiva de colección (Agotado)",
+    "benefits": null,
+    "servings_info": null,
+    "visible": true,
+    "originalPrice": null
+  },
+  {
+    "id": 9004,
+    "name": "SPIDERMAN PETER PARKER (CIVIL REGIME)",
+    "price": "Q.698.00",
+    "availability": "Disponible",
+    "description": "El clásico Spider-Man Peter Parker redefinido por Civil Regime. Diseño de rayas icónico y acabado retro vintage de alto nivel.",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "playera",
+    "brand": "Civil Regime",
+    "fabric_type": "100% Algodón Pesado Vintage Wash",
+    "is_compression": false,
+    "images": [
+      {
+        "alt": "SPIDERMAN PETER PARKER Frente",
+        "src": "/assets/images/marcas/civil regime/spidermanrayas2.webp",
+        "dataAiHint": "spiderman peter parker frontal"
+      },
+      {
+        "alt": "SPIDERMAN PETER PARKER Espalda",
+        "src": "/assets/images/marcas/civil regime/spidermanrayas.webp",
+        "dataAiHint": "spiderman peter parker posterior"
+      }
+    ],
+    "options": {
+      "type": "Talla",
+      "values": [
+        {
+          "stock": 1,
+          "value": "M"
+        }
+      ]
+    },
+    "colors": null,
+    "feature1": "Edición de Colección Marvel x Civil Regime",
+    "feature2": "Corte Oversize Drop Shoulder con lavado vintage",
+    "feature3": "Estampado gráfico auténtico Peter Parker",
+    "feature4": "Pieza exclusiva y única (1 unidad en stock)",
+    "benefits": null,
+    "servings_info": null,
+    "visible": true,
+    "originalPrice": null
+  },
+  {
+    "id": 9154,
+    "name": "8095 - Cotton Linen Button-Ups",
+    "brand": "YoungLA",
+    "price": "Q.550.00",
+    "availability": "Disponible",
+    "description": "8095 - Cotton Linen Button-Ups. navy.",
+    "gender": "hombre",
+    "category": "ropa",
+    "subcategory": "camisa",
+    "images": [
+      {
+        "src": "/assets/images/marcas/youngla/hombre/8095 - Cotton Linen Button-Ups navy.avif",
+        "alt": "8095 - Cotton Linen Button-Ups - navy"
+      }
+    ],
+    "options": {
+      "type": "talla",
+      "values": [
+        {
+          "value": "S",
+          "stock": 1
+        }
+      ]
+    },
+    "colors": [],
+    "visible": true,
+    "originalPrice": null
+  },
+  {
+    "id": 9155,
+    "name": "Flex Long sleeve crop top",
+    "brand": "Gymshark",
+    "price": "Q.395.00",
+    "availability": "Disponible",
+    "description": "Flex Long sleeve crop top. NEGRO.",
+    "gender": "mujer",
+    "category": "ropa",
+    "subcategory": "top",
+    "images": [
+      {
+        "src": "/assets/images/marcas/gymshark/mujer/FlexCropTopBlack.webp",
+        "alt": "Flex Long sleeve crop top - NEGRO"
+      }
+    ],
+    "options": {
+      "type": "talla",
+      "values": [
+        {
+          "value": "S",
+          "stock": 1
+        }
+      ]
+    },
+    "colors": [],
+    "visible": true,
+    "originalPrice": null
+  },
+  {
+    "id": 9156,
+    "name": "Shaker tu marido moises",
+    "brand": "Dragon Pharma",
+    "price": "Q.215.00",
+    "availability": "Disponible",
+    "description": "Shaker tu marido moises. negro.",
+    "gender": "unisex",
+    "category": "accesorio",
+    "subcategory": "shaker",
+    "images": [
+      {
+        "src": "/assets/images/marcas/dragonpharma/TU MARIDO MOISES SHAKER CUP .webp",
+        "alt": "Shaker tu marido moises - negro"
+      }
+    ],
+    "options": {
+      "type": "presentación",
+      "values": [
+        {
+          "value": "Único",
+          "stock": 1
+        }
+      ]
+    },
+    "colors": [],
+    "visible": true,
+    "originalPrice": null
   }
 ]
