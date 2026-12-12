@@ -52,9 +52,12 @@ export type Product = {
 
 import { SPIDERMAN_PRODUCTS } from './spiderman-products';
 
+const catalogProducts = (productsData as Product[]).map(normalizeNewArrival);
+const catalogProductIds = new Set(catalogProducts.map(product => product.id));
+
 export const products: Product[] = [
-  ...(productsData as Product[]).map(normalizeNewArrival),
-  ...SPIDERMAN_PRODUCTS,
+  ...catalogProducts,
+  ...SPIDERMAN_PRODUCTS.filter(product => !catalogProductIds.has(product.id)),
 ];
 
 export const isProductAvailable = (product: Product): boolean => {
