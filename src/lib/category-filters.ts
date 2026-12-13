@@ -13,9 +13,9 @@ const animeKeywords = [
 // cut information or a reviewed manufacturer specification qualifies it.
 // YoungLA: /products/4156, /products/4064, /products/4266, /products/4297.
 const verifiedOversizeIds = new Set([2614, 2708, 9106, 9107]);
-const isShirt = (p: Product) => p.category === 'ropa' && ['playera', 'camiseta', 'tank'].includes(p.subcategory);
+const isShirt = (p: Product) => p.category === 'ropa' && ['playera', 'camiseta', 'tank', 'camisa'].includes(p.subcategory);
 const forMen = (p: Product) => p.category === 'ropa' && ['hombre', 'unisex'].includes(p.gender);
-const forWomen = (p: Product) => p.category === 'ropa' && ['mujer', 'unisex'].includes(p.gender);
+const forWomen = (p: Product) => p.category === 'ropa' && p.gender === 'mujer';
 const isCompression = (p: Product) => isShirt(p) &&
   (p.is_compression === true || /\b(compresion|compresión|compression)\b/i.test(p.name));
 const isOversize = (p: Product) => isShirt(p) && p.subcategory !== 'tank' && !isCompression(p) && (
@@ -26,16 +26,16 @@ const inSubcategory = (category: Product['category'], ...subcategories: string[]
   (p: Product) => p.category === category && subcategories.includes(p.subcategory);
 
 export const categoryFilters: Record<string, (p: Product) => boolean> = {
-  // Clothing uses both garment type and gender, including unisex garments.
+  // Men include unisex garments; women collections contain women clothing only.
   'hombres': forMen,
-  'hombres-playeras': (p) => forMen(p) && isShirt(p),
+  'hombres-playeras': (p) => forMen(p) && isShirt(p) && p.subcategory !== 'tank' && !isCompression(p),
   'hombres-tanks': (p) => forMen(p) && p.subcategory === 'tank',
-  'hombres-compresion': (p) => forMen(p) && isCompression(p),
+  'hombres-compresion': (p) => forMen(p) && p.subcategory !== 'tank' && isCompression(p),
   'hombres-oversize': (p) => forMen(p) && isOversize(p),
-  'hombres-camisetas': (p) => forMen(p) && isShirt(p) && p.subcategory !== 'tank' && !isCompression(p) && !isOversize(p),
+  'hombres-camisetas': (p) => forMen(p) && isShirt(p) && p.subcategory !== 'tank' && !isCompression(p),
   'hombres-shorts': (p) => forMen(p) && p.subcategory === 'short',
   'hombres-pants': (p) => forMen(p) && ['pantalon', 'jogger'].includes(p.subcategory),
-  'hombres-sudaderas': (p) => forMen(p) && ['sudadera', 'chamarra'].includes(p.subcategory),
+  'hombres-sudaderas': (p) => forMen(p) && ['sudadera', 'chamarra', 'sueter', 'sweater', 'hoodie', 'jacket', 'chaqueta', 'zip-up'].includes(p.subcategory),
   'hombres-chamarras': (p) => forMen(p) && p.subcategory === 'chamarra',
   'hombres-zapatos': (p) => forMen(p) && p.subcategory === 'zapato',
 
@@ -44,9 +44,9 @@ export const categoryFilters: Record<string, (p: Product) => boolean> = {
   'mujeres-tops': (p) => forWomen(p) && ['top', 'blusa', 'playera', 'camiseta', 'tank'].includes(p.subcategory),
   'mujeres-bras': (p) => forWomen(p) && p.subcategory === 'bras-deportivo',
   'mujeres-enterizos': (p) => forWomen(p) && p.subcategory === 'enterizo',
-  'mujeres-leggings': (p) => forWomen(p) && p.subcategory === 'legging',
+  'mujeres-leggings': (p) => forWomen(p) && ['legging', 'pantalon', 'jogger', 'short'].includes(p.subcategory),
   'mujeres-shorts': (p) => forWomen(p) && p.subcategory === 'short',
-  'mujeres-sudaderas': (p) => forWomen(p) && ['sudadera', 'chamarra'].includes(p.subcategory),
+  'mujeres-sudaderas': (p) => forWomen(p) && ['sudadera', 'chamarra', 'sueter', 'sweater', 'hoodie', 'jacket', 'chaqueta', 'zip-up'].includes(p.subcategory),
   'mujeres-chamarras': (p) => forWomen(p) && p.subcategory === 'chamarra',
   'mujeres-pants': (p) => forWomen(p) && ['pantalon', 'jogger'].includes(p.subcategory),
 

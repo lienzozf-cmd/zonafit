@@ -9,7 +9,7 @@ export default function BlusasPage() {
     <ProductGridPage
       products={filteredProducts}
       categoryKey="mujeres-blusas"
-      title="Mujeres - Blusas y Tops"
+      title="Mujeres - Blusas"
     />
   );
 }

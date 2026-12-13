@@ -9,7 +9,7 @@ export default function TanksPage() {
     <ProductGridPage
       products={filteredProducts}
       categoryKey="hombres-tanks"
-      title="Hombres - Tanks"
+      title="Hombres - Camisetas"
     />
   );
 }

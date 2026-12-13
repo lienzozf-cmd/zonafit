@@ -9,7 +9,7 @@ export default function LeggingsPage() {
     <ProductGridPage
       products={filteredProducts}
       categoryKey="mujeres-leggings"
-      title="Mujeres - Leggings"
+      title="Mujeres - Leggings y Shorts"
     />
   );
 }

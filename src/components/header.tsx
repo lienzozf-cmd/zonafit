@@ -208,9 +208,6 @@ const Header = () => {
                           </Link>
                           {hasChildren && (
                             <ul className="sub-submenu">
-                              <li className="px-3 py-1.5 text-[10px] font-black text-red-500 uppercase tracking-widest border-b border-zinc-800/60 mb-1">
-                                {sublink.title}
-                              </li>
                               {sublink.sublinks!.map((item) => (
                                 <li key={item.title}>
                                   <Link prefetch={false} href={item.href} className="sub-dropdown-link">

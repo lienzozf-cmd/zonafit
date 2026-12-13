@@ -39,7 +39,6 @@ export default function MobileNavigation({ onNavigate }: { onNavigate: () => voi
                       <Accordion type="multiple"><AccordionItem value={sublink.href} className={styles.subcategory}>
                         <AccordionTrigger className={styles.subcategoryTrigger}>{sublink.title}</AccordionTrigger>
                         <AccordionContent className={styles.subcategoryContent}><ul className={styles.finalLinks}>
-                          <li><Link href={sublink.href} prefetch={false} onClick={onNavigate} className={styles.subcategoryAll}>Ver {sublink.title.toLowerCase()}<ArrowUpRight size={14} aria-hidden="true" /></Link></li>
                           {sublink.sublinks.map(item => <li key={item.href}><Link href={item.href} prefetch={false} onClick={onNavigate}>{item.title}<ChevronRight size={14} aria-hidden="true" /></Link></li>)}
                         </ul></AccordionContent>
                       </AccordionItem></Accordion>

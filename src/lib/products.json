@@ -139,20 +139,6 @@
           ]
         },
         "imageSrc": "/assets/images/marcas/youngla/hombre/5073 Naruto Peek Through Hoodies sasuke.webp"
-      },
-      {
-        "name": "Akatsuki",
-        "hex": "#202020",
-        "imageSrc": "",
-        "options": {
-          "type": "Talla",
-          "values": [
-            {
-              "value": "M",
-              "stock": 1
-            }
-          ]
-        }
       }
     ]
   },
