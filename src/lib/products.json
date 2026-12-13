@@ -9253,5 +9253,55 @@
     "colors": [],
     "visible": true,
     "originalPrice": null
+  },
+  {
+    "id": 9159,
+    "name": "Power Washed Oversized Hoodie",
+    "brand": "Gymshark",
+    "gender": "mujer",
+    "category": "ropa",
+    "subcategory": "sudadera",
+    "price": "Q.590.00",
+    "availability": "Disponible",
+    "description": "Sudadera Gymshark para mujer con corte oversize y capucha. Color Purple, talla S.",
+    "is_compression": false,
+    "images": [
+      {
+        "src": "/assets/images/marcas/gymshark/mujer/Power Washed Oversized Hoodie.webp",
+        "alt": "Power Washed Oversized Hoodie - Purple - Vista frontal",
+        "color": "Purple"
+      },
+      {
+        "src": "/assets/images/marcas/gymshark/mujer/Power Washed Oversized Hoodie 2.webp",
+        "alt": "Power Washed Oversized Hoodie - Purple - Vista trasera",
+        "color": "Purple"
+      }
+    ],
+    "options": {
+      "type": "talla",
+      "values": []
+    },
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#985f78",
+        "imageSrc": "/assets/images/marcas/gymshark/mujer/Power Washed Oversized Hoodie.webp",
+        "options": {
+          "type": "talla",
+          "values": [
+            {
+              "value": "S",
+              "stock": 1
+            }
+          ]
+        }
+      }
+    ],
+    "feature1": "Corte oversize",
+    "feature2": "Capucha integrada",
+    "feature3": "Acabado lavado",
+    "feature4": "Logo Gymshark",
+    "visible": true,
+    "originalPrice": null
   }
 ]
