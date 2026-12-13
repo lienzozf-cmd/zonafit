@@ -4,13 +4,14 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { navLinks, isProductAvailable } from '@/lib/data';
 import type { Product } from '@/lib/data';
-import { Search, ShoppingCart, Menu } from 'lucide-react';
+import { Search, ShoppingCart, Menu, X } from 'lucide-react';
 import Cart from './cart';
 import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 import { useIsMobile } from '@/hooks/use-mobile';
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from './ui/sheet';
+import { Sheet, SheetClose, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from './ui/sheet';
 import { Dialog, DialogContent, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from './ui/accordion';
+import MobileNavigation from './mobile-navigation';
+import mobileStyles from './mobile-navigation.module.css';
 import { useRouter } from 'next/navigation';
 import { useCartStore } from '@/stores/cart-store';
 
@@ -100,6 +101,7 @@ const Header = () => {
   const isMobile = useIsMobile();
   const router = useRouter();
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const mobileCloseRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (isSearchOpen) {
@@ -150,56 +152,7 @@ const Header = () => {
   };
 
   const renderNavLinks = (isMobile = false) => {
-    const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-        e.preventDefault();
-        setIsMobileMenuOpen(false);
-        router.push(href);
-    }
-    if (isMobile) {
-      return (
-        <Accordion type="multiple" className="w-full">
-          {navLinks.map((link) =>
-            link.sublinks ? (
-              <AccordionItem value={link.title} key={link.title} className="border-gray-700">
-                <AccordionTrigger className="text-white hover:no-underline">
-                  <a href={link.href} onClick={(e) => handleLinkClick(e, link.href)}>{link.title}</a>
-                </AccordionTrigger>
-                <AccordionContent>
-                  <ul className="pl-4">
-                    {link.sublinks.map((sublink) => (
-                      <li key={sublink.title} className="py-2">
-                        {sublink.sublinks ? (
-                           <Accordion type="multiple" className="w-full">
-                             <AccordionItem value={sublink.title} className="border-gray-700">
-                               <AccordionTrigger className="text-white hover:no-underline">
-                                <a href={sublink.href} onClick={(e) => handleLinkClick(e, sublink.href)}>{sublink.title}</a>
-                               </AccordionTrigger>
-                               <AccordionContent>
-                                <ul className="pl-4">
-                                  {sublink.sublinks.map((item) => (
-                                    <li key={item.title} className="py-2">
-                                      <a href={item.href} onClick={(e) => handleLinkClick(e, item.href)} className="text-gray-300 hover:text-white">{item.title}</a>
-                                    </li>
-                                  ))}
-                                </ul>
-                               </AccordionContent>
-                             </AccordionItem>
-                           </Accordion>
-                        ) : (
-                          <a href={sublink.href} onClick={(e) => handleLinkClick(e, sublink.href)} className="text-gray-300 hover:text-white">{sublink.title}</a>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                </AccordionContent>
-              </AccordionItem>
-            ) : (
-              <a key={link.title} href={link.href} onClick={(e) => handleLinkClick(e, link.href)} className="block py-4 text-white border-b border-gray-700">{link.title}</a>
-            )
-          )}
-        </Accordion>
-      );
-    }
+    if (isMobile) return <MobileNavigation onNavigate={() => setIsMobileMenuOpen(false)} />;
 
     return (
       <nav className="site-navigation">
@@ -280,20 +233,21 @@ const Header = () => {
     );
   };
   
-  const MobileMenu = () => (
+  const mobileMenu = (
      <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
         <SheetTrigger asChild>
             <button type="button" className="mobile-menu-button" aria-label="Abrir menú">
             <Menu className="cart-icon" />
             </button>
         </SheetTrigger>
-        <SheetContent side="left" className="bg-black text-white w-full max-w-sm overflow-y-auto p-0">
-            <SheetHeader className="p-6 pb-2 border-b border-gray-700 flex flex-row items-center justify-between">
-            <SheetTitle className='text-white'>Menú</SheetTitle>
+        <SheetContent side="left" className={mobileStyles.drawer} overlayClassName={mobileStyles.drawerBackdrop} onOpenAutoFocus={(event) => { event.preventDefault(); mobileCloseRef.current?.focus(); }}>
+            <SheetHeader className={mobileStyles.drawerHeader}>
+              <Link href="/" prefetch={false} onClick={() => setIsMobileMenuOpen(false)} className={mobileStyles.logoLink}><Image src="/assets/images/logos/logo.webp" alt="Zona Fit · Inicio" width={126} height={31} unoptimized /></Link>
+              <SheetClose asChild><button type="button" ref={mobileCloseRef} className={mobileStyles.closeButton} aria-label="Cerrar menú"><X size={20} aria-hidden="true" /></button></SheetClose>
+              <SheetTitle className={mobileStyles.drawerTitle}>Explora la tienda</SheetTitle>
+              <SheetDescription className={mobileStyles.drawerDescription}>Tu estilo. Tu entrenamiento. Tu zona.</SheetDescription>
             </SheetHeader>
-            <div className="px-6 pt-6 pb-6">
-            {renderNavLinks(true)}
-            </div>
+            <div className={mobileStyles.scrollArea}>{renderNavLinks(true)}</div>
         </SheetContent>
     </Sheet>
   );
@@ -302,7 +256,7 @@ const Header = () => {
     <>
       <header className="site-header">
         <div className="holiday-garland" aria-hidden="true" />
-        {isMobile ? <MobileMenu /> : (
+        {isMobile ? mobileMenu : (
           <>
             <div className="site-branding">
               <Link prefetch={false} href="/">
