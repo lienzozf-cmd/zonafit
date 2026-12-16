@@ -24,10 +24,11 @@ export function getCatalogUnitPrice(
 }
 
 /** Christmas rates replace the general rate; they never stack. Base prices stay intact. */
-const CHRISTMAS_EXCLUSIVE_IDS = new Set([2523,2535,2536,2612,2655,2660,2667,2668,2672,2673,2695,2696,3047,5098,9001,9004,9145,9150]);
+const CHRISTMAS_EXCLUSIVE_IDS = new Set([2523,2535,2536,2612,2655,2660,2667,2668,2672,2673,2695,2696,3047,5098,9001,9004,9145]);
 export function getChristmasDiscount(product: Parameters<typeof getCatalogUnitPrice>[0], option?: string): number {
   if (product.id === 2648 || product.id === 9109 || /bum energy|younglatte/i.test(`${product.brand || ''} ${product.name || ''}`)) return 0;
   if (product.brand?.toUpperCase() === 'RGMNT') return 5;
+  if (product.id === 9150) return 12;
   const size = ({2523:'M',2535:'S',2536:'S',2660:'L'} as Record<number,string>)[product.id || 0];
   if (CHRISTMAS_EXCLUSIVE_IDS.has(product.id || 0) && (!size || !option || option.toUpperCase() === size)) return 15;
   return 10;
