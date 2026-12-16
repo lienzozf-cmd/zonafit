@@ -641,6 +641,7 @@ export default function CheckoutPage() {
                     <span>Subtotal</span>
                     <span className="font-bold text-white font-mono">{formatQuetzales(subtotal)}</span>
                   </div>
+                  {discountAmount > 0 && <div className="flex justify-between text-red-400"><span>Descuento de Navidad</span><span className="font-bold font-mono">−{formatQuetzales(discountAmount)}</span></div>}
                   <div className="flex justify-between text-zinc-400">
                     <span className="flex items-center gap-1.5">
                       <Truck className="w-4 h-4 text-red-500" />

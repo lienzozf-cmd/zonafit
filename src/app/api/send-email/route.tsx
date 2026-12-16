@@ -188,7 +188,7 @@ export async function POST(request: Request) {
     const validatedItems = orderItems.map((item) => {
       const pricedProduct = priceMap.get(item.productId);
       const basePrice = pricedProduct ? getCatalogUnitPrice(pricedProduct, item.color) : undefined;
-      const unitPrice = pricedProduct ? getCatalogSaleUnitPrice(pricedProduct, item.color) : undefined;
+      const unitPrice = pricedProduct ? getCatalogSaleUnitPrice(pricedProduct, item.color, item.option) : undefined;
       if (unitPrice === undefined || unitPrice <= 0) {
         throw new Error(`Producto ID ${item.productId} no encontrado o sin precio válido.`);
       }
@@ -199,15 +199,17 @@ export async function POST(request: Request) {
       return {
         ...item,
         price: unitPrice,
-        subtotal: itemSubtotal.toFixed(0),
+        subtotal: itemSubtotal.toFixed(2),
       };
     });
 
+    calculatedSubtotal = Math.round(calculatedSubtotal * 100) / 100;
+    calculatedDiscount = Math.round(calculatedDiscount * 100) / 100;
     const calculatedShipping = 35; // Standard flat shipping Q.35
     const calculatedCommission = shippingInfo.paymentMethod === 'cod' 
       ? Math.round((calculatedSubtotal - calculatedDiscount) * 0.04)
       : 0;
-    const calculatedTotal = calculatedSubtotal - calculatedDiscount + calculatedShipping + calculatedCommission;
+    const calculatedTotal = Math.round((calculatedSubtotal - calculatedDiscount + calculatedShipping + calculatedCommission) * 100) / 100;
 
     // Security check: Detect client-side price tampering attempts
     if (clientClaimedTotal !== undefined && Math.abs(clientClaimedTotal - calculatedTotal) > 1.0) {
@@ -270,12 +272,13 @@ export async function POST(request: Request) {
 <b>Dirección:</b> ${escapeHtml(shippingInfo.address)}, ${escapeHtml(shippingInfo.municipality)}, ${escapeHtml(shippingInfo.department)}
 --------------------------------------
 <b>Resumen de Productos:</b>
-${itemsWithAbsoluteImageUrls.map((item) => `• ${item.quantity}x ${escapeHtml(item.name)} (${escapeHtml(item.option)}${item.color ? ` - ${escapeHtml(item.color)}` : ''}) - Q${(item.price * item.quantity).toFixed(0)}`).join('\n')}
+${itemsWithAbsoluteImageUrls.map((item) => `• ${item.quantity}x ${escapeHtml(item.name)} (${escapeHtml(item.option)}${item.color ? ` - ${escapeHtml(item.color)}` : ''}) - Q${(item.price * item.quantity).toFixed(2)}`).join('\n')}
 --------------------------------------
-<b>Subtotal:</b> Q${calculatedSubtotal.toFixed(0)}
-<b>Envío:</b> Q${calculatedShipping.toFixed(0)}
-<b>Comisión Contra Entrega:</b> Q${calculatedCommission.toFixed(0)}
-<b>TOTAL:</b> <b>Q${calculatedTotal.toFixed(0)}</b>
+<b>Subtotal:</b> Q${calculatedSubtotal.toFixed(2)}
+<b>Descuento de Navidad:</b> Q${calculatedDiscount.toFixed(2)}
+<b>Envío:</b> Q${calculatedShipping.toFixed(2)}
+<b>Comisión Contra Entrega:</b> Q${calculatedCommission.toFixed(2)}
+<b>TOTAL:</b> <b>Q${calculatedTotal.toFixed(2)}</b>
 --------------------------------------
 <b>Método de Pago:</b> ${shippingInfo.paymentMethod === 'cod' ? 'Contra Entrega' : 'Previo Depósito'}
     `.trim();

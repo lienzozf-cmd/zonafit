@@ -6,6 +6,7 @@ import { navLinks, isProductAvailable } from '@/lib/data';
 import type { Product } from '@/lib/data';
 import { Search, ShoppingCart, Menu, X } from 'lucide-react';
 import Cart from './cart';
+import ChristmasSaleBanner from './christmas-sale-banner';
 import { formatQuetzales, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from './ui/sheet';
@@ -348,6 +349,7 @@ const Header = () => {
           </div>
         </div>
       </header>
+      <ChristmasSaleBanner />
 
       <Cart />
     </>

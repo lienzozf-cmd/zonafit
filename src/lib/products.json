@@ -617,7 +617,7 @@
           "type": "Talla",
           "values": [
             {
-              "stock": 0,
+              "stock": 1,
               "value": "M"
             }
           ]
@@ -631,7 +631,7 @@
           "type": "Talla",
           "values": [
             {
-              "stock": 2,
+              "stock": 0,
               "value": "M"
             },
             {
@@ -777,7 +777,7 @@
           "type": "Talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             },
             {
@@ -883,7 +883,7 @@
           "type": "Talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]
@@ -1047,7 +1047,7 @@
       "type": "Sabor",
       "values": [
         {
-          "stock": 4,
+          "stock": 3,
           "value": "Unflavored"
         }
       ]
@@ -1344,7 +1344,7 @@
     "category": "suplemento",
     "subcategory": "control-peso",
     "gender": "unisex",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Nutrex Lipo-6 Black Ultra Concentrate - 60 Capsules. Presentación individual.",
     "images": [
       {
@@ -1357,7 +1357,7 @@
       "type": "Presentación",
       "values": [
         {
-          "stock": 1,
+          "stock": 0,
           "value": "Único"
         }
       ]
@@ -3378,7 +3378,7 @@
           "value": "S"
         },
         {
-          "stock": 1,
+          "stock": 0,
           "value": "M"
         }
       ]
@@ -3612,7 +3612,7 @@
               "value": "S"
             },
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             },
             {
@@ -5774,7 +5774,7 @@
     "id": 2705,
     "name": "5079 - Sudadera con capucha del legado de Superman",
     "price": "Q.709.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Prenda de alto rendimiento con tecnología de gestión de humedad. Su diseño ergonómico y materiales premium garantizan frescura y confort total durante entrenamientos exigentes.",
     "gender": "hombre",
     "category": "ropa",
@@ -5808,7 +5808,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -6188,7 +6188,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 4,
+              "stock": 2,
               "value": "M"
             }
           ]
@@ -6202,7 +6202,7 @@
           "type": "Talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -6917,7 +6917,7 @@
     "id": 3027,
     "name": "4186 - AOT x YLA Cropped Tees",
     "price": "Q.530.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Camiseta cropped para un estilo streetwear audaz e inspirado en Attack on Titan. Diseñada con un corte recortado moderno, ideal para lucir con leggings o pantalones de tiro alto.",
     "gender": "hombre",
     "category": "ropa",
@@ -6949,7 +6949,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "M"
             }
           ]
@@ -7733,7 +7733,7 @@
     "id": 3047,
     "name": "1018 - Core Training Shorts",
     "price": "Q.499.00",
-    "availability": "Disponible",
+    "availability": "Agotado",
     "description": "Shorts de entrenamiento esenciales de YoungLA. Diseñados con una longitud óptima sobre la rodilla, ranuras laterales para mayor movilidad y una tela elástica muy ligera.",
     "gender": "hombre",
     "category": "ropa",
@@ -7765,7 +7765,7 @@
           "type": "talla",
           "values": [
             {
-              "stock": 1,
+              "stock": 0,
               "value": "L"
             }
           ]

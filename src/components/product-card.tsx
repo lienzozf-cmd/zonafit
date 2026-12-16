@@ -5,7 +5,7 @@ import Link from 'next/link';
 import type { Product, ProductOption, ProductColor } from '@/lib/data';
 import { useToast } from '@/hooks/use-toast';
 import { useCartStore } from '@/stores/cart-store';
-import { getCatalogUnitPrice, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
+import { getChristmasDiscount, getCatalogUnitPrice, getCatalogSaleUnitPrice } from '@/lib/catalog-price';
 
 interface ProductCardProps {
   product: Product;
@@ -203,7 +203,7 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
       return;
     }
     
-    const priceAsNumber = getCatalogSaleUnitPrice(product, selectedColor?.name);
+    const priceAsNumber = getCatalogSaleUnitPrice(product, selectedColor?.name, selectedOption?.value);
     const cartItemId = selectedColor ? `${product.id}-${selectedColor.name}-${selectedOption.value}` : `${product.id}-default-${selectedOption.value}`;
     const cartItemName = selectedColor ? `${product.name} - ${selectedColor.name}` : product.name;
 
@@ -250,7 +250,9 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
 
   const productUrl = `/product/${product.id}?pos=${index}&sid=${sessionId}`;
 
-  const salePrice = getCatalogSaleUnitPrice(product, selectedColor?.name);
+  const salePrice = getCatalogSaleUnitPrice(product, selectedColor?.name, selectedOption?.value);
+  const basePrice = getCatalogUnitPrice(product, selectedColor?.name);
+  const discount = getChristmasDiscount(product, selectedOption?.value);
 
   const isNew = [9112, 9113, 9114].includes(Number(product.id));
 
@@ -299,10 +301,11 @@ const ProductCard = ({ product: initialProduct, sessionId, index, preferInitialP
                 <h3 className="product-name">{product.name}</h3>
             </Link>
 
-            <div className="product-price-row">
+            <div className="product-price-row flex-wrap gap-2">
+              {discount > 0 && <><del className="text-sm text-zinc-400">Q{basePrice.toLocaleString('en-US')}</del><span className="rounded bg-red-600 px-2 py-1 text-xs font-bold text-white">−{discount}%</span></>}
               <p className="product-price">
                 <span className="product-currency">Q</span>
-                {salePrice.toLocaleString('en-US')}
+                {salePrice.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(salePrice) ? 0 : 2, maximumFractionDigits: 2 })}
               </p>
             </div>
 

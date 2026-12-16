@@ -4,7 +4,7 @@ import { useParams, useRouter } from 'next/navigation';
 import Image from 'next/image';
 import type { Product, ProductOption, ProductColor } from '@/lib/data';
 import { getProductCharacteristics } from '@/lib/product-characteristics';
-import { getCatalogUnitPrice, getCatalogSaleUnitPrice, formatQuetzales } from '@/lib/catalog-price';
+import { getChristmasDiscount, getCatalogUnitPrice, getCatalogSaleUnitPrice, formatQuetzales } from '@/lib/catalog-price';
 import { useToast } from '@/hooks/use-toast';
 import { Button } from '@/components/ui/button';
 import { Check, Shield, ArrowLeft, Pill, Server, ZoomIn, X, Activity, Layers, Zap, Wind, Sparkles, ShieldCheck, Droplets, Flame, Dumbbell } from 'lucide-react';
@@ -282,7 +282,7 @@ const ProductDetailPage = ({ initialProduct }: { initialProduct: Product }) => {
       return;
     }
 
-    const priceAsNumber = getCatalogSaleUnitPrice(product, selectedColor?.name);
+    const priceAsNumber = getCatalogSaleUnitPrice(product, selectedColor?.name, selectedOption?.value);
     const optionValue = selectedOption?.value || 'Único';
     const cartItemId = selectedColor ? `${product.id}-${selectedColor.name}-${optionValue}` : `${product.id}-default-${optionValue}`;
     const cartItemName = selectedColor ? `${product.name} - ${selectedColor.name}` : product.name;
@@ -333,7 +333,9 @@ const ProductDetailPage = ({ initialProduct }: { initialProduct: Product }) => {
 
   const isPendingOption = hasMultipleOptions && !selectedOption;
 
-  const salePrice = getCatalogSaleUnitPrice(product, selectedColor?.name);
+  const salePrice = getCatalogSaleUnitPrice(product, selectedColor?.name, selectedOption?.value);
+  const basePrice = getCatalogUnitPrice(product, selectedColor?.name);
+  const discount = getChristmasDiscount(product, selectedOption?.value);
 
   return (
     <>
@@ -447,6 +449,7 @@ const ProductDetailPage = ({ initialProduct }: { initialProduct: Product }) => {
               </h1>
 
               <div className="flex flex-wrap items-center gap-3">
+                {discount > 0 && <><del className="text-lg text-zinc-400">{formatQuetzales(basePrice)}</del><span className="rounded bg-red-600 px-2 py-1 text-sm font-bold text-white">−{discount}% Navidad</span></>}
                 <p className="text-3xl md:text-4xl font-black text-white tracking-tighter">
                   {formatQuetzales(salePrice)}
                 </p>

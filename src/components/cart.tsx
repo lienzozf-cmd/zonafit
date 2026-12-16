@@ -158,6 +158,7 @@ const Cart = () => {
             <div className="p-6 bg-zinc-950 border-t border-zinc-900 space-y-4">
               <div className="space-y-2">
                 <div className="flex justify-between text-sm text-zinc-400"><span>Subtotal</span><span>{formatQuetzales(summary.subtotal)}</span></div>
+                {summary.discount > 0 && <div className="flex justify-between text-sm text-red-400"><span>Descuento de Navidad</span><span>−{formatQuetzales(summary.discount)}</span></div>}
                 <div className="flex justify-between items-end pt-1">
                   <span className="text-lg font-bold text-white">Total</span>
                   <div className="text-right">
