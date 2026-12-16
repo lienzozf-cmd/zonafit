@@ -13,7 +13,8 @@ import FilterSortControls from '@/components/filter-sort-controls';
 import type { CollectionSeo } from '@/lib/seo';
 import { useCartStore } from '@/stores/cart-store';
 
-import { getClothingSizes, matchesClothingSize } from '@/lib/size-filters';
+import { getClothingSizes } from '@/lib/size-filters';
+import { getFilterColors, matchesProductFilters } from '@/lib/catalog-filters';
 
 import { filterProductsByCategory } from '@/lib/category-filters';
 
@@ -44,9 +45,11 @@ export default function ProductGridPage({
   // The first browser render matches the server catalog, then live stock takes over.
   const storeProducts = hasFetchedCatalog ? catalogProducts : initialProducts;
   const getProductOption = useCartStore((state) => state.getProductOption);
-  const [sortOption, setSortOption] = useState('');
-  const [selectedBrand, setSelectedBrand] = useState('all');
+  const [sortOption, setSortOption] = useState('default');
+  const [selectedColor, setSelectedColor] = useState('all');
   const [selectedSize, setSelectedSize] = useState('all');
+
+  useEffect(() => { setSelectedSize('all'); setSelectedColor('all'); setSortOption('default'); }, [categoryKey, title]);
 
   // Sincronizar productos iniciales con el stock dinámico y en tiempo real de la tienda
   const mergedProducts = useMemo(() => {
@@ -91,12 +94,10 @@ export default function ProductGridPage({
     return initialProducts;
   }, [initialProducts, storeProducts, categoryKey, hideBrandFilter, title]);
 
-  const availableBrands = useMemo(() => {
-    const brands = mergedProducts.map(p => p.brand);
-    return [...new Set(brands)];
-  }, [mergedProducts]);
-
   const availableSizes = useMemo(() => getClothingSizes(mergedProducts), [mergedProducts]);
+  const colors = useMemo(() => getFilterColors(mergedProducts), [mergedProducts]);
+  const enabledSizes = useMemo(() => availableSizes.filter(size => mergedProducts.some(p => matchesProductFilters(p, size, selectedColor))), [availableSizes, mergedProducts, selectedColor]);
+  const enabledColors = useMemo(() => colors.filter(color => mergedProducts.some(p => matchesProductFilters(p, selectedSize, color.value))).map(color => color.value), [colors, mergedProducts, selectedSize]);
 
   // Misma comprobación de stock que ejecuta ProductCard
   const checkIsProductAvailable = (p: Product): boolean => {
@@ -119,13 +120,7 @@ export default function ProductGridPage({
   };
   
   const displayedProducts = useMemo(() => {
-    let filtered = mergedProducts.filter(p => p.visible !== false);
-
-    if (!hideBrandFilter && selectedBrand !== 'all') {
-      filtered = filtered.filter(p => p.brand === selectedBrand);
-    }
-
-    filtered = filtered.filter(product => matchesClothingSize(product, selectedSize));
+    const filtered = mergedProducts.filter(product => matchesProductFilters(product, selectedSize, selectedColor));
 
     const getNumericPrice = (p: Product) => getCatalogSaleUnitPrice(p);
 
@@ -145,9 +140,11 @@ export default function ProductGridPage({
         return getNumericPrice(b) - getNumericPrice(a);
       }
 
+      if (sortOption === 'newest') return Number(b.is_new === true) - Number(a.is_new === true) || Number(b.id) - Number(a.id);
+      if (sortOption === 'name-asc') return a.name.localeCompare(b.name, 'es');
       return 0;
     });
-  }, [mergedProducts, storeProducts, selectedBrand, selectedSize, sortOption, hideBrandFilter, getProductOption, hasFetchedCatalog]);
+  }, [mergedProducts, storeProducts, selectedColor, selectedSize, sortOption, getProductOption, hasFetchedCatalog]);
 
   return (
     <>
@@ -171,14 +168,16 @@ export default function ProductGridPage({
           <FilterSortControls
             sortOption={sortOption}
             setSortOption={setSortOption}
-            selectedBrand={selectedBrand}
-            setSelectedBrand={setSelectedBrand}
-            brands={availableBrands}
             selectedSize={selectedSize}
             setSelectedSize={setSelectedSize}
             sizes={availableSizes}
-            hideBrandFilter={hideBrandFilter}
-          />
+            enabledSizes={enabledSizes}
+            selectedColor={selectedColor}
+            setSelectedColor={setSelectedColor}
+            colors={colors}
+            enabledColors={enabledColors}
+            resultCount={displayedProducts.length}
+          >
           {displayedProducts.length > 0 ? (
             <div className="product-grid">
               {displayedProducts.map((product, index) => (
@@ -197,6 +196,7 @@ export default function ProductGridPage({
               No hay productos que coincidan con los filtros seleccionados.
             </p>
           )}
+          </FilterSortControls>
         </div>
       </main>
       <Footer />
