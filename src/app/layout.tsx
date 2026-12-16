@@ -84,8 +84,8 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: '/favicon.ico',
-    apple: '/icon.png',
+    icon: '/assets/images/favicon.ico?v=zonafit-z',
+    apple: '/icon.png?v=zonafit-z',
   },
 };
 

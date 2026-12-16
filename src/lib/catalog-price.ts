@@ -20,7 +20,7 @@ export function getCatalogUnitPrice(
   product: { id?: number; name?: string; brand?: string; category?: string; price: string; colors?: readonly { name: string; price?: string }[] | null },
   colorName?: string | null,
 ): number {
-  return parseCatalogPrice(getCatalogPrice(product, colorName));
+  return Math.round(parseCatalogPrice(getCatalogPrice(product, colorName)));
 }
 
 /** Christmas rates replace the general rate; they never stack. Base prices stay intact. */
@@ -35,11 +35,11 @@ export function getChristmasDiscount(product: Parameters<typeof getCatalogUnitPr
 export function getCatalogSaleUnitPrice(
   product: Parameters<typeof getCatalogUnitPrice>[0], colorName?: string | null, option?: string,
 ): number {
-  return Math.round(getCatalogUnitPrice(product, colorName) * (100 - getChristmasDiscount(product, option))) / 100;
+  return Math.round(getCatalogUnitPrice(product, colorName) * (100 - getChristmasDiscount(product, option)) / 100);
 }
 
 export function formatQuetzales(amount: number): string {
-  return `Q${amount.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(amount) ? 0 : 2, maximumFractionDigits: 2 })}`;
+  return `Q${Math.round(amount).toLocaleString('en-US')}`;
 }
 
 export function repriceCartItems<T extends { productId: number; color?: string; option?: string; price: number; originalPrice?: number }>(

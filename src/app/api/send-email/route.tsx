@@ -199,7 +199,7 @@ export async function POST(request: Request) {
       return {
         ...item,
         price: unitPrice,
-        subtotal: itemSubtotal.toFixed(2),
+        subtotal: itemSubtotal.toFixed(0),
       };
     });
 
@@ -272,13 +272,13 @@ export async function POST(request: Request) {
 <b>Dirección:</b> ${escapeHtml(shippingInfo.address)}, ${escapeHtml(shippingInfo.municipality)}, ${escapeHtml(shippingInfo.department)}
 --------------------------------------
 <b>Resumen de Productos:</b>
-${itemsWithAbsoluteImageUrls.map((item) => `• ${item.quantity}x ${escapeHtml(item.name)} (${escapeHtml(item.option)}${item.color ? ` - ${escapeHtml(item.color)}` : ''}) - Q${(item.price * item.quantity).toFixed(2)}`).join('\n')}
+${itemsWithAbsoluteImageUrls.map((item) => `• ${item.quantity}x ${escapeHtml(item.name)} (${escapeHtml(item.option)}${item.color ? ` - ${escapeHtml(item.color)}` : ''}) - Q${(item.price * item.quantity).toFixed(0)}`).join('\n')}
 --------------------------------------
-<b>Subtotal:</b> Q${calculatedSubtotal.toFixed(2)}
-<b>Descuento de Navidad:</b> Q${calculatedDiscount.toFixed(2)}
-<b>Envío:</b> Q${calculatedShipping.toFixed(2)}
-<b>Comisión Contra Entrega:</b> Q${calculatedCommission.toFixed(2)}
-<b>TOTAL:</b> <b>Q${calculatedTotal.toFixed(2)}</b>
+<b>Subtotal:</b> Q${calculatedSubtotal.toFixed(0)}
+<b>Descuento de Navidad:</b> Q${calculatedDiscount.toFixed(0)}
+<b>Envío:</b> Q${calculatedShipping.toFixed(0)}
+<b>Comisión Contra Entrega:</b> Q${calculatedCommission.toFixed(0)}
+<b>TOTAL:</b> <b>Q${calculatedTotal.toFixed(0)}</b>
 --------------------------------------
 <b>Método de Pago:</b> ${shippingInfo.paymentMethod === 'cod' ? 'Contra Entrega' : 'Previo Depósito'}
     `.trim();

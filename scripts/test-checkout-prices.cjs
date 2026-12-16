@@ -20,11 +20,11 @@ vm.runInNewContext(compile(process.argv[2]||'src/app/api/send-email/route.tsx'),
  captured=undefined;
  const response=await context.exports.POST({headers:{get:()=>null},json:async()=>({shippingInfo:{firstName:'Test',lastName:'Only',email:'test@example.invalid',phone:'12345678',address:'Test only address',department:'Guatemala',municipality:'Guatemala',paymentMethod:method},orderItems:[{productId:9113,name:'Devant',color:'Black',option:'M',quantity:2,price:1},{productId:9147,name:'Syrup',option:'Dulce de leche',quantity:1,price:1},{productId:2673,name:'Conditioning Club',option:'M',quantity:1,price:1}],orderTotal:1})});
  assert.equal(response.status,200);assert(captured);
- assert.equal(captured.orderItems[0].price,501.3);assert.equal(captured.orderItems[1].price,175.5);
- assert.equal(captured.orderItems[2].price,370.6);
- assert.equal(captured.orderSubtotal,1745);assert.equal(captured.orderDiscount,196.3);
+ assert.equal(captured.orderItems[0].price,501);assert.equal(captured.orderItems[1].price,176);
+ assert.equal(captured.orderItems[2].price,371);
+ assert.equal(captured.orderSubtotal,1745);assert.equal(captured.orderDiscount,196);
  assert.equal(captured.orderCommission,method==='cod'?62:0);
- assert.equal(captured.orderTotal,method==='cod'?1645.7:1583.7);
+ assert.equal(captured.orderTotal,method==='cod'?1646:1584);
  assert.equal(response.data.total,captured.orderTotal);
  }console.log('Checkout server independently verified Christmas discounts without stacking, per-color pricing, deposit/COD, and ignored forged client prices. No real orders or notifications.');
 })().catch(e=>{console.error(e);process.exitCode=1});
