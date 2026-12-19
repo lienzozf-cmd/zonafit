@@ -41,32 +41,6 @@ const ITEMS: SpidermanItem[] = [
     description: 'Edición limitada de colección Marvel x Civil Regime. Gráfico de alta definición Spider-Man Beast en corte vintage oversize.'
   },
   {
-    id: 'spider-punk',
-    productId: 9002,
-    name: 'SPIDER PUNK (CIVIL REGIME)',
-    shortName: 'SPIDER PUNK',
-    brand: 'CIVIL REGIME',
-    price: 'Q.698.00',
-    priceNum: 665,
-    imageFront: '/assets/images/marcas/civil regime/spidermanpunk2.webp',
-    imageBack: '/assets/images/marcas/civil regime/spidermanpunk.webp',
-    option: 'M',
-    description: 'Edición limitada Spider Punk. Estilo rebelde y gráfico icónico en algodón pesado vintage wash de alta gama.'
-  },
-  {
-    id: 'miles-morales',
-    productId: 9003,
-    name: 'MILES MORALES (CIVIL REGIME)',
-    shortName: 'MILES MORALES',
-    brand: 'CIVIL REGIME',
-    price: 'Q.698.00',
-    priceNum: 665,
-    imageFront: '/assets/images/marcas/civil regime/spidermanmiles.webp',
-    imageBack: '/assets/images/marcas/civil regime/spidermanmiles2.webp',
-    option: 'M',
-    description: 'Edición exclusiva Miles Morales x Civil Regime. Confección premium con textura suave, corte oversize y gráficos vibrantes.'
-  },
-  {
     id: 'spiderman-peter-parker',
     productId: 9004,
     name: 'SPIDERMAN PETER PARKER (CIVIL REGIME)',
@@ -84,8 +58,6 @@ const ITEMS: SpidermanItem[] = [
 export default function SpidermanColeccionPage() {
   const [selectedViews, setSelectedViews] = useState<Record<string, 'front' | 'back'>>({
     'spiderman-beast': 'front',
-    'spider-punk': 'front',
-    'miles-morales': 'front',
     'spiderman-peter-parker': 'front'
   });
   const [addedItems, setAddedItems] = useState<Record<string, boolean>>({});
@@ -249,7 +221,7 @@ export default function SpidermanColeccionPage() {
 
             <div className="mt-4 flex items-center gap-2 text-[11px] sm:text-xs font-bold text-red-400 uppercase tracking-wider">
               <Sparkles className="w-4 h-4 text-red-500 animate-spin" />
-              <span>4 Piezas Exclusivas Desbloqueadas</span>
+              <span>2 Piezas Exclusivas Desbloqueadas</span>
             </div>
           </div>
         </div>
@@ -257,7 +229,7 @@ export default function SpidermanColeccionPage() {
 
       {/* Main Products Grid - Full Width & Ergonomic for Mobile */}
       <main className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 max-w-4xl mx-auto gap-6 sm:gap-6 lg:gap-8">
           {sortedItems.map((item) => {
             const currentView = selectedViews[item.id] || 'front';
             const activeImage = currentView === 'front' ? item.imageFront : item.imageBack;

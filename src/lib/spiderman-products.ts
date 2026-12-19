@@ -2,8 +2,6 @@ import type { Product } from './types';
 
 const stockMap: Record<number, number> = {
   9001: 1,
-  9002: 0,
-  9003: 0,
   9004: 1,
 };
 
@@ -41,78 +39,6 @@ export const SPIDERMAN_PRODUCTS: Product[] = [
         src: '/assets/images/marcas/civil regime/spidermanbeast2.webp',
         alt: 'SPIDERMAN BEAST Espalda',
         dataAiHint: 'spiderman beast posterior'
-      }
-    ]
-  },
-  {
-    id: 9002,
-    name: 'SPIDER PUNK (CIVIL REGIME)',
-    price: 'Q.698.00',
-    availability: 'Agotado',
-    gender: 'hombre',
-    category: 'ropa',
-    subcategory: 'playera',
-    brand: 'Civil Regime',
-    fabric_type: '100% Algodón Pesado Vintage Wash',
-    is_compression: false,
-    visible: true,
-    description: 'Edición limitada Spider Punk de la colaboración Marvel x Civil Regime. Estilo rebelde y gráfico icónico en algodón pesado premium.',
-    feature1: 'Edición de Colección Marvel x Civil Regime',
-    feature2: 'Corte Oversize Drop Shoulder con lavado vintage',
-    feature3: 'Estampado gráfico frontal y dorsal de alta gama',
-    benefits: 'Pieza exclusiva de colección (Agotado)',
-    options: {
-      type: 'Talla',
-      values: [
-        { value: 'M', stock: 0 }
-      ]
-    },
-    images: [
-      {
-        src: '/assets/images/marcas/civil regime/spidermanpunk2.webp',
-        alt: 'SPIDER PUNK Frente',
-        dataAiHint: 'spider punk frontal'
-      },
-      {
-        src: '/assets/images/marcas/civil regime/spidermanpunk.webp',
-        alt: 'SPIDER PUNK Espalda',
-        dataAiHint: 'spider punk posterior'
-      }
-    ]
-  },
-  {
-    id: 9003,
-    name: 'MILES MORALES (CIVIL REGIME)',
-    price: 'Q.698.00',
-    availability: 'Agotado',
-    gender: 'hombre',
-    category: 'ropa',
-    subcategory: 'playera',
-    brand: 'Civil Regime',
-    fabric_type: '100% Algodón Pesado Vintage Wash',
-    is_compression: false,
-    visible: true,
-    description: 'Edición exclusiva Miles Morales x Civil Regime. Confección premium con textura suave, corte oversize moderno y gráficos vibrantes.',
-    feature1: 'Edición de Colección Marvel x Civil Regime',
-    feature2: 'Corte Oversize Drop Shoulder con lavado vintage',
-    feature3: 'Estampado gráfico Spider-Man Miles Morales',
-    benefits: 'Pieza exclusiva de colección (Agotado)',
-    options: {
-      type: 'Talla',
-      values: [
-        { value: 'M', stock: 0 }
-      ]
-    },
-    images: [
-      {
-        src: '/assets/images/marcas/civil regime/spidermanmiles.webp',
-        alt: 'MILES MORALES Frente',
-        dataAiHint: 'miles morales frontal'
-      },
-      {
-        src: '/assets/images/marcas/civil regime/spidermanmiles2.webp',
-        alt: 'MILES MORALES Espalda',
-        dataAiHint: 'miles morales posterior'
       }
     ]
   },
