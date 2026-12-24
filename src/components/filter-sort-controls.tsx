@@ -38,7 +38,7 @@ function FilterFields(props: FilterSortControlsProps & { mobile?: boolean; onRes
   </search>;
 }
 export default function FilterSortControls(props: FilterSortControlsProps) {
-  const id = useId(); const [showSidebar, setShowSidebar] = useState(true); const [mobileOpen, setMobileOpen] = useState(false);
+  const id = useId(); const [showSidebar, setShowSidebar] = useState(false); const [mobileOpen, setMobileOpen] = useState(false);
   const active = Number(props.selectedSize !== 'all') + Number(props.selectedColor !== 'all');
   const reset = () => { props.setSelectedSize('all'); props.setSelectedColor('all'); props.setSortOption('default'); };
   const label = <><SlidersHorizontal size={21} aria-hidden="true" /><span>Filtros</span>{active > 0 && <span className={styles.badge}>{active}</span>}</>;
